@@ -5,6 +5,7 @@
 
 - 라이브 사이트: https://soonsukkwon-jpg.github.io/both-sides-news/
 - 저장소: https://github.com/soonsukkwon-jpg/both-sides-news
+- 배포 브랜치: `gh-pages` (배포 미러) · 원본 소스: `main`
 
 ---
 
@@ -33,11 +34,17 @@ README.md             이 문서
 
 ## 3. GitHub Pages 동작 방식
 
-1. 이 저장소의 `main` 브랜치 루트(`/`)에 `index.html`이 있습니다.
-2. 저장소 **Settings → Pages → Build and deployment**가 `main` / `/`로 설정되어 있습니다.
+1. 이 저장소의 **`gh-pages` 브랜치 루트(`/`)** 에 `index.html`이 있습니다. `main`은 원본 소스 브랜치이고, `gh-pages`는 배포 미러입니다(현재 두 브랜치는 같은 커밋).
+2. 저장소 **Settings → Pages → Build and deployment**: Deploy from a branch → `gh-pages` / `/` 로 설정되어 있습니다(빈 저장소에 `gh-pages` 브랜치를 처음 푸시할 때 GitHub Pages가 자동으로 켜졌습니다).
 3. GitHub Pages는 정적 파일을 HTTPS로 전 세계 CDN에서 서빙합니다. **서버 코드·데이터베이스·백엔드가 없습니다.**
-4. `main`에 푸시하면 1분 안팎으로 사이트가 갱신됩니다.
+4. 사이트를 갱신할 때는 `main`을 수정·커밋한 뒤 두 브랜치를 함께 푸시합니다:
+   ```bash
+   git push origin main
+   git push origin main:gh-pages
+   ```
+   (Settings → Pages에서 배포 브랜치를 `main` / `/`로 바꾸면 `main`만 푸시해도 됩니다.)
 5. `data/editions.json`은 페이지가 `fetch('data/editions.json')`로 읽고, 실패하면 `app.js`의 인라인 폴백을 사용합니다.
+6. `.nojekyll`이 있어 Jekyll 처리 없이 정적 파일을 그대로 서빙합니다.
 
 ### 날짜 추가하기
 
