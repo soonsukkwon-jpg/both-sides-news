@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7F6F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+<meta name="description" content="좌우 언론의 보도와 지지층 반응을 나란히 보여주는 양쪽 시선 뉴스. Gemini·OpenAI API 키를 직접 연결해 실시간 분석하며, 키는 이 브라우저에만 저장됩니다.">
+<title>양쪽 시선 뉴스</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand-row">
+    <div class="brand">
+      <h1>양쪽 시선 뉴스</h1>
+      <div class="brand-sub">좌우 언론 보도와 지지층 반응을 나란히 · 내 AI 키로 분석(BYOK)</div>
+    </div>
+    <div class="head-actions">
+      <div class="lang-seg" id="langSeg" role="group" aria-label="언어 선택" hidden>
+        <button type="button" class="lang-btn" id="langKo">한글</button>
+        <button type="button" class="lang-btn" id="langEn">EN</button>
+      </div>
+      <button type="button" class="ai-btn" id="aiOpenBtn" aria-haspopup="dialog" aria-controls="aiModal">
+        <span class="ai-dot" id="aiDot" hidden></span><span>⚙️ AI 설정</span><span class="ai-badge" id="aiBadge" hidden>연결됨</span>
+      </button>
+    </div>
+  </div>
+  <div class="date-row" id="dateRow">
+    <button type="button" class="date-btn" id="datePrev" aria-label="이전 날짜">◀</button>
+    <span class="date-label" id="dateLabel">2026-12-22</span>
+    <button type="button" class="date-btn" id="dateNext" aria-label="다음 날짜">▶</button>
+    <span class="date-meta" id="dateMeta"></span>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="주제 선택">
+  <button type="button" class="tab" id="tabKr" role="tab" aria-selected="true">🇰🇷 이재명 대통령</button>
+  <button type="button" class="tab" id="tabUs" role="tab" aria-selected="false">🇺🇸 트럼프 대통령</button>
+  <button type="button" class="tab tab-lookup" id="tabLookup" role="tab" aria-selected="false">🔍 키워드·링크 분석</button>
+</nav>
+
+<main id="app">
+  <div id="dayView">
+    <section class="story-head">
+      <div class="story-top">
+        <span class="story-updated" id="dayUpdated">최근 업데이트: 미확인</span>
+        <button type="button" class="btn-update" id="dayUpdateBtn">🔄 최신 반응 업데이트</button>
+      </div>
+      <h2 class="story-headline" id="dayHeadline"></h2>
+    </section>
+    <section class="card update-panel" id="dayUpdatePanel" hidden>
+      <div class="update-title" id="dayUpdateTitle">🔄 최신 보도·반응으로 업데이트</div>
+      <p class="update-desc" id="dayUpdateDesc">AI 키를 연결하면 이 페이지에서 바로 최신 보도와 반응을 받아 이 브라우저에 저장합니다. 키가 없다면 질문을 복사해 ChatGPT·Gemini에 붙여넣고, 돌아온 분석을 다시 확인하세요.</p>
+      <div class="update-actions" id="dayUpdateActions"></div>
+      <p class="update-status" id="dayUpdateStatus" role="status"></p>
+    </section>
+    <div id="dayBody"></div>
+  </div>
+
+  <div id="lookupView" hidden>
+    <section class="card search-card">
+      <h2 class="card-h">키워드나 기사 링크로 양쪽 시선 찾기</h2>
+      <p class="search-desc">관심 있는 키워드(예: 관세 정책)나 웹에서 본 뉴스 기사 링크(https://…)를 넣으면, 그 뉴스에 대한 양쪽 언론의 시각과 지지층 반응을 정리해 드려요. 분석 결과는 내 브라우저(localStorage)에만 저장됩니다.</p>
+      <label for="qInput" hidden>키워드 또는 기사 링크</label>
+      <input class="q-input" id="qInput" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="키워드 또는 뉴스 기사 링크 (https://...)">
+      <div class="search-actions">
+        <button type="button" class="btn-primary" id="qAnalyze">🔍 양쪽 분석 실행</button>
+        <button type="button" class="btn-ghost" id="qCopyChatgpt">📋 질문 복사 + ChatGPT 열기</button>
+        <button type="button" class="btn-ghost" id="qCopyGemini">📋 질문 복사 + Gemini 열기</button>
+      </div>
+      <p class="q-msg" id="qMsg" role="status"></p>
+      <div class="ai-result" id="qResult" hidden></div>
+      <p class="lookup-hint" id="qHint">‘양쪽 분석 실행’은 ⚙️ AI 설정에 내 Gemini/OpenAI API 키가 있을 때 동작합니다. 키 없이도 질문을 복사해 ChatGPT나 Gemini에 붙여넣어 같은 형식으로 물어볼 수 있어요.</p>
+    </section>
+
+    <div id="lookupListWrap">
+      <div class="list-head">
+        <h2 class="card-h" style="margin:0">저장된 분석</h2>
+        <span class="list-count" id="lookupCount"></span>
+      </div>
+      <div id="lookupList"></div>
+      <div class="empty-guide" id="lookupEmpty">
+        <div class="empty-mark">🔍</div>
+        <p class="empty-title">관심 뉴스나 기사 링크를 넣어 첫 분석을 받아 보세요</p>
+        <p class="empty-desc">위에 키워드나 기사 링크를 넣고 ‘양쪽 분석 실행’(AI 키 연결 시) 또는 ‘질문 복사 + ChatGPT/Gemini 열기’를 사용하면, 양쪽 언론의 보도와 지지층 반응을 여기에 쌓아 둘 수 있습니다.</p>
+      </div>
+    </div>
+
+    <div id="lookupDetail" hidden>
+      <button type="button" class="back-btn" id="lookupBack">← 목록으로</button>
+      <section class="story-head">
+        <div class="story-top">
+          <span class="story-updated" id="lookupUpdated">최근 업데이트: 미확인</span>
+          <button type="button" class="btn-update" id="lookupUpdateBtn">🔄 최신 반응 업데이트</button>
+        </div>
+        <h2 class="story-headline" id="lookupHeadline"></h2>
+      </section>
+      <section class="card update-panel" id="lookupUpdatePanel" hidden>
+        <div class="update-title">🔄 최신 보도·반응으로 업데이트</div>
+        <p class="update-desc">AI 키를 연결하면 이 분석을 지금 시점의 최신 보도와 반응으로 다시 받아 이 브라우저에 저장합니다. 키가 없다면 질문을 복사해 ChatGPT·Gemini에 붙여넣어 확인하세요.</p>
+        <div class="update-actions" id="lookupUpdateActions"></div>
+        <p class="update-status" id="lookupUpdateStatus" role="status"></p>
+      </section>
+      <div id="lookupBody"></div>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <p><strong>중립 고지</strong> — 이 페이지는 진보·좌파와 보수·우파 언론의 보도를 나란히 놓고 비교하기 위한 도구이며, 특정 정당·정치인·진영을 지지하거나 반대하지 않습니다. 모든 보도·반응 요약에는 출처(매체명·날짜)를 함께 표기하고, 확인되지 않은 내용은 ‘미확인’으로 표시합니다. 원문은 각 기사 링크에서 확인하세요.</p>
+  <p><strong>출처 표기</strong> — 각 항목의 매체명·날짜·기사 제목은 해당 언론사 보도에 대한 인용·요약이며, 저작권은 원 언론사에 있습니다. 링크는 외부 사이트로 연결됩니다.</p>
+  <p><strong>개인정보·API 키</strong> — 서버가 없는 정적 페이지입니다. ⚙️ AI 설정에 입력한 API 키와 분석 기록은 오직 이 브라우저의 localStorage에만 저장되며 어느 서버로도 전송되지 않습니다. AI 호출은 방문자의 브라우저에서 선택한 제공자(Google Gemini 또는 OpenAI)로만 직접 전송됩니다.</p>
+  <p><strong>BYOK 안내</strong> — ChatGPT·Gemini 소비자용 웹 구독 로그인은 외부 웹사이트에 노출되지 않습니다. 그래서 이 페이지는 방문자가 직접 발급한 API 키를 연결하거나(BYOK), 질문을 복사해 ChatGPT·Gemini 앱에 붙여넣는 방식을 제공합니다.</p>
+  <p>정적 배포: GitHub Pages · 서버·데이터베이스 없음 · 방문자의 브라우저에서만 동작</p>
+</footer>
+
+<div class="modal-backdrop" id="aiModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="aiModalTitle">
+    <div class="modal-head">
+      <h2 class="modal-title" id="aiModalTitle">⚙️ AI 설정 (BYOK)</h2>
+      <button type="button" class="icon-btn" id="aiCloseBtn" aria-label="닫기">✕</button>
+    </div>
+    <p class="modal-note">🔒 API 키는 이 브라우저에만 저장됩니다 · 서버 전송 없음</p>
+
+    <div class="field">
+      <label class="field-label" for="aiProvider">AI 제공자</label>
+      <select class="select" id="aiProvider">
+        <option value="gemini">Google Gemini (기본 · Google Search 그라운딩 지원)</option>
+        <option value="openai">OpenAI (gpt-4o-mini 등 · 웹 검색 제한)</option>
+      </select>
+    </div>
+
+    <div id="geminiFields">
+      <div class="field">
+        <label class="field-label" for="geminiKey">Gemini API 키</label>
+        <input class="text-input" id="geminiKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="AIza...">
+        <p class="field-hint">무료/유료 키 발급: Google AI Studio → aistudio.google.com/apikey</p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="geminiModel">모델</label>
+        <input class="text-input" id="geminiModel" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" value="gemini-2.5-flash" placeholder="gemini-2.5-flash">
+      </div>
+      <label class="check-row" for="geminiSearch"><input type="checkbox" id="geminiSearch" checked><span>Google Search 그라운딩 사용 (최신 뉴스 검색에 필요 · 끄면 JSON 모드로 더 안정적)</span></label>
+    </div>
+
+    <div id="openaiFields" hidden>
+      <div class="field">
+        <label class="field-label" for="openaiKey">OpenAI API 키</label>
+        <input class="text-input" id="openaiKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="sk-...">
+        <p class="field-hint">키 발급: platform.openai.com/api-keys (유료 결제 계정 필요)</p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="openaiModel">모델</label>
+        <input class="text-input" id="openaiModel" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" value="gpt-4o-mini" placeholder="gpt-4o-mini">
+      </div>
+      <p class="field-note">⚠️ OpenAI Chat Completions API는 이 페이지에서 웹 검색 도구 없이 호출하므로, 실시간 웹 브라우징 없이 모델이 아는 범위에서만 답합니다. 오늘의 최신 기사·반응은 “미확인”으로 표시될 수 있어요. 최신 뉴스까지 원하면 Google Gemini(그라운딩 켜기)를 권장합니다.</p>
+    </div>
+
+    <p class="ai-status" id="aiStatus" role="status"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn-ghost" id="aiTestBtn">테스트 연결</button>
+      <button type="button" class="btn-danger" id="aiClearBtn">키 삭제</button>
+      <button type="button" class="btn-primary" id="aiSaveBtn">저장</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
