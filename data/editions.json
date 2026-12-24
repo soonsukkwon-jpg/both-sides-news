@@ -1,5 +1,5 @@
 {
-  "defaultDate": "2026-12-23",
+  "defaultDate": "2026-12-24",
   "editions": {
     "2026-12-22": {
       "date": "2026-12-22",
@@ -1581,6 +1581,830 @@
               "outlet": "Just The News",
               "title": "Trump says there is no 'immediate' plan on Iran after Israel talk",
               "url": "https://justthenews.com/government/white-house/trump-says-there-no-immediate-plan-iran-after-israel-talk"
+            }
+          ]
+        }
+      }
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "kr": {
+        "updatedAt": "2026-12-24 07:35 ET",
+        "headline": "이재명 대통령, 수석보좌관회의서 한은 세종 이전 반발 반박…\"독립성은 소재지로 결정되는 것 아냐\"·\"기득권 저항에 주저 말고 정책 추진\"",
+        "summary": "연합뉴스·한겨레 보도에 따르면, 이재명 대통령은 12월 24일 청와대에서 제57차 수석보좌관회의를 주재하고 \"업무의 독립성이라는 것은 법률과 제도, 의사결정 구조를 통해서 보장되는 것이지, 소재지가 어디냐에 따라 결정되는 것이 아님은 분명하다\"며 \"합리적인 의견은 충분히 수용하되, 기득권의 저항이나 부당한 압력에 주저하지 말고 다양하고 창의적인 정책 수단을 과감하게 발굴해 이를 꿋꿋하게 추진해야 한다\"고 말했다. 전날 정부가 발표한 제2차 공공기관 지방이전 계획(수도권 174개 기관·약 3만5,000명)에 한국은행 노조가 삭발식·청와대 행진·국정조사 요구로 반발한 데 대한 반박으로 풀이되며(조선비즈·오마이뉴스, 12월 24일), 이 대통령은 새해에는 \"임기를 새로 시작한다는 마음가짐\"으로 국정과제 추진에 속도를 내겠다고 밝혔다. 다만 조희대 대법원장 탄핵 추진을 규탄하는 대학생 시국선언과 한준호 행정안전부 장관 임명 논란에 대해서는 언급하지 않았고(연합뉴스·한겨레, 12월 24일), 이날 공표된 전국지표조사(NBS)에서 국정운영 긍정 평가는 36%로 2주 전보다 7%포인트 내려 취임 후 최저치를 기록했다(한겨레, 12월 24일).",
+        "keyPoints": [
+          "회의: 12월 24일 청와대 제57차 수석보좌관회의 / 제2차 공공기관 지방이전(12월 23일 발표): 수도권 174개 기관, 종사자 약 3만5,000명(가족·연관 인구 포함 약 7만5,000명 분산 효과) — 한국은행 세종, 농협중앙회 전북, KOTRA 부산, 금융감독원·산업은행·수출입은행·기업은행 서울 잔류 (국무총리실·프레시안, 12월 23일)",
+          "한국은행 노조: 23일 간부 2명 삭발·1,000여 명 청와대 야간 행진, 24일 본관 로비 집회에서 국정조사 요구·28일 요구서 제출 예정·총파업 밑작업 / 강준현 더불어민주당 의원 한은법 개정안(23일 발의) vs 송언석 국민의힘 의원 이전 금지 개정안(24일 발의) (연합뉴스·프레시안·동아일보, 12월 23~24일)",
+          "NBS(엠브레인퍼블릭·케이스탯리서치·코리아리서치·한국리서치, 12월 21~23일, 전국 18세 이상 1,000명 전화면접, ±3.1%p): 국정운영 긍정 36%·부정 56% — 2주 전보다 7%p 하락, 취임 후 최저 / 한국은행 이전 찬성 38%·반대 47% (한겨레·오마이뉴스, 12월 24일)"
+        ],
+        "left": {
+          "label": "진보·좌파 측 보도",
+          "outlets": [
+            {
+              "name": "한겨레",
+              "date": "2026-12-24",
+              "headline": "이 대통령 “업무 독립성, 소재지 따라 결정되는 것 아냐”…한은 겨냥한 듯",
+              "point": "한겨레(12월 24일 14시 48분 수정) 보도에 따르면 이 대통령은 이날 수석보좌관회의에서 “업무의 독립성은 법률과 제도, 의사결정 구조를 통해서 보장되는 것이지, 소재지가 어디냐에 따라 결정되는 것이 아니다”라고 말하고 “모든 공공기관은 국가 균형 발전이라는 시대적 과제의 실현에 책임 있는 자세로 동참해 주시기를 바란다”고 밝혔다. 한겨레는 이를 한국은행이 중앙은행의 독립성 등을 이유로 세종 이전에 반발하는 것을 겨냥한 발언으로 풀이했고, 이 대통령이 ‘이미 수명을 다한 수도권 1극 체제’에서 ‘다극 체제’로의 대전환을 ‘국가적, 시대적 과제’로 규정했다고 전했다.",
+              "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293523.html"
+            },
+            {
+              "name": "오마이뉴스",
+              "date": "2026-12-24",
+              "headline": "'한은 반발'에 목소리 낸 대통령, 대학생 행진엔 거리두기",
+              "point": "오마이뉴스(12월 24일 17시 7분 최종 업데이트) 보도에 따르면 이 대통령은 대학생들의 조희대 대법원장 탄핵 규탄 움직임에는 또다시 침묵했고, 세종 이전에 반발하는 한국은행에는 “업무의 독립성이라는 것은 소재지가 어디냐에 결정되는 것이 아님은 분명하다”며 “책임있는 자세로 동참해주길 바란다”고 말했다. 오마이뉴스는 같은 날 공표된 전국지표조사(NBS)에서 이 대통령의 국정운영 긍정평가가 36%·부정평가 56%, 한국은행 이전은 찬성 38%·반대 47%로 나타났다고 함께 전했다.",
+              "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297161"
+            },
+            {
+              "name": "프레시안",
+              "date": "2026-12-24",
+              "headline": "李대통령 “공공기관 이전은 역사적 이정표…개별기관 이해관계 넘어야”",
+              "point": "프레시안(12월 24일 15시 28분) 보도에 따르면 이 대통령은 이날 회의에서 2차 공공기관 지방이전이 “지역별 성장 거점을 더욱 확충하고 국토 전체의 성장판을 한층 더 다양화하고 더 키우는 역사적인 이정표가 될 것”이라고 말하고, “업무의 독립성이라는 것은 법률과 제도, 의사결정 구조를 통해서 보장되는 것이지 소재지가 어디냐에 따라 결정되는 것이 아니”라며 한국은행의 반발을 반박했다. 프레시안은 전날 정부가 한국은행 등 수도권 공공기관 174곳을 내년부터 차례로 지방으로 이전하는 계획을 발표했다고 배경을 설명했다.",
+              "url": "https://www.pressian.com/pages/articles/2026122414292212638"
+            }
+          ],
+          "note": "12월 24일 저녁(KST)까지 확인된 진보 성향 매체 기사는 수석보좌관회의 모두발언과 한은 반발에 대한 대통령의 반박을 사실 중심으로 전하면서, 전날 공공기관 174곳 지방이전 계획의 배경과 후속 입법 필요성(한은법 개정 등)을 함께 짚었습니다. 한은 이전을 비판하는 진보 성향 매체 사설·논평은 확인되지 않았습니다."
+        },
+        "right": {
+          "label": "보수·우파 측 보도",
+          "outlets": [
+            {
+              "name": "조선비즈",
+              "date": "2026-12-24",
+              "headline": "李, 한국은행 겨냥 “업무 독립성, 소재지로 결정되는 것 아냐”",
+              "point": "조선비즈(12월 24일 14시 13분 입력·15시 39분 업데이트) 보도는 이 대통령이 ‘지방 이전에 반대하고 있는 한국은행을 겨냥해’ 해당 발언을 했다고 제목에 명시하고, 한은 노조가 삭발 투쟁에 나서는 등 강하게 반발하고 있으며 한은이 “독립적 기관으로 정부의 일방적인 정책 대상이 될 수 없다”, 통화정책의 독립성이 훼손될 수 있다는 점을 반대 이유로 내세운다고 전했다. 또 이 대통령이 참모진에게 ‘기득권 저항이나 부당한 압력에 주저하지 말고’ 창의적 정책 수단을 발굴해 꿋꿋하게 추진하라고 지시했다고 전했다.",
+              "url": "https://biz.chosun.com/policy/politics/president_office/2026/12/24/RAEUS7NHLBE4DCJT24R7LRTZJ4/"
+            },
+            {
+              "name": "뉴스핌",
+              "date": "2026-12-24",
+              "headline": "李 “새해엔 임기 새로 시작하는 마음가짐”…대학가 시국선언엔 또 침묵",
+              "point": "뉴스핌(12월 24일 15시 2분) 보도는 ‘57차 수석보좌관회의 주재…국정과제 속도전 주문’이라며 이 대통령이 공공기관 이전 반발에 “독립성, 소재지에 따라 결정되는 것 아냐”라고 말했고, 한은 노조가 전날 청와대까지 행진한 가운데 공공기관에 국가균형발전 동참을 주문했다고 전했다. 또 ‘32개 大 “정치 보복” 규탄에도 탄핵·시국선언 언급 없어’라는 취지로, 전날 32개 대학 총학생회가 신촌에서 공동시국선언을 발표하고 국회 앞 본집회에 주최 측 추산 약 8,500명이 모였다는 점과 이 대통령이 22일 국무회의에 이어 이날도 관련 언급을 하지 않았다는 점을 부각했다.",
+              "url": "https://newspim.com/news/view/20261224000746"
+            },
+            {
+              "name": "매일경제",
+              "date": "2026-12-24",
+              "headline": "한은 이전 반발에 … 李 “독립성은 소재지와 무관”",
+              "point": "매일경제(12월 24일 17시 46분) 보도는 ‘국토균형발전 동참 바란다·속도감 있게 이전추진 주문’이라며, 한은이 중앙은행 독립성 침해라며 반발하는 가운데 이 대통령이 “(공공기관의) 업무 독립성이라는 것은 법률과 제도, 의사결정 구조를 통해 보장되는 것이지, 소재지가 어디냐에 따라 결정되는 것이 아님은 분명하다”고 반박했다고 전했다. 한은 노조가 한은 세종 이전 추진 과정에 대한 국정조사를 요구했고, 이 대통령은 “기득권의 저항이나 부당한 압력에 주저하지 말라”며 공공기관 이전을 비롯한 국정과제를 속도감 있게 추진하겠다는 의지를 밝혔다고 보도했다.",
+              "url": "https://www.mk.co.kr/news/politics/12242558"
+            }
+          ],
+          "note": "보수 성향 매체들은 대통령의 한은 겨냥 발언을 ‘또 한은 질타’로 요약하고, 한은 노조의 삭발·청와대 행진·국정조사 요구와 한은법 개정을 둘러싼 여야 맞불 법안 공방을 함께 전했습니다. 대통령이 대학생 시국선언에 침묵한 점과 국정 지지율 하락(36%)을 함께 부각한 기사(뉴스핌·한겨레 등)가 있었습니다."
+        },
+        "reactions": {
+          "left": {
+            "label": "진보 성향 지지층·공개 게시물",
+            "items": [
+              {
+                "who": "@Lockyjoon",
+                "source": "X",
+                "date": "2026-12-24",
+                "text": "“지지율 하락 속에서도 국정 돌파 정면 선언 李대통령 기득권 저항 주저 말고 꿋꿋이 추진!! 이재명 대통령이 24일 청와대에서 열린 수석보좌관회의에서 기득권 저항이나 부당한 압력에 주저하지 말고 다양하고 창의적인 정책 수단을 과감히 발굴해 추진하겠다고 밝혔습니다…” — 대통령의 발언을 요약·공유하며 지지하는 게시물.",
+                "url": "https://x.com/Lockyjoon/status/2136010281600143668"
+              },
+              {
+                "who": "@6308jhannes",
+                "source": "X",
+                "date": "2026-12-24",
+                "text": "“(속보) 이재명 ‘지방이전 거부 기득권 저항에 주저말고 추진’ 5극 3특 지방분권 대선공약 착착착 지방분권팔이한 것들과 비교불가 이재명은 합니다 적폐기득권 저항 무서워 아무것도 못하는것들과 비교하지마” — 공공기관 지방이전을 대선공약 이행으로 규정하며 지지한 게시물.",
+                "url": "https://x.com/6308jhannes/status/2135977228039274645"
+              },
+              {
+                "who": "@gusim52",
+                "source": "X",
+                "date": "2026-12-24",
+                "text": "“‘독립성이 훼손된다’는 주장 — 독립성은 건물 위치의 문제가 아닙니다. 한국은행의 독립성은 금융통화위원회의 기준금리 결정권, 예산 편성 자율성, 인사 독립성 등 법적·제도적 장치로 보장되는 것이지, 본점이 서울에 있느냐 세종에 있느냐로 좌우되는 것이 아닙니다…” — 호주 중앙은행(캔버라) 사례 등을 들며 이 대통령 발언을 옹호한 장문 게시물.",
+                "url": "https://x.com/gusim52/status/2135909152002334969"
+              },
+              {
+                "who": "한병도 더불어민주당 원내대표",
+                "source": "국회 정책조정회의 (한겨레)",
+                "date": "2026-12-24",
+                "text": "“국회도 제 일을 하겠다… 한국은행과 농협중앙회 등 기관 소재지 등을 규정한 관련 법률 개정에 착수하겠다” — 한겨레는 174개 기관 중 한은 등 18개 기관은 이전을 위해 법령 개정이 필요하다고 전했다.",
+                "url": "https://www.hani.co.kr/arti/politics/politics_general/1293612.html"
+              }
+            ],
+            "note": "12월 24일 확인된 진보 성향 공개 게시물은 ‘기득권 저항’ 발언과 공공기관 지방이전 추진을 지지하고 한은 노조의 독립성 주장을 반박하는 내용이 중심입니다. 한은 이전을 비판하거나 대통령의 침묵을 문제 삼는 진보 성향 개별 게시물은 확인되지 않았습니다 — 미확인."
+          },
+          "right": {
+            "label": "보수 성향 지지층·공개 게시물",
+            "items": [
+              {
+                "who": "정점식 국민의힘 원내대표",
+                "source": "국회 발언 (동아일보)",
+                "date": "2026-12-24",
+                "text": "공공기관 지방 이전 계획에 대해 “공정하고 일관된 선정 기준이 없는 고무줄 잣대”라며 전면 백지화를 주장 — “정부는 불만이 있어도 참고 따르라는 식으로 밀어붙일 게 아니라 이전 대상 선정 및 평가 기준을 투명하게 공개해야 한다”고 요구.",
+                "url": "https://www.donga.com/news/Politics/article/all/20261224/135262738/1"
+              },
+              {
+                "who": "최은석 국민의힘 원내수석대변인",
+                "source": "논평 (한겨레)",
+                "date": "2026-12-24",
+                "text": "금융감독원과 산업은행 등은 서울에 남고 한은은 세종으로 이전하는 것에 대해 “이 무슨 앞뒤가 맞지 않는 정책이냐”고 지적.",
+                "url": "https://www.hani.co.kr/arti/politics/politics_general/1293612.html"
+              },
+              {
+                "who": "@Tesla_Optimus_K",
+                "source": "X",
+                "date": "2026-12-23",
+                "text": "“한은 세종 이전, 노조가 삭발하고 청와대로 간다 … 금감원이랑 국책은행은 빼고 한은만 보낸대. 이재명이 중앙은행 독립성 있는 쪽만 지방으로 쫓아내는 그림이야 … 중앙은행을 공공기관 취급하는 좌파 버릇 그대로야.” — 한은 이전 계획을 비판한 게시물.",
+                "url": "https://x.com/Tesla_Optimus_K/status/2135703924510449886"
+              },
+              {
+                "who": "@kimnnyang2",
+                "source": "X",
+                "date": "2026-12-24",
+                "text": "“NBS에서도 지지율 폭락... 이런데도 정신 못 차리는 이재명 李대통령 국정 지지율 ‘최저치’ 36%…호남, 긍정평가 19%p 하락(종합)[NBS]” — 국정 지지율 최저치 보도를 공유한 게시물.",
+                "url": "https://x.com/kimnnyang2/status/2135970972851478582"
+              },
+              {
+                "who": "@wes0805",
+                "source": "X",
+                "date": "2026-12-24",
+                "text": "“이재명 ‘기득권 저항 주저말고 정책 추진…대학생 집회 언급 無’ … 그렇게 대수롭지않게 여기다가 이대부터 시작해서 결국 박근혜도 쫓겨났다. 니놈은 다를줄 아냐?” — 대학생 시위 침묵을 비판한 게시물.",
+                "url": "https://x.com/wes0805/status/2136056895467405732"
+              }
+            ],
+            "note": "확인된 보수 성향 공개 게시물·발언은 한은 이전 반대(중앙은행 독립성·형평성), 국정 지지율 최저치, 대학생 시국선언 침묵 비판이 중심입니다. 정부의 공공기관 지방이전을 지지하는 보수 성향 개별 게시물은 확인되지 않았습니다 — 미확인."
+          }
+        },
+        "also": [
+          {
+            "title": "이 대통령, 대미 현안 점검 회의 주재…트럼프 ‘무역적자 900억 달러·주한미군’ 압박 대응 논의",
+            "detail": "연합뉴스(12월 24일 19시 1분) 보도에 따르면 이 대통령은 이날 청와대에서 외교·안보 및 경제·통상 부처가 참석한 대미 현안 점검 회의를 주재했다. 지난 18일 마러라고 한미 정상회담에서 트럼프 대통령이 900억 달러 대(對)한국 무역적자를 여러 차례 언급하며 주한미군 철수 가능성까지 거론한 데 대한 대응 방안을 논의한 것으로 관측된다. 회의에는 위성락 국가안보실장·하준경 정책실장과 재정경제부·산업통상부·외교부 관계자가 참석한 것으로 알려졌고, 청와대는 회의 개최 여부에 대해 “확인할 수 없다”고 밝혔다. 한국경제TV(12월 24일)는 이날 매주 목요일 열리는 NSC 상임위원회가 취소됐고 임웅순 외교부 장관이 마코 루비오 국무장관과 20분간 통화했다고 전했다.",
+            "source": "연합뉴스·한국경제TV·뉴시스 (12월 24일)"
+          },
+          {
+            "title": "한은 노조, 국정조사 요구…금융노조 ‘총력투쟁’ 예고",
+            "detail": "한국은행 노조는 12월 24일 본점 로비 집회에서 정부의 한은 지방 이전 추진 과정 전반에 대한 국정조사를 국회에 요구하는 결의문을 채택하고 28일부터 국회에 요구서를 전달하기로 했다. 총파업을 위한 밑작업에도 착수할 계획이다(프레시안·연합뉴스, 12월 24일). 전국금융산업노동조합은 청와대 앞 기자회견에서 농협·수협·산림조합·새마을금고 등 4개 협동조합 중앙회 이전을 규탄하며 전면 백지화까지 총력투쟁을 예고했고, 예금보험공사 노조는 예금보험위원회에 이전 결정 철회 안건 상정을 요구했다(중앙일보·KBS, 12월 24일). 중앙일보는 한은 이전 비용이 최소 9,600억 원, 농협 2조 원 이상, 수협 2,500억 원 이상으로 추산된다고 전했다.",
+            "source": "프레시안·연합뉴스·중앙일보·KBS (12월 24일)"
+          },
+          {
+            "title": "이 대통령 “AI 활용 못하면 도태”…청와대, 내년 직원 AI 역량 테스트",
+            "detail": "김성완 청와대 대변인은 12월 24일 서면 브리핑에서 이 대통령이 “AI(인공지능) 시대에 ‘제2의 빅뱅’이라고 부를 만한 큰 변화가 온다”, “이를 제대로 활용하지 못하면 도태될 수밖에 없다”고 말했다고 밝혔다. 청와대는 새해부터 직원 대상 AI 맞춤형 교육을 실시하고 적절한 시기에 역량 테스트를 진행할 예정이다.",
+            "source": "머니투데이 the300·뉴스1 (12월 24일)"
+          },
+          {
+            "title": "이 대통령, 신년 연하장 4만여 명에게 발송…주제 ‘모두가 잘사는 세상’",
+            "detail": "이 대통령은 12월 24일 각계 주요 인사와 국가유공자, 사회적 배려 계층, 외국 정상, 재외동포 등 4만여 명에게 신년 연하장을 보내 “국민 모두에게 선물 같은 나날이 되도록 보다 치열하게 임하고 보다 세심하게 살피겠다”고 밝혔다. 청와대에 따르면 이번 연하장의 주제는 ‘모두가 잘사는 세상’이다.",
+            "source": "머니투데이 the300 (12월 24일)"
+          },
+          {
+            "title": "대학가, 조희대 탄핵 찬반 공방…‘탄핵 찬성’ 대학생 국회서 파면 촉구",
+            "detail": "조희대 대법원장 탄핵소추에 찬성하는 대학생들이 12월 24일 국회 의원회관에서 토론회를 열고 ‘헌법재판소는 조 대법원장을 파면하라’고 촉구했다(한겨레, 12월 24일). 한편 연세대·이화여대·한국외대 등에서는 조 대법원장 파면 촉구 연서명이 진행되고, 24일 새벽까지 전국 20개 대학이 학생총회에서 탄핵소추 규탄 결의안을 채택했으며, 전날 32개 대학 총학생회가 주최한 집회에는 주최 측 추산 약 8,500명이 모였다(연합뉴스·BBC 코리아, 12월 24일).",
+            "source": "한겨레·연합뉴스·BBC 코리아 (12월 24일)"
+          }
+        ],
+        "links": [
+          {
+            "outlet": "한겨레",
+            "title": "이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”",
+            "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293526.html"
+          },
+          {
+            "outlet": "한겨레",
+            "title": "이 대통령 “업무 독립성, 소재지 따라 결정되는 것 아냐”…한은 겨냥한 듯",
+            "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293523.html"
+          },
+          {
+            "outlet": "한겨레",
+            "title": "위태로운 ‘대통령의 침묵’…점점 더 멀어지는 민심",
+            "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293609.html"
+          },
+          {
+            "outlet": "한겨레",
+            "title": "이 대통령 “공공기관, 국가발전 동참을”…당·정, 후속조처 속도",
+            "url": "https://www.hani.co.kr/arti/politics/politics_general/1293612.html"
+          },
+          {
+            "outlet": "한겨레",
+            "title": "‘탄핵 찬성’ 대학생들, 국회서 “조희대 대법원장 파면” 촉구",
+            "url": "https://www.hani.co.kr/arti/society/society_general/1293619.html"
+          },
+          {
+            "outlet": "오마이뉴스",
+            "title": "'한은 반발'에 목소리 낸 대통령, 대학생 행진엔 거리두기",
+            "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297161"
+          },
+          {
+            "outlet": "프레시안",
+            "title": "李대통령 “공공기관 이전은 역사적 이정표…개별기관 이해관계 넘어야”",
+            "url": "https://www.pressian.com/pages/articles/2026122414292212638"
+          },
+          {
+            "outlet": "프레시안",
+            "title": "삭발식에 국정조사 요구까지, '세종 이전' 반발 거세지는 한은",
+            "url": "https://www.pressian.com/pages/articles/2026122416015996945"
+          },
+          {
+            "outlet": "프레시안",
+            "title": "한국은행 세종으로…정부, 공공기관 174곳 이전 발표",
+            "url": "https://www.pressian.com/pages/articles/2026122310531492700"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "李대통령 “기득권 저항·압력에 주저 말고 꿋꿋이 정책 추진”(종합)",
+            "url": "https://www.yna.co.kr/view/AKR20261224108051001"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "李대통령, 대미 현안 회의 주재…'트럼프 압박' 대응 논의",
+            "url": "https://www.yna.co.kr/view/AKR20261224163600001"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "한은 노조, 세종 이전 추진 과정 국정조사 요구",
+            "url": "https://www.yna.co.kr/view/AKR20261224088100002"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "대학가 '曺탄핵 찬성' 목소리도…견해 달라도 함께 토론·표결",
+            "url": "https://www.yna.co.kr/view/AKR20261224060700004"
+          },
+          {
+            "outlet": "조선비즈",
+            "title": "李, 한국은행 겨냥 \"업무 독립성, 소재지로 결정되는 것 아냐\"",
+            "url": "https://biz.chosun.com/policy/politics/president_office/2026/12/24/RAEUS7NHLBE4DCJT24R7LRTZJ4/"
+          },
+          {
+            "outlet": "동아일보",
+            "title": "李 “업무 독립성은 소재지로 결정되는 것 아냐”…또 한은 질타",
+            "url": "https://www.donga.com/news/Politics/article/all/20261224/135262738/1"
+          },
+          {
+            "outlet": "매일경제",
+            "title": "한은 이전 반발에 … 李 \"독립성은 소재지와 무관\"",
+            "url": "https://www.mk.co.kr/news/politics/12242558"
+          },
+          {
+            "outlet": "뉴스핌",
+            "title": "李 \"새해엔 임기 새로 시작하는 마음가짐\"…대학가 시국선언엔 또 침묵",
+            "url": "https://newspim.com/news/view/20261224000746"
+          },
+          {
+            "outlet": "중앙일보",
+            "title": "금융노조 “총력투쟁” 한은 노조 “국정조사”…지방이전 후폭풍 확산",
+            "url": "https://www.joongang.co.kr/article/25490613"
+          },
+          {
+            "outlet": "TV조선",
+            "title": "李대통령 \"국가 균형 발전은 시대적 과제…모든 공공기관 동참해야\"",
+            "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490172.html"
+          },
+          {
+            "outlet": "머니투데이 the300",
+            "title": "李대통령 \"AI 활용 못하면 도태\"…靑, 새해 직원들 'AI 역량 테스트'",
+            "url": "https://www.mt.co.kr/politics/2026/12/24/2026122418074296413"
+          },
+          {
+            "outlet": "KBS",
+            "title": "한은 노조 “공공기관 이전, 국정조사하라”…금융권 반발 확산",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747555"
+          },
+          {
+            "outlet": "한국경제TV",
+            "title": "李, 극비 對美 현안회의…'마러라고 청구서' 대응 논의",
+            "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=2026122413271"
+          }
+        ]
+      },
+      "us": {
+        "updatedAt": "2026-12-24 07:35 ET",
+        "ko": {
+          "headline": "트럼프 대통령, 1조 4,000억 달러 2026 농업법 서명…SNAP 부정수급 단속 행정명령 동시 서명, 미중 무역휴전 6개월 연장도 발표",
+          "summary": "AP·워싱턴포스트 보도에 따르면, 도널드 트럼프 대통령은 12월 23일(현지시간) 플로리다 마러라고에서 5년짜리 ‘2026 농·식량·국가안보법’(10년간 약 1조 4,000억 달러)에 서명했다. 2018년 이후 첫 포괄 농업법으로 하원 376-43·상원 88-9로 통과했으며, 옥수수 유래 에탄올 E15의 연중 판매 허용, 수입 소고기 원산지 표시, 농업 대출 한도 인상, SNAP(식품지원) 주(州) 비용분담 의무 2년 유예 등을 담았다. 서명에 앞서 트럼프 대통령은 SNAP 부정수급 단속 행정명령에 서명해 주(州)에 오류·부정 지급분 전액 반환, 고오류 주의 적격성 표본 감사 확대(최대 10%), 자가신고 금지, 담당 공무원 연례 필기시험 등을 지시했다(백악관·The New York Times, 12월 23일). 같은 자리에서 트럼프 대통령은 미중 무역휴전(부산 합의)을 당초 2027년 1월 10일에서 2027년 7월 10일까지 6개월 연장한다고 발표했고, 베선트 재무장관과 그리어 USTR 대표는 공동 성명에서 “경제의 불필요한 혼란을 피한다”고 밝혔다(AP·The New York Times·Fox Business, 12월 23~24일). 대중국 AI 칩 수출통제 강화 법안은 하원 331-0·상원 만장일치로 통과돼 트럼프 대통령의 서명을 기다리고 있다(CNBC, 12월 23일).",
+          "keyPoints": [
+            "2026 농업법: 10년간 약 1조 4,000억 달러·1,370쪽, 2018년 이후 첫 5년 농업법 / 하원 376-43·상원 88-9 통과 — E15 연중 판매 허용, 수입 소고기 원산지 표시, 농업 대출 한도 인상, 작물보험 확대 (AP·CNBC·Washington Examiner, 12월 23일)",
+            "SNAP: 농업법이 고오류 주(州) 비용분담 의무를 2년 유예(2025년 ‘원 빅 뷰티풀 빌’의 향후 10년 1,870억 달러 삭감 전망 중 일부) / 트럼프 행정명령은 주에 부정·오류 지급분 전액 반환, 고오류 주 최대 10% 적격성 감사, 자가신고 금지, 담당 공무원 연례 필기시험 지시 — USDA 집계 2025회계연도 전국 SNAP 오류율 10.62%, 부정·오류 지급액 101억 달러 (AP·The Washington Post·New York Post·백악관, 12월 23일)",
+            "미중 무역휴전: 부산 합의를 2027년 7월 10일까지 6개월 연장(당초 2027년 1월 10일 만료) / 대중국 AI 칩 수출통제 강화법은 하원 331-0·상원 만장일치 통과 후 서명 대기, 베이징은 희토류 수출 제한 검토 (The New York Times·Fox Business·CNBC, 12월 23~24일)"
+          ],
+          "left": {
+            "label": "진보·리버럴 측 보도",
+            "outlets": [
+              {
+                "name": "The New York Times",
+                "date": "2026-12-23",
+                "headline": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+                "point": "The New York Times(12월 23일)는 이 법이 내년 1월 민주당의 의회 장악을 앞둔 공화당 3중 권력의 ‘가장 실질적인 양당 성과 중 하나’가 될 것이라며, SNAP 삭감을 둘러싼 수개월의 교착 끝에 2년 유예로 통과했다고 보도했다. 트럼프 대통령이 함께 서명한 행정명령에 대해 ‘연방정부 프로그램의 낭비·부정 근절을 위한 광범위한 추진의 일환으로, 민주당이 장악한 주(州)에 대해 당파적·징벌적이라는 비판을 받아 왔다’고 짚었고, 피터 웰치 상원의원(민주·버몬트)이 “다음 의회가 이번 의회의 공화당이 강요한 SNAP에 대한 극단적 삭감을 되돌릴 시간을 더 벌었다”고 밝혔다고 전했다.",
+                "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+              },
+              {
+                "name": "The Washington Post",
+                "date": "2026-12-23",
+                "headline": "Trump signs farm bill, adding order aimed at food stamp fraud",
+                "point": "The Washington Post(12월 23일)는 트럼프 대통령이 ‘의회의 농업법 위에 자신의 정책을 얹었다’며 ‘일방적 권한을 행사하면서도 내년 1월 들어설 민주당 다수와의 협상을 원한다’고 말했다고 보도했다. 10년간 1조 4,000억 달러 규모의 법안과 함께, 민주당의 요구로 포함된 조항을 상쇄하려는 행정명령에 서명했다고 전했다. 별도 기사(12월 24일)에서는 스티븐 밀러 백악관 비서실장이 소수의 서언진에게 민주당과의 ‘뒷채널’을 허용했다고 보도했다.",
+                "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-signs-farm-bill-adds-his-own-policy-aimed-rooting-out-fraud/"
+              },
+              {
+                "name": "AP",
+                "date": "2026-12-23",
+                "headline": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+                "point": "AP(12월 23일)는 법안을 ‘옥수수 유래 에탄올 사용 확대와 식품지원 지급 변경 유예를 통해 농민과 저소득 가정의 안전망을 보강하는 5년 농업법’으로 요약했다. 양당의 강한 지지 속에 통과됐지만 일부 공화당 의원은 주(州) 비용분담 의무 유예에 반대했다고 전했고, 트럼프 대통령이 서명한 SNAP 행정명령이 ‘농업법으로 바뀐 식품지원 프로그램 규칙을 오히려 완화할 수 있다’고 짚었다. SNAP 변경은 향후 10년간 1,870억 달러 상당의 삭감이 예상됐던 조치였다고 설명했다.",
+                "url": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5"
+              }
+            ],
+            "note": "The New York Times·The Washington Post·AP는 모두 농업법 통과를 양당 타협의 결과로 전하면서, SNAP 비용분담 2년 유예가 민주당 요구로 이뤄졌고 공화당 강경파가 불만을 표시했다는 점, 트럼프 대통령의 SNAP 행정명령이 그 유예를 무력화할 수 있다는 점을 강조했습니다."
+          },
+          "right": {
+            "label": "보수·컨서버티브 측 보도",
+            "outlets": [
+              {
+                "name": "Washington Examiner",
+                "date": "2026-12-23",
+                "headline": "Trump signs farm bill, delaying SNAP cuts for two years",
+                "point": "Washington Examiner(12월 23일)는 ‘2018년 이후 처음으로 농업법이 전면 통과돼 농업계에 절실했던 승리를 안겼다’고 보도하고, 트럼프 대통령의 “오늘 우리 훌륭한 농민과 목축업자들은 이번 크리스마스 시즌에 기뻐할 이유가 하나 더 생겼다. 큰일이다”라는 발언을 인용했다. 하원 프리덤 코커스가 E15 연중 판매와 SNAP 비용분담 유예에 불만을 드러냈고, 민주당의 요구로 2년 유예가 이뤄졌다고 함께 전했다.",
+                "url": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/"
+              },
+              {
+                "name": "New York Post",
+                "date": "2026-12-23",
+                "headline": "Trump targets food stamp fraud after bipartisan farm bill gave NY a $2.3B reprieve",
+                "point": "New York Post(12월 23일)는 트럼프 대통령이 SNAP 부정수급 단속 행정명령에 서명해 뉴욕주에 수십억 달러 부담이 갈 수 있다고 보도했다. 뉴욕주의 SNAP 오류율은 2025회계연도 13.18%로 전국 평균 10.62%를 크게 웃돌며, 행정명령은 오류율 6% 이상 주에 부정 지급분 전액 반환을 요구한다고 전했다. 민주당이 확보한 2년 유예로 뉴욕주가 23억 달러를 아꼈고 뉴욕 주민 260만 명 이상이 매달 SNAP을 받는다고 설명했다.",
+                "url": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/"
+              },
+              {
+                "name": "Fox Business",
+                "date": "2026-12-24",
+                "headline": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+                "point": "Fox Business(12월 24일 0시 1분)는 미중 무역휴전이 2027년 7월 10일까지 6개월 연장돼 ‘경제적 혼란을 피할 시간을 벌었다’고 보도하고, 베선트·그리어의 공동 성명 중 “미중 관계는 그 어느 때보다 강하다”는 부분을 인용했다. 트럼프 대통령이 “(엔비디아) 블랙웰 같은 가장 앞선 칩은 우리가 갖고, 다른 매우 좋은 칩은 전 세계에 수출할 것”이라고 말했다고 전했으며, 칩 수출통제 법안에 서명하면 중국이 희토류 수출 전면 금지까지 검토 중이라고 로이터를 인용해 보도했다.",
+                "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+              }
+            ],
+            "note": "보수 성향 매체들은 농업법을 농업계·농촌에 대한 ‘역사적 승리’로 프레이밍하고, SNAP 행정명령은 납세자 보호·부정수급 차단이라는 관점에서 다뤘습니다. 다만 하원 프리덤 코커스 등 일부 공화당 의원의 반대와 SNAP 비용분담 2년 유예에 대한 비판도 함께 전했습니다."
+          },
+          "reactions": {
+            "left": {
+              "label": "진보 성향·민주당 측 반응",
+              "items": [
+                {
+                  "who": "척 슈머 상원 민주당 원내대표",
+                  "source": "X 게시물 (KTTN/Nebraska Examiner 인용)",
+                  "date": "2026-12-23",
+                  "text": "“상원 민주당은 가정이 굶지 않도록 트럼프의 파괴적인 SNAP 삭감을 2년 유예하는 데 힘써 싸웠다. 이제 트럼프는 가정이 식탁에 음식을 올리기 더 어렵게 만드는 또 하나의 조치를 취하고 있다. 우리의 새 민주당 다수는 배고픈 아이들, 가정, 노인, 재향군인을 보호하기 위해 싸우기를 멈추지 않을 것이다.” — 서명식이 진행되는 동안 X에 올린 글.",
+                  "url": "https://www.kttn.com/trump-signs-farm-bill-and-issues-order-affecting-snap-cost-delays/"
+                },
+                {
+                  "who": "앤지 크레이그 하원 농업위원회 간사(민주·미네소타)",
+                  "source": "성명 (KTTN/Nebraska Examiner 인용)",
+                  "date": "2026-12-23",
+                  "text": "트럼프 행정명령을 “크리스마스 이틀 전에 서명된 또 하나의 미국의 배고픈 사람들에 대한 공격”이라고 규정하며 “이 행정명령은 SNAP 신청에 더 많은 관료적 절차를 더하고, 주 예산을 압박하며, 주·카운티 공무원들에게 불필요하고 모욕적인 시험을 지워 배고픈 노인·일하는 부모·재향군인·장애인에게 식사를 제공하는 데 새로운 장벽을 만들 것”이라고 비판.",
+                  "url": "https://www.kttn.com/trump-signs-farm-bill-and-issues-order-affecting-snap-cost-delays/"
+                },
+                {
+                  "who": "피터 웰치 상원의원(민주·버몬트)",
+                  "source": "성명 (The New York Times 인용)",
+                  "date": "2026-12-23",
+                  "text": "“이 법안은 다음 의회가 이번 의회의 공화당이 강요한 SNAP에 대한 극단적 삭감을 되돌릴 시간을 더 주는 것”이라며 “법안은 완벽하지 않고, 농민들이 농사를 이어가는 데 필요한 것을 갖추도록 앞으로 몇 년간 더 할 일이 있다”고 밝힘.",
+                  "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+                },
+                {
+                  "who": "에이미 클로부샤르 상원의원(민주·미네소타)",
+                  "source": "성명 (The New York Times 인용)",
+                  "date": "2026-12-23",
+                  "text": "“우리는 식품값 때문에 고통받는 주·카운티와 사람들을 SNAP 비용 전가에서 구했다. 동시에 농산물 시장에도 어느 정도 안정을 만들었다. 관세와 비료값, 이란 전쟁을 해결하지는 못하지만 안정은 만들 것이다”라고 말함.",
+                  "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+                }
+              ],
+              "note": "확인된 진보 진영 반응은 민주당 지도부·의원들의 SNAP 행정명령 비판과 2년 유예 성과 강조가 중심이며, 진보 성향 개별 X 게시물은 확인된 것이 없습니다 — 미확인."
+            },
+            "right": {
+              "label": "보수 성향·공화당 측 반응",
+              "items": [
+                {
+                  "who": "도널드 트럼프 대통령",
+                  "source": "마러라고 서명식 발언 (New York Post·Fox News)",
+                  "date": "2026-12-23",
+                  "text": "“내 행정부 아래서 우리는 사기꾼이 아니라 농민을 보호할 것이다”라며 행정명령이 주(州)에 “부정수급이 만연한 주는 매년 식품지원 명단의 최대 10%까지 적격성을 감사하고, 발견된 절도에 대해 납세자에게 환급하도록 요구”할 것이라고 말함. 또 “40년 만에 어느 대통령도 하지 못한 일, 두 번째 농업법을 통과시켰다”고 말함.",
+                  "url": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/"
+                },
+                {
+                  "who": "브룩 롤린스 농무장관",
+                  "source": "백악관 기자 통화 (Agri-Pulse)",
+                  "date": "2026-12-23",
+                  "text": "“지난 몇 년간 시스템에 너무나 극심한 부정이 있었다”며 “그에 대한 해결책을 찾기 위해 가능한 모든 수단을 동원하는 것이 이 행정부와 백악관의 현재 초점”이라고 말함.",
+                  "url": "https://www.agri-pulse.com/articles/25695-trump-to-issue-executive-order-aimed-at-snap-after-signing-farm-bill"
+                },
+                {
+                  "who": "앨리슨 슈스터 백악관 대변인",
+                  "source": "성명 (CNBC 인용)",
+                  "date": "2026-12-23",
+                  "text": "“이번 위대한 조치는 오늘 오후 농업법 서명과 함께, 미국인들이 그리고 범죄 사기꾼들이 아니라, 세계에서 가장 풍부하고 저렴한 식품 공급을 계속 누릴 수 있도록 싸우는 것을 그 무엇도 막을 수 없다는 것을 증명한다”고 밝힘.",
+                  "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+                },
+                {
+                  "who": "@ConstitustionX",
+                  "source": "X",
+                  "date": "2026-12-24",
+                  "text": "“사기꾼들에게 더 이상 공짜는 없다! 트럼프 대통령이 마러라고에서 역사적인 2026 농업법과 SNAP 부정수급에 대한 전면적 연방 단속을 시작하는 강력한 행정명령에 잇달아 서명했다… ‘내 행정부 아래서 우리는 사기꾼이 아니라 농민을 보호할 것이다!’” — 트럼프의 발언을 인용하며 행정명령을 지지한 게시물.",
+                  "url": "https://x.com/ConstitustionX/status/2136064343892529535"
+                },
+                {
+                  "who": "@RichardSims",
+                  "source": "X",
+                  "date": "2026-12-24",
+                  "text": "“이것은 농업법이 아니다. 이것은 SNAP 법이다. 나는 트럼프 대통령에게도 실망했고, 여러분이 이 쓰레기를 홍보하는 것에도 실망했다!” — SNAP 비용분담 유예 등에 반대하는 보수 성향 게시물.",
+                  "url": "https://x.com/RichardSims/status/2136071075251503263"
+                }
+              ],
+              "note": "확인된 보수 성향 반응은 트럼프 대통령·롤린스 장관·백악관의 ‘부정수급과의 전쟁’ 프레이밍과 지지 게시물이 중심이며, 동시에 SNAP 비용분담 2년 유예를 두고 ‘공화당이 팔렸다’고 비판하는 보수 성향 X 게시물도 확인됩니다."
+            }
+          },
+          "also": [
+            {
+              "title": "트럼프, 이란에 “행동 바꾸지 않으면 끝장낼 것” 경고",
+              "detail": "트럼프 대통령은 12월 23일 마러라고에서 농업법 서명을 앞두고 “잘 행동하길 바란다. 그렇지 않으면 우리가 끝장낼 것이다. 그들은 막다른 길 끝에 있다”고 이란을 경고했다. 같은 자리에서 “역사상 가장 위대한 해상 봉쇄”라며 호르무즈 해협 원유 수송이 전쟁 전보다 늘었다고 주장하기도 했다(아나돌루, 12월 24일).",
+              "source": "Anadolu Agency (12월 23~24일)"
+            },
+            {
+              "title": "백악관, 민주당과 ‘뒷채널’ 가동…밀러 비서실장이 일부 참모에 허용",
+              "detail": "The Washington Post(12월 24일) 보도에 따르면 스티븐 밀러 백악관 비서실장이 소수의 서언진에게 민주당과의 비공식 접촉을 허용했으며, 백악관은 내년 1월 민주당이 의회를 장악한 뒤 성사 가능한 거래를 타진하고 있다. 다만 민주당은 우선 새로운 의회에서 표적 법안들을 발의해 시험에 나설 계획이어서 반응은 불확실하다고 전했다.",
+              "source": "The Washington Post (12월 24일)"
+            },
+            {
+              "title": "플로리다 연방법원, 트럼프 마이애미 대통령도서관 소송 기각",
+              "detail": "플로리다 연방지방법원의 로돌포 루이스 판사는 12월 23일 트럼프 대통령의 마이애미 대통령도서관 건설을 막아달라는 소송을 ‘실제적이고 임박한 피해’를 입증하지 못했다며 기각했다. 판사는 “어떤 것이 마음에 들지 않는다고 해서 소송으로 막을 수 있는 것은 아니다”라고 썼다(로이터·NBC뉴스, 12월 24일).",
+              "source": "Reuters · NBC News (12월 23~24일)"
+            },
+            {
+              "title": "UAE 측 투자자들, 트럼프 가문 가상화폐 업체 지분 49% 포기…미국 자선신탁에 기부",
+              "detail": "아랍에미리트(UAE) 정부는 12월 23일 셰이크 타흐눈 빈 자이드 알나흐얀 국가안보보좌관과 연계된 투자자들이 트럼프 가문이 공동 설립한 월드리버티파이낸셜 지분 49%를 미국 보건·교육 신탁에 취소 불가능한 방식으로 기부했다고 밝혔다. 2025년 1월 취임 직전 5억 달러에 인수한 지분으로, 민주당의 의회 조사가 예고된 가운데 이뤄진 처분이라고 WSJ·AP는 전했다(AP·NBC뉴스, 12월 23일).",
+              "source": "AP · NBC News · WSJ (12월 23일)"
+            },
+            {
+              "title": "크리스마스 이브 겨울폭풍에 여행 차질…러시아·우크라이나 48시간 휴전 시작",
+              "detail": "NBC뉴스(12월 24일)에 따르면 강한 겨울폭풍이 중서부를 강타해 미네소타 등지에서 수백 건의 교통사고가 나고 크리스마스 이브 여행이 차질을 빚고 있다. 우크라이나는 러시아·우크라이나 휴전에 회의적인 반응을 보이면서도 48시간 휴전이 시작됐다고 전했다.",
+              "source": "NBC News (12월 24일)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "The New York Times",
+              "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+              "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "Trump signs farm bill, adding order aimed at food stamp fraud",
+              "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-signs-farm-bill-adds-his-own-policy-aimed-rooting-out-fraud/"
+            },
+            {
+              "outlet": "AP",
+              "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+              "url": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Donald Trump signs farm bill, order targeting food stamp fraud",
+              "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/"
+            },
+            {
+              "outlet": "CNBC",
+              "title": "Trump signs farm bill into law on Wednesday",
+              "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+            },
+            {
+              "outlet": "POLITICO",
+              "title": "Trump signs bipartisan farm bill into law",
+              "url": "https://www.politico.com/news/2026/12/23/trump-signs-bipartisan-farm-bill-into-law-01227162"
+            },
+            {
+              "outlet": "Washington Examiner",
+              "title": "Trump signs farm bill, delaying SNAP cuts for two years",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "Trump targets food stamp fraud after bipartisan farm bill gave NY a $2.3B reprieve",
+              "url": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/"
+            },
+            {
+              "outlet": "Fox Business",
+              "title": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+              "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+            },
+            {
+              "outlet": "Washington Examiner",
+              "title": "Trump, Xi agree to six-month extension of US-China trade deal",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4844039/trump-xi-agree-to-6-month-extension-of-us-china-trade-deal/"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "US trade truce with China extended for 6 months, Trump says",
+              "url": "https://nypost.com/2026/12/23/us-news/us-trade-truce-with-china-extended-for-6-months-trump-says/"
+            },
+            {
+              "outlet": "AP",
+              "title": "US and China agree to extend their trade truce for 6 months",
+              "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061"
+            },
+            {
+              "outlet": "CNBC",
+              "title": "Trump’s U.S.-China trade truce extended by six months, Bessent says",
+              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+            },
+            {
+              "outlet": "The White House",
+              "title": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
+              "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/"
+            },
+            {
+              "outlet": "The White House",
+              "title": "Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/"
+            },
+            {
+              "outlet": "Anadolu Agency",
+              "title": "Trump warns Iran to 'behave' or face further US action",
+              "url": "https://www.aa.com.tr/en/us-israel-iran-war/trump-warns-iran-to-behave-or-face-further-us-action/4169242"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "White House opens back channel with Democrats as Trump faces new reality",
+              "url": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/"
+            },
+            {
+              "outlet": "NBC News",
+              "title": "Judge dismisses lawsuit to block Trump’s presidential library in Florida",
+              "url": "https://www.nbcnews.com/politics/donald-trump/judge-dismisses-lawsuit-block-trumps-presidential-library-florida-rcna616263"
+            },
+            {
+              "outlet": "AP",
+              "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+              "url": "https://apnews.com/article/trump-crypto-uae-fbdfe5a466c5b2edd042b62290bac7ed"
+            },
+            {
+              "outlet": "NBC News",
+              "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins",
+              "url": "https://www.nbcnews.com/news/us-news/winter-storm-us-russia-ukraine-christmas-ceasefire-morning-rundown-rcna616262"
+            }
+          ]
+        },
+        "en": {
+          "headline": "Trump signs $1.4 trillion 2026 farm bill and a SNAP fraud executive order at Mar-a-Lago — and announces a six-month extension of the U.S.–China trade truce",
+          "summary": "President Donald Trump signed a five-year, roughly $1.4 trillion farm bill — the Farm, Food, and National Security Act of 2026 — at his Mar-a-Lago club in Florida on Dec. 23, AP and The Washington Post reported. The first comprehensive farm bill since 2018 cleared the House 376-43 and the Senate 88-9; it allows year-round E15 ethanol sales, requires country-of-origin labels on imported beef, raises farm loan limits and delays for two years a requirement that states with high error rates share SNAP benefit costs. Moments before signing the bill, Trump signed an executive order directing the Agriculture Department to recover from states the full value of SNAP benefits improperly issued through negligence or fraud, expand quality-control sampling (up to 10% of rolls in high-error states), bar self-attestation by applicants and require annual written exams for state eligibility workers (The White House and The New York Times, Dec. 23). At the same event, Trump announced a six-month extension of the U.S.–China trade truce (the Busan Agreement) through July 10, 2027, from its Jan. 10 expiry; Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said in a joint statement that it 'avoids unnecessary disruption to the economy' (AP, The New York Times and Fox Business, Dec. 23–24). A bipartisan bill tightening AI chip export controls toward China passed the House 331-0 and the Senate unanimously and awaits Trump's signature (CNBC, Dec. 23).",
+          "keyPoints": [
+            "2026 farm bill: about $1.4 trillion over 10 years, 1,370 pages, first five-year farm bill since 2018 / passed the House 376-43 and the Senate 88-9 — year-round E15 ethanol sales, country-of-origin labels on imported beef, higher farm loan limits, expanded crop insurance (AP, CNBC, Washington Examiner, Dec. 23)",
+            "SNAP: the bill delays for two years a state cost-sharing requirement tied to error rates (part of the 2025 One Big Beautiful Bill law's projected $187 billion in 10-year SNAP cuts) / Trump's executive order requires states to repay improper payments, audits up to 10% of rolls in high-error states, bars self-attestation and requires annual written exams for eligibility staff — USDA put the FY2025 national SNAP error rate at 10.62% and improper payments at $10.1 billion (AP, The Washington Post, New York Post, The White House, Dec. 23)",
+            "U.S.–China trade truce: the Busan Agreement was extended six months through July 10, 2027 (it was set to expire Jan. 10) / the AI chip export-control bill passed the House 331-0 and the Senate unanimously and awaits Trump's signature; Beijing is weighing rare-earth export restrictions (The New York Times, Fox Business, CNBC, Dec. 23–24)"
+          ],
+          "left": {
+            "label": "Left / progressive coverage",
+            "outlets": [
+              {
+                "name": "The New York Times",
+                "date": "2026-12-23",
+                "headline": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+                "point": "The New York Times (Dec. 23) described the law as likely to be 'one of the most substantial bipartisan achievements' of the GOP trifecta that ends when Democrats take Congress in January, and noted that it passed only after months of deadlock over SNAP cuts were resolved with a two-year delay. It said the accompanying executive order 'reflects a wider push by the Trump administration to root out fraud and waste in government programs, an effort that has been criticized as partisan and punitive against Democratic-controlled states,' and quoted Sen. Peter Welch (D-Vt.) saying the bill would give lawmakers 'more time to roll back the extreme cuts to SNAP imposed by Republicans this Congress.'",
+                "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+              },
+              {
+                "name": "The Washington Post",
+                "date": "2026-12-23",
+                "headline": "Trump signs farm bill, adding order aimed at food stamp fraud",
+                "point": "The Washington Post (Dec. 23) reported that Trump 'added his own policy on top of Congress's farm bill ... asserting his unilateral authority while saying he wants to negotiate deals with the incoming Democratic majority,' and that he issued an executive order aimed at offsetting a provision included at Democrats' insistence. A separate story (Dec. 24) reported that White House Chief of Staff Stephen Miller has empowered a handful of West Wing staffers to back-channel with Democrats.",
+                "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-signs-farm-bill-adds-his-own-policy-aimed-rooting-out-fraud/"
+              },
+              {
+                "name": "AP",
+                "date": "2026-12-23",
+                "headline": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+                "point": "AP (Dec. 23) summarized the law as aiming 'to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for farmers and low-income families by delaying changes to food-assistance payments.' It noted strong bipartisan support though some Republicans opposed delaying the state cost-sharing requirement, and said Trump's SNAP executive order was 'potentially softening the food assistance program rules that were modified when the farm bill was passed.' The SNAP changes had been projected to cut $187 billion over 10 years.",
+                "url": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5"
+              }
+            ],
+            "note": "The New York Times, The Washington Post and AP all framed the farm bill as a bipartisan compromise while stressing that the two-year SNAP cost-shift delay was won by Democrats, that some conservative Republicans objected, and that Trump's SNAP order could undercut the delay."
+          },
+          "right": {
+            "label": "Right / conservative coverage",
+            "outlets": [
+              {
+                "name": "Washington Examiner",
+                "date": "2026-12-23",
+                "headline": "Trump signs farm bill, delaying SNAP cuts for two years",
+                "point": "Washington Examiner (Dec. 23) reported the bill 'hands the agriculture industry a much-needed win' as the first farm bill fully passed since 2018, quoting Trump: 'Today, our great farmers and ranchers have one more reason to be joyful this Christmas season, as I sign the 2026 farm bill into law.' It noted the House Freedom Caucus was displeased that the bill included year-round E15 sales and that some House Republicans were upset about the two-year delay in SNAP cost-sharing won by Democrats.",
+                "url": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/"
+              },
+              {
+                "name": "New York Post",
+                "date": "2026-12-23",
+                "headline": "Trump targets food stamp fraud after bipartisan farm bill gave NY a $2.3B reprieve",
+                "point": "New York Post (Dec. 23) led with Trump's executive order on SNAP fraud and its potential cost to New York, noting the state's SNAP payment error rate was 13.18% in fiscal 2025 versus a national average of 10.62%, and that the order requires states with error rates of 6% or higher to repay the full value of improper benefits. It said the two-year delay Democrats negotiated saved New York $2.3 billion, with more than 2.6 million New Yorkers relying on SNAP each month.",
+                "url": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/"
+              },
+              {
+                "name": "Fox Business",
+                "date": "2026-12-24",
+                "headline": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+                "point": "Fox Business (Dec. 24, 12:01 a.m. EST) said the six-month truce extension through July 10, 2027 'buys time to avoid economic disruption' as Trump weighs the bipartisan chip bill, and quoted the Bessent–Greer statement that 'the US-China relationship is the strongest it has ever been.' It reported Trump saying the U.S. would 'keep the most advanced chips like the (Nvidia) Blackwell, etc., for ourselves while exporting other very good chips all throughout the world,' and cited Reuters that Beijing is weighing sweeping rare-earth restrictions, including a possible outright ban, if he signs the bill.",
+                "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+              }
+            ],
+            "note": "Conservative outlets framed the farm bill as a historic win for farmers and rural America and covered the SNAP order as taxpayer protection and anti-fraud enforcement, while also noting objections from the House Freedom Caucus and other Republicans to the two-year SNAP cost-sharing delay."
+          },
+          "reactions": {
+            "left": {
+              "label": "Progressive-leaning and Democratic reactions",
+              "items": [
+                {
+                  "who": "Sen. Chuck Schumer (Senate Democratic leader)",
+                  "source": "X post (quoted by KTTN/Nebraska Examiner)",
+                  "date": "2026-12-23",
+                  "text": "\"Senate Democrats fought hard to secure a 2-year delay to Trump's devastating SNAP cuts to help keep families fed. Now, Trump is taking yet another step to make it harder for families to put food on the table... Our new Democratic majority will not stop fighting to protect hungry children, families, seniors, and veterans.\" — posted on X as the signing ceremony was underway.",
+                  "url": "https://www.kttn.com/trump-signs-farm-bill-and-issues-order-affecting-snap-cost-delays/"
+                },
+                {
+                  "who": "Rep. Angie Craig (ranking Democrat, House Agriculture Committee)",
+                  "source": "Statement (quoted by KTTN/Nebraska Examiner)",
+                  "date": "2026-12-23",
+                  "text": "Called the executive order signed \"two days before Christmas\" \"another attack against America's hungry,\" adding: \"This executive order will add more red tape to SNAP applications, strain state budgets and burden state and county employees with unnecessary, demeaning exams – all to create new barriers to feeding hungry seniors, working parents, veterans and disabled Americans.\"",
+                  "url": "https://www.kttn.com/trump-signs-farm-bill-and-issues-order-affecting-snap-cost-delays/"
+                },
+                {
+                  "who": "Sen. Peter Welch (D-Vt.)",
+                  "source": "Statement (quoted by The New York Times)",
+                  "date": "2026-12-23",
+                  "text": "\"The bill gives lawmakers in the next Congress more time to roll back the extreme cuts to SNAP imposed by Republicans this Congress... The bill isn't perfect, and we have more work to do in the coming years to ensure farmers have what they need to keep farming.\"",
+                  "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+                },
+                {
+                  "who": "Sen. Amy Klobuchar (D-Minn.)",
+                  "source": "Statement (quoted by The New York Times)",
+                  "date": "2026-12-23",
+                  "text": "\"We saved the states, counties and people who are suffering because of food prices from these major cost shifts on SNAP. But we also created some stability in the farm market. It's not going to fix the tariffs and the fertilizer, or the war in Iran, but it is going to create that stability.\"",
+                  "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+                }
+              ],
+              "note": "Verified progressive-leaning reactions are statements from Democratic leaders and lawmakers criticizing the SNAP order and crediting the two-year delay; no individual progressive-leaning X posts on the farm bill were verified — unconfirmed."
+            },
+            "right": {
+              "label": "Conservative-leaning and Republican reactions",
+              "items": [
+                {
+                  "who": "President Donald Trump",
+                  "source": "Remarks at Mar-a-Lago signing (New York Post, Fox News)",
+                  "date": "2026-12-23",
+                  "text": "\"Under my administration, we will protect farmers, not fraudsters,\" saying the order would \"require states with rampant fraud to audit the eligibility of up to 10% of their food stamp rolls each year and force them to reimburse taxpayers for any theft that's discovered.\" He also said, \"I'm doing what no president has done in 40 years ... getting a second farm bill across the finish line. And this one is the best one ever approved.\"",
+                  "url": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/"
+                },
+                {
+                  "who": "Agriculture Secretary Brooke Rollins",
+                  "source": "White House press call (quoted by Agri-Pulse)",
+                  "date": "2026-12-23",
+                  "text": "\"I think what we've seen over the last couple of years is just such an extreme amount of fraud in the system, and so taking every tool and the potential toolkit to solve for that is the current focus of this administration and certainly this White House.\"",
+                  "url": "https://www.agri-pulse.com/articles/25695-trump-to-issue-executive-order-aimed-at-snap-after-signing-farm-bill"
+                },
+                {
+                  "who": "White House spokesperson Allison Schuster",
+                  "source": "Statement (quoted by CNBC)",
+                  "date": "2026-12-23",
+                  "text": "\"This major step, in combination with signing the Farm Bill this afternoon, proves that nothing will stop President Trump from fighting to guarantee Americans, not criminal fraudsters, can continue to enjoy the most abundant and affordable food supply in the world.\"",
+                  "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+                },
+                {
+                  "who": "@ConstitustionX",
+                  "source": "X",
+                  "date": "2026-12-24",
+                  "text": "\"NO MORE FREEBIES FOR FRAUDSTERS! President Trump just dropped the hammer at Mar-a-Lago — signing the historic 2026 Farm Bill AND a brutal new Executive Order launching an ALL-OUT federal crackdown on SNAP fraud! 'Under my administration, we will protect FARMERS, not FRAUDSTERS!'\" — post cheering the executive order.",
+                  "url": "https://x.com/ConstitustionX/status/2136064343892529535"
+                },
+                {
+                  "who": "@RichardSims",
+                  "source": "X",
+                  "date": "2026-12-24",
+                  "text": "\"This is not a farm bill. This is a snap bill. I'm disappointed in President Trump and I'm disappointed in you promoting this garbage!\" — conservative-leaning post objecting to the SNAP cost-sharing delay.",
+                  "url": "https://x.com/RichardSims/status/2136071075251503263"
+                }
+              ],
+              "note": "Verified conservative-leaning reactions center on the Trump administration's anti-fraud framing and supportive X posts; some conservative-leaning X users also criticized the farm bill over the two-year SNAP cost-sharing delay."
+            }
+          },
+          "also": [
+            {
+              "title": "Trump warns Iran to 'behave' or face further US action",
+              "detail": "Ahead of signing the farm bill at Mar-a-Lago on Dec. 23, Trump said: \"Hopefully, they'll behave. Otherwise, we'll just finish it off. They are at the end of the line.\" He also described the U.S. naval blockade as \"the single greatest naval blockade in history\" and claimed more oil was moving through the Strait of Hormuz than before the war (Anadolu Agency, Dec. 24).",
+              "source": "Anadolu Agency (Dec. 23–24)"
+            },
+            {
+              "title": "White House opens back channel with Democrats; Miller empowers staffers",
+              "detail": "The Washington Post (Dec. 24) reported that White House Chief of Staff Stephen Miller has empowered a handful of West Wing staffers to back-channel with Democrats as the White House explores potential deals with a wary Congress. Democrats plan to introduce targeted bills first as a test, so their response remains uncertain.",
+              "source": "The Washington Post (Dec. 24)"
+            },
+            {
+              "title": "Florida judge dismisses lawsuit to block Trump's Miami presidential library",
+              "detail": "U.S. District Judge Rodolfo Ruiz on Dec. 23 dismissed a lawsuit by a Miami nonprofit, a college student and two nearby residents seeking to block Trump's planned presidential library in downtown Miami, finding they had not shown 'actual and imminent harm.' \"Just because you dislike something doesn't mean you can sue to stop it from happening,\" he wrote (Reuters and NBC News, Dec. 24).",
+              "source": "Reuters · NBC News (Dec. 23–24)"
+            },
+            {
+              "title": "UAE-linked investors donate 49% stake in Trump family's World Liberty Financial to U.S. trust",
+              "detail": "The UAE government said Dec. 23 that investors tied to national security adviser Sheikh Tahnoon bin Zayed Al Nahyan had donated their 49% stake in World Liberty Financial — bought for $500 million days before Trump's January 2025 inauguration — to the U.S. Health and Education Trust, overseen by former Sen. Tom Harkin, as Democrats prepare oversight. AP, NBC News and WSJ reported the move.",
+              "source": "AP · NBC News · WSJ (Dec. 23)"
+            },
+            {
+              "title": "Stormy Christmas Eve snarls travel; Russia-Ukraine 48-hour holiday ceasefire begins",
+              "detail": "NBC News (Dec. 24) reported that a powerful winter storm hit the Midwest, causing hundreds of crashes in Minnesota and disrupting Christmas Eve travel, and that a 48-hour Russia-Ukraine ceasefire had begun even as Ukrainians remained skeptical.",
+              "source": "NBC News (Dec. 24)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "The New York Times",
+              "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+              "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "Trump signs farm bill, adding order aimed at food stamp fraud",
+              "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-signs-farm-bill-adds-his-own-policy-aimed-rooting-out-fraud/"
+            },
+            {
+              "outlet": "AP",
+              "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+              "url": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Donald Trump signs farm bill, order targeting food stamp fraud",
+              "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/"
+            },
+            {
+              "outlet": "CNBC",
+              "title": "Trump signs farm bill into law on Wednesday",
+              "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+            },
+            {
+              "outlet": "POLITICO",
+              "title": "Trump signs bipartisan farm bill into law",
+              "url": "https://www.politico.com/news/2026/12/23/trump-signs-bipartisan-farm-bill-into-law-01227162"
+            },
+            {
+              "outlet": "Washington Examiner",
+              "title": "Trump signs farm bill, delaying SNAP cuts for two years",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "Trump targets food stamp fraud after bipartisan farm bill gave NY a $2.3B reprieve",
+              "url": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/"
+            },
+            {
+              "outlet": "Fox Business",
+              "title": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+              "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+            },
+            {
+              "outlet": "Washington Examiner",
+              "title": "Trump, Xi agree to six-month extension of US-China trade deal",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4844039/trump-xi-agree-to-6-month-extension-of-us-china-trade-deal/"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "US trade truce with China extended for 6 months, Trump says",
+              "url": "https://nypost.com/2026/12/23/us-news/us-trade-truce-with-china-extended-for-6-months-trump-says/"
+            },
+            {
+              "outlet": "AP",
+              "title": "US and China agree to extend their trade truce for 6 months",
+              "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061"
+            },
+            {
+              "outlet": "CNBC",
+              "title": "Trump's U.S.-China trade truce extended by six months, Bessent says",
+              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+            },
+            {
+              "outlet": "The White House",
+              "title": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
+              "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/"
+            },
+            {
+              "outlet": "The White House",
+              "title": "Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/"
+            },
+            {
+              "outlet": "Anadolu Agency",
+              "title": "Trump warns Iran to 'behave' or face further US action",
+              "url": "https://www.aa.com.tr/en/us-israel-iran-war/trump-warns-iran-to-behave-or-face-further-us-action/4169242"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "White House opens back channel with Democrats as Trump faces new reality",
+              "url": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/"
+            },
+            {
+              "outlet": "NBC News",
+              "title": "Judge dismisses lawsuit to block Trump's presidential library in Florida",
+              "url": "https://www.nbcnews.com/politics/donald-trump/judge-dismisses-lawsuit-block-trumps-presidential-library-florida-rcna616263"
+            },
+            {
+              "outlet": "AP",
+              "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+              "url": "https://apnews.com/article/trump-crypto-uae-fbdfe5a466c5b2edd042b62290bac7ed"
+            },
+            {
+              "outlet": "NBC News",
+              "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins",
+              "url": "https://www.nbcnews.com/news/us-news/winter-storm-us-russia-ukraine-christmas-ceasefire-morning-rundown-rcna616262"
             }
           ]
         }
