@@ -1,5 +1,5 @@
 {
-  "defaultDate": "2026-12-24",
+  "defaultDate": "2026-12-25",
   "editions": {
     "2026-12-22": {
       "date": "2026-12-22",
@@ -2405,6 +2405,791 @@
               "outlet": "NBC News",
               "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins",
               "url": "https://www.nbcnews.com/news/us-news/winter-storm-us-russia-ukraine-christmas-ceasefire-morning-rundown-rcna616262"
+            }
+          ]
+        }
+      }
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "kr": {
+        "updatedAt": "2026-12-25 08:05 ET",
+        "headline": "이재명 대통령, 성탄 메시지로 “국민께 성과로 보답”…조희대 대법원장 탄핵·대학생 궐기엔 언급 없이 / 진도 해상 선박 충돌엔 해양오염 대응 긴급 지시",
+        "summary": "연합뉴스·한겨레 보도에 따르면, 이재명 대통령은 12월 25일 성탄절을 맞아 엑스(X)에 메시지를 올려 “모든 국민이 평화롭고 안전한 일상을 누리고, 오늘보다 더 나은 내일을 꿈꾸며 지낼 수 있는 나라를 만들기 위해 매 순간 더욱 치열하게 국정에 임하겠다”며 “언제나 국정의 나침반이 되어주신 국민 여러분께 성과로 보답할 수 있도록 최선을 다해 일하겠다”고 밝혔다. 이 대통령 부부는 이날 낮 서울 새문안교회 성탄 예배와 오후 명동대성당 성탄대축일 미사(정순택 대주교 집전)에 잇달아 참석해 국민의 평안과 화합을 기원하고 2027 세계청년대회에 대한 정부 지원을 약속했으며(청와대 브리핑·한겨레, 12월 25일), 같은 날 오전 진도 해상 선박 충돌 사고에는 해양오염 확산 방지에 가용 자원을 총동원하라고 지시했다(연합뉴스, 12월 25일). 그러나 조희대 대법원장 탄핵소추와 이를 규탄하는 대학생·시민의 움직임, 한준호 행정안전부 장관 임명 논란에 대해서는 이 메시지에서 언급하지 않았고(TV조선·매일경제, 12월 25일), 국민의힘은 “선택적 침묵”이라고 비판했다(JTBC·TV조선, 12월 24~25일).",
+        "keyPoints": [
+          "12월 25일 성탄 메시지(엑스) — 새문안교회 성탄 예배(낮)·명동대성당 성탄대축일 미사(오후, 정순택 대주교 집전, 2년 연속 참석), “2027 세계청년대회” 정부 지원 약속 (청와대 브리핑·연합뉴스, 12월 25일)",
+          "12월 23일 신촌~여의도 총궐기 집회 주최 측 추산 대학생·시민 8,500여 명 / 12월 25일까지 21개 대학 탄핵 규탄안 가결, 30여 개 대학 학생총회 예고, 12월 27일 중·고생 400여 명 교복 행진 예고(참석 확정 402명) (TV조선·JTBC·연합뉴스, 12월 23~25일)",
+          "12월 25일 오전 4시 20분께 진도군 동거차도 남쪽 3.7㎞ 해상에서 4,006톤급 케미컬 운반선과 7,333톤급 석유제품운반선 충돌 — 인명 피해 없음, 유류탱크 파공으로 벙커C유 유출(탱크 적재량 약 648㎘), 이 대통령 방제 총력·인원 안전·어민 연락 지시 (연합뉴스·CBS노컷뉴스, 12월 25일)"
+        ],
+        "left": {
+          "label": "진보·좌파 측 보도",
+          "outlets": [
+            {
+              "name": "한겨레",
+              "date": "2026-12-25",
+              "headline": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다”",
+              "point": "한겨레(12월 25일 10시 22분 수정) 보도에 따르면 이 대통령은 엑스에 “가장 낮은 곳으로 오셔서 가장 약한 이들의 곁을 지키신 예수님의 크나큰 사랑을 되새기는 성탄절”이라며 “국민의 목소리에 귀 기울이고 소외된 이들의 삶을 보듬으며 모두가 사랑과 평화로 충만할 수 있는 세상을 만드는 것은 정치의 책임이기도 하다”고 밝혔다. 이어 “위대한 국민 여러분 덕분에 대한민국은 숱한 위기 속에서도 길을 잃지 않고 전진할 수 있었다”며 “국정의 나침반이 되어주신 국민 여러분께 성과로 보답할 수 있도록 최선을 다해 일하겠다”고 했다.",
+              "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293654.html"
+            },
+            {
+              "name": "한겨레",
+              "date": "2026-12-25",
+              "headline": "이 대통령 부부, 성탄 미사·예배 참석…국민 평안과 화합 기원",
+              "point": "한겨레(12월 25일 19시 12분 수정) 보도에 따르면 이 대통령 부부는 이날 오후 명동대성당에서 정순택 대주교 집전 성탄대축일 미사에, 낮에는 서울 새문안교회 예배에 참석했다. 청와대 대변인은 “별도의 의전이나 특별한 순서 없이 오랜 세월 우리 사회와 함께해 온 개신교의 사랑과 봉사, 나눔의 정신을 기렸다”고 전했다. 환담에서 정 대주교가 2027 세계청년대회를 “역사상 가장 많은 외국인이 오는 행사”라고 소개하자 이 대통령은 “정부도 행사를 적극 지원해드리겠다”고 약속했다.",
+              "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293725.html"
+            },
+            {
+              "name": "경향신문",
+              "date": "2026-12-25",
+              "headline": "성탄 메시지 낸 이 대통령 “더 나은 내일 꿈꿀 수 있게···매 순간 더 치열하게 국정 임하겠다”",
+              "point": "경향신문(12월 25일 10시 16분) 보도에 따르면 이 대통령은 엑스에 올린 성탄 메시지에서 “국민의 목소리에 귀 기울이고 소외된 이들의 삶을 보듬으며 모두가 사랑과 평화로 충만할 수 있는 세상을 만드는 것은 정치의 책임이기도 하다”며 “모든 국민이 평화롭고 안전한 일상을 누리고, 오늘보다 더 나은 내일을 꿈꾸며 지낼 수 있는 나라를 만들기 위해 매 순간 더욱 치열하게 국정에 임하겠다”고 밝혔다.",
+              "url": "https://news.nate.com/view/20261225n04140"
+            }
+          ]
+        },
+        "right": {
+          "label": "보수·우파 측 보도",
+          "outlets": [
+            {
+              "name": "TV조선",
+              "date": "2026-12-25",
+              "headline": "李대통령 \"국정 나침반 되는 국민께 성과로 보답\"… 대학생 궐기 언급은 없어",
+              "point": "TV조선(12월 25일 11시 17분) 보도는 이 대통령이 엑스에 성탄 메시지를 올렸지만 조희대 대법원장 탄핵소추를 규탄하는 대학생들의 움직임에는 언급이 없었다고 짚었다. 앞서 12월 23일 전국 대학 총학생회 공동행동 주최로 대학생·시민 8,500여 명(주최 측 추산)이 신촌과 여의도 국회 앞에서 총궐기 집회를 열었고, 성탄절 이후에도 전국 30여 개 대학에서 학생총회가 열릴 예정이라고 전했다.",
+              "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590044.html"
+            },
+            {
+              "name": "매일경제",
+              "date": "2026-12-25",
+              "headline": "성탄절에 침묵 깬 李대통령…\"국민에 귀 기울이는게 정치\"",
+              "point": "매일경제(12월 25일 19시 18분 업데이트) 보도는 이 대통령이 대학가 시국선언 정국에서 계속 침묵하다 성탄 메시지를 통해 “국민의 목소리에 귀 기울이는 것은 정치의 책임”이라고 우회적으로나마 입장을 밝혔다는 해석을 전했다. 보도는 여러 여론조사에서 국정 지지도가 20%대로 하락한 배경으로 조희대 대법원장 탄핵소추와 한준호 행정안전부 장관 임명 강행을 꼽고, 청와대가 국정 성과로 지지율 반전을 모색하고 있다고 전했다.",
+              "url": "https://www.mk.co.kr/news/politics/12243047"
+            },
+            {
+              "name": "조선비즈",
+              "date": "2026-12-25",
+              "headline": "李대통령, 성탄절 미사·예배 참석… 靑 \"국민 화합 기원\"",
+              "point": "조선비즈(12월 25일 19시 1분) 보도에 따르면 이 대통령은 부인 김혜경 여사와 함께 이날 새문안교회 성탄 예배에 이어 명동대성당에서 정순택 대주교 집전 성탄대축일 미사에 참석했고, 청와대는 “사랑·나눔·평화의 의미를 되새기고 국민의 평안과 화합을 기원했다”고 밝혔다. 이 대통령은 2027 세계청년대회에 대해 “정부도 행사를 적극 지원하겠다”고 말했다.",
+              "url": "https://biz.chosun.com/policy/politics/president_office/2026/12/25/GHB56S7G5EXVO474ZPNK7H6D4/"
+            }
+          ],
+          "note": "보수 매체 보도는 대통령의 성탄 메시지·교회 방문 자체와 함께, 대학생 궐기·탄핵 논란에 대한 언급 부재와 지지율 하락 맥락을 제목·본문에서 강조한 점이 특징이다."
+        },
+        "reactions": {
+          "left": {
+            "label": "진보 성향 지지층·공개 게시물",
+            "items": [
+              {
+                "who": "@Lockyjoon",
+                "source": "X",
+                "date": "2026-12-25",
+                "text": "“성탄절 맞아 대국민 메시지 전한 이재명 대통령 국민이 국정의 나침반이라며 성과로 보답 다짐!! 이재명 대통령은 성탄절인 25일 소셜미디어 엑스를 통해 국민 목소리를 경청하고 소외된 이웃을 돌보며 사랑과 평화가 가득한 세상을 만드는 것이 정치의 본분이라고 밝혔습니다…” — 성탄 메시지를 요약·공유하며 지지하는 게시물.",
+                "url": "https://x.com/Lockyjoon/status/2136416702963568646"
+              },
+              {
+                "who": "@joajoaseng",
+                "source": "X",
+                "date": "2026-12-25",
+                "text": "“지지율로 여론 조작하려는거 다 보임~~ 부패 기득권들이 죄다 걸리는 정책을 추진하는데 일반 국민들이 왜 싫어해? 지들끼리 카르텔로 명태균식 여론조사 하는거 다 보임~ 조희대 탄핵 반대한다는 대학생 빙자 인간들? 몇 대학 10% 정도 참여자들이 탄핵 소추안 제대로 읽지도 않고 무조건 반대? ㅋ” — 탄핵 반대 여론과 대학생 총회를 비판하는 게시물.",
+                "url": "https://x.com/joajoaseng/status/2136407445899796937"
+              },
+              {
+                "who": "@hyunjun781",
+                "source": "X",
+                "date": "2026-12-25",
+                "text": "“중고생들, 교복 입고 윤석열 내란공범이 되고자 행진…27일 국회앞 집결 #국가전복세력 #친위쿠데타 #헌정질서파괴사범 #국기문란 #역적 #탄핵 #사법쿠데타 #조희대” — 중·고생 교복 행진을 비판하는 게시물.",
+                "url": "https://x.com/hyunjun781/status/2136426241964351624"
+              },
+              {
+                "who": "@bagjungyong25",
+                "source": "X",
+                "date": "2026-12-25",
+                "text": "“쿠데타 세력 보호자 조희대 타핵 인용 찬성합니다! 제 2의 윤석열 조희대 탄핵 인용만이 답!!” — 조희대 대법원장 탄핵 인용을 촉구하는 게시물.",
+                "url": "https://x.com/bagjungyong25/status/2136440253363654707"
+              }
+            ],
+            "note": "확인된 진보 성향 공개 게시물은 성탄 메시지 지지, 탄핵 반대 대학생·중·고생 움직임 비판, 탄핵 인용 촉구가 중심이다. 대통령의 탄핵 관련 침묵이나 진도 선박 사고 대응을 직접 평가하는 진보 성향 개별 게시물은 12월 25일 오전(미 동부시간)까지 확인되지 않음 — 미확인."
+          },
+          "right": {
+            "label": "보수 성향 지지층·공개 게시물",
+            "items": [
+              {
+                "who": "@eadpr",
+                "source": "X",
+                "date": "2026-12-25",
+                "text": "“윤석열 1년6개월차 지지율 37% 이재명 1년6개월차 지지율 28% 윤석열 1년6개월차 국민의 힘 지지율 34% 이재명 1년6개월차 민주당 지지율 30% 윤석열보다 안나오는게 정상이냐? 뉴잼들 이 시바드라.. 니들 이게 정상으로 보이냐?” — 대통령 지지율을 윤석열 전 대통령과 비교하며 비판한 게시물.",
+                "url": "https://x.com/eadpr/status/2136430831430447463"
+              },
+              {
+                "who": "@CriticOptiMR",
+                "source": "X",
+                "date": "2026-12-25",
+                "text": "“조희대 지키려고 나온게 아니잖아요 다들. 이재명과 민주당이 자기들 마음에 안든다고 대법원장까지 탄핵시켜버리려는 독재스러움에 반대하기 위해 나온거잖아요. 그러면 나라 사랑하는 마음으로 나왔는데, 태극기를 같이 드는게 맞지 학교 깃발만 드는게 맞나요?” — 탄핵 반대 대학생 집회를 옹호한 게시물.",
+                "url": "https://x.com/CriticOptiMR/status/2136441038529245467"
+              },
+              {
+                "who": "@joyro35",
+                "source": "X",
+                "date": "2026-12-25",
+                "text": "“지금 젊은이들에 비친 민주개혁 세력은 기득권세력이라는 것이다… 즉 믿음에 대한 배신감이 이번 조희대 탄핵소추가 결절점이 되었다고 보여진다.” — 청년층의 여당 이탈을 분석한 게시물.",
+                "url": "https://x.com/joyro35/status/2136441312782229643"
+              },
+              {
+                "who": "@nannana1232",
+                "source": "X",
+                "date": "2026-12-25",
+                "text": "“국민을 얼마나 무시하면 이런 건방진 짓거리를... [단독] 조희대 탄핵안에 김혜경 여사 재판도 있었다… 탄핵안 가결 8일 뒤 ‘재판부 논의중’ … 전국 중·고생도 27일 서울로… 국회 앞 ‘탄핵 반대’ 교복 행진” — 탄핵안 관련 기사와 교복 행진 소식을 공유하며 비판한 게시물.",
+                "url": "https://x.com/nannana1232/status/2136428782554960176"
+              }
+            ],
+            "note": "확인된 보수 성향 공개 게시물·발언은 대통령 지지율 하락, 탄핵 반대 대학생 집회 옹호, 청년층의 여당 이탈, 탄핵안 관련 의혹 제기가 중심이다. 성탄 메시지 자체에 대한 보수 지지층의 개별 평가는 12월 25일 오전(미 동부시간)까지 확인된 것이 적음 — 미확인 부분 있음."
+          }
+        },
+        "also": [
+          {
+            "title": "진도 해상 선박 충돌로 벙커C유 유출…이 대통령 “가용 자원 총동원” 방제 지시",
+            "detail": "연합뉴스·CBS노컷뉴스(12월 25일) 보도에 따르면 이날 오전 4시 20분께 진도군 동거차도 남쪽 3.7㎞ 해상에서 4,006톤급 케미컬 운반선(승선원 17명)과 7,333톤급 석유제품운반선(승선원 18명)이 충돌해 인명 피해 없이 유류탱크에 파공이 생기고 벙커C유가 유출됐다. 유류탱크에는 벙커C유 약 648㎘가 적재돼 있었고, 이 대통령은 해양수산부 등에 해양오염 확산 방지와 인원 안전, 어민 연락을 지시했으며 한성숙 국무총리·한준호 행정안전부 장관도 대응을 주문했다(아시아투데이, 12월 25일).",
+            "source": "연합뉴스·CBS노컷뉴스·아시아투데이 (12월 25일)"
+          },
+          {
+            "title": "조희대 대법원장 탄핵 규탄, 21개 대학 가결·30여 개 대학 총회 예고…27일 중·고생 교복 행진",
+            "detail": "JTBC(12월 25일) 보도에 따르면 탄핵소추 규탄안을 가결한 대학은 21곳이며 30여 개 대학이 학생총회를 예고했다. 연합뉴스(12월 25일)는 12월 27일 중·고생 400여 명이 국회 앞에서 교복 행진을 열 계획이라고 전했으며, 주최 측 설문에서 610명 중 402명(65.9%)이 참석 의사를 밝혔고 행진이 국회의사당역에서 국민의힘 당사를 거쳐 더불어민주당 당사로 이어질 예정이라고 전했다.",
+            "source": "JTBC·연합뉴스 (12월 25일)"
+          },
+          {
+            "title": "국회 탄핵소추단, 헌재에 ‘주 2~3회 집중심리’ 요청…조 대법원장 측은 ‘본안 전 각하’ 주장",
+            "detail": "연합뉴스(12월 25일 15시 57분) 보도에 따르면 민주당 주도 국회 탄핵소추위원단은 헌법재판소에 주 2~3회 집중심리를 요청하겠다고 밝혔다. 소추단 대변인 노종면 민주당 의원은 조 대법원장의 내년 6월 5일 정년퇴임 전에 결론이 나야 한다고 말했고, 조 대법원장 측은 신속한 심리에는 동의하면서도 소추권 남용을 이유로 본안 심리 전 각하를 주장했다(SBS, 12월 25일). 첫 변론준비기일은 12월 29일이다.",
+            "source": "연합뉴스·SBS·매일경제 (12월 25일)"
+          },
+          {
+            "title": "여야 성탄 메시지…민주당 “권한엔 큰 책임” · 국민의힘 “헌정질서 돌아보게 된다”",
+            "detail": "연합뉴스 ‘뉴스와이드’(12월 25일)에 따르면 여야는 성탄절 메시지를 내고 민주당은 ‘권한에는 큰 책임’을, 국민의힘은 ‘헌정질서를 돌아보게 된다’는 취지를 밝혔다. 국민의힘 최수진 원내수석대변인은 논평에서 이 대통령이 “청년들의 외침 앞에 입을 닫았다”고 비판했고(JTBC, 12월 25일), 최보윤 수석대변인은 “헌정사상 첫 대법원장 탄핵소추 앞에서만 입을 닫았습니다”라고 말했다(TV조선, 12월 24일).",
+            "source": "연합뉴스·JTBC·TV조선 (12월 24~25일)"
+          },
+          {
+            "title": "전남대 학생총회, 91%(2,103명 중 1,914명) 찬성으로 탄핵 규탄 공식 입장 의결",
+            "detail": "연합뉴스(12월 24일 1시 33분) 보도에 따르면 전남대 학생들은 12월 24일 새벽 학생총회에서 조희대 대법원장 탄핵소추 규탄을 공식 입장으로 의결했다. 참여 2,103명 중 1,914명(91%)이 찬성했고 반대 29명·기권 97명·무효 63명이었으며, 5·18광장에서 열린 총회는 소집 8시간 30분 만인 밤 9시 30분께 개회 정족수(1,523명)를 넘겼다.",
+            "source": "연합뉴스·SBS·노컷뉴스 (12월 24일)"
+          }
+        ],
+        "links": [
+          {
+            "outlet": "한겨레",
+            "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다”",
+            "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293654.html"
+          },
+          {
+            "outlet": "한겨레",
+            "title": "이 대통령 부부, 성탄 미사·예배 참석…국민 평안과 화합 기원",
+            "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293725.html"
+          },
+          {
+            "outlet": "한겨레",
+            "title": "국회 조희대 탄핵소추위원단 “헌재에 주 2~3회 집중 심리 요청하겠다”",
+            "url": "https://www.hani.co.kr/arti/politics/politics_general/1293706.html"
+          },
+          {
+            "outlet": "경향신문",
+            "title": "성탄 메시지 낸 이 대통령 “더 나은 내일 꿈꿀 수 있게···매 순간 더 치열하게 국정 임하겠다”",
+            "url": "https://news.nate.com/view/20261225n04140"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "李대통령 \"국정 나침반 되는 국민께 성과로 보답하도록 최선\"",
+            "url": "https://www.yna.co.kr/view/AKR20261225024000001"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "李대통령, 성탄 미사·예배 참석…靑 \"국민 평안·화합 기원\"",
+            "url": "https://www.yna.co.kr/view/AKR20261225054300001"
+          },
+          {
+            "outlet": "대한민국 정책브리핑 (청와대)",
+            "title": "이재명 대통령 부부, 명동대성당 성탄 미사 및 새문안교회 성탄 예배 관련 김성완 대변인 서면브리핑",
+            "url": "https://www.korea.kr/briefing/presidentView.do?newsId=148978790"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "李대통령, 진도 해상 선박 충돌에 \"오염확산 방지…안전 유의\"",
+            "url": "https://www.yna.co.kr/view/AKR20261225010000001"
+          },
+          {
+            "outlet": "CBS노컷뉴스",
+            "title": "진도 동거차도 해상서 화물선 충돌로 기름 유출…李 \"총력 대응\"",
+            "url": "https://www.nocutnews.co.kr/news/6627168"
+          },
+          {
+            "outlet": "TV조선",
+            "title": "李대통령 \"국정 나침반 되는 국민께 성과로 보답\"… 대학생 궐기 언급은 없어",
+            "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590044.html"
+          },
+          {
+            "outlet": "매일경제",
+            "title": "성탄절에 침묵 깬 李대통령…\"국민에 귀 기울이는게 정치\"",
+            "url": "https://www.mk.co.kr/news/politics/12243047"
+          },
+          {
+            "outlet": "조선비즈",
+            "title": "李대통령, 성탄절 미사·예배 참석… 靑 \"국민 화합 기원\"",
+            "url": "https://biz.chosun.com/policy/politics/president_office/2026/12/25/GHB56S7G5EXVO474ZPNK7H6D4/"
+          },
+          {
+            "outlet": "동아일보",
+            "title": "李대통령 부부, 2년째 명동성당 성탄미사…“사랑의 의미 되새겨”",
+            "url": "https://www.donga.com/news/Politics/article/all/20261225/135267629/1"
+          },
+          {
+            "outlet": "JTBC",
+            "title": "이 대통령 성탄 메시지 \"국민 목소리 귀 기울이는 건 정치의 책임\"",
+            "url": "https://news.jtbc.co.kr/video/NB12334797"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "[뉴스와이드] 성탄절도 '조희대 탄핵' 여론전 계속…신경전 고조",
+            "url": "https://www.yna.co.kr/view/MYH20261225010800038"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "중고생들, 교복 입고 '조희대 탄핵반대' 행진…27일 국회앞 집결",
+            "url": "https://www.yna.co.kr/view/AKR20261225039100530"
+          },
+          {
+            "outlet": "머니투데이",
+            "title": "대학생 이어 중·고교생도 27일 국회로… \"조희대 탄핵 규탄\" 교복 행진",
+            "url": "https://www.mt.co.kr/society/2026/12/25/2026122508532864079"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
+            "url": "https://www.yna.co.kr/view/AKR20261225026051001"
+          },
+          {
+            "outlet": "SBS",
+            "title": "\"주 2∼3회 집중 심리\" vs \"본안 심리 전 각하\"",
+            "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909933"
+          },
+          {
+            "outlet": "매일경제",
+            "title": "與 탄핵 강공모드…헌재에 주2~3회 심리요청",
+            "url": "https://www.mk.co.kr/news/politics/12243043"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
+            "url": "https://www.yna.co.kr/view/AKR20261223179951054"
+          },
+          {
+            "outlet": "TV조선",
+            "title": "李대통령, 진도 선박 사고에 \"가용한 자원 총동원해 오염 확산 방지\"",
+            "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590099.html"
+          },
+          {
+            "outlet": "문화일보",
+            "title": "탄핵 사태 속 李대통령의 성탄 메시지…“치열하게 국정 임할 것”",
+            "url": "https://www.munhwa.com/article/11641229"
+          }
+        ]
+      },
+      "us": {
+        "updatedAt": "2026-12-25 08:05 ET",
+        "ko": {
+          "headline": "트럼프 대통령, 중국에 대한 AI 칩 수출 통제 강화 법안에 서명 방침…미중 무역휴전은 2027년 7월 10일까지 6개월 연장",
+          "summary": "AP·NBC뉴스 보도에 따르면 도널드 트럼프 대통령은 12월 24일(현지시간) 플로리다 마러라고에서 NBC뉴스와의 전화 인터뷰에서 의회가 만장일치로 통과시킨 ‘수출통제 현대화법(Export Controls Modernization Act)’에 대해 “문제를 많이 일으킬 수 있는 법안이지만 서명하겠다. 거부권을 행사하지 않겠다”고 밝혔다. 같은 주 재무부와 무역대표부(USTR)는 12월 23일 중국과의 ‘부산 합의’ 무역휴전을 6개월 연장해 2027년 7월 10일까지 유지하기로 발표했고 중국 상무부가 12월 24일 이를 확인했으며, 중국 외교부는 칩 법안이 두 정상의 공동 이해에서 벗어났다며 “단호한 반제조치”로 맞서겠다고 경고했다(AP·폭스비즈니스, 12월 24~25일). 트럼프 대통령은 이번 주 초 월스트리트저널에 법안이 “대규모 무역전쟁을 유발할 수 있다”고 밝혔다가 하루 만에 서명 방침으로 돌아섰고, 하원은 12월 21일 331-0, 상원은 12월 20일 만장일치로 법안을 가결했다(워싱턴포스트·CNN, 12월 21~24일).",
+          "keyPoints": [
+            "법안: 수출통제 현대화법(S.6088) — 하원 12월 21일 331-0, 상원 12월 20일 무기명 동의 / Nvidia 블랙웰 등 ‘제한’ 등급 칩은 중국 기업 라이선스 금지, H200 등 ‘커버드’ 등급은 의회 15일 통고 후 허용 / 동맹국에 150일 내 칩 제조장비 수출통제 정렬 요구, 위치 검증·원격 클라우드 접근 규제 포함 (ABC뉴스·Fortune, 12월 24일)",
+            "무역휴전: 부산 합의 6개월 연장 — 2027년 1월 10일 만료 예정이던 것을 2027년 7월 10일까지 / 베센트 재무장관·그리어 USTR 대표 공동 성명 “미중 관계는 사상 최고” (폭스비즈니스·CNBC, 12월 23~24일)",
+            "중국 반발: 외교부 대변인 궈자쿤 “두 정상 공동 이해에서 심각하게 벗어나… 단호한 반제조치” / 중국은 희토류 수출 제한(전면 금지 포함)까지 검토 중 (NBC뉴스·로이터·폭스비즈니스, 12월 24~25일)"
+          ],
+          "left": {
+            "label": "진보·리버럴 측 보도",
+            "outlets": [
+              {
+                "name": "워싱턴포스트",
+                "date": "2026-12-24",
+                "headline": "Trump will sign chip export bill, but may seek to limit its reach",
+                "point": "워싱턴포스트(12월 24일) 보도에 따르면 트럼프 대통령은 첨단 컴퓨터 칩 수출을 제한하는 새 법안에 서명하겠다고 밝히면서도 시행을 완화할 수 있다는 뜻을 내비쳤다(“세부 사항은 대통령에게 달려 있다”). 보도는 법안이 하워드 러트닉 상무장관이 수출통제 강화에 소극적이었던 데 대한 의회의 반발 속에 331-0으로 통과됐고, 트럼프 대통령이 지난주 첫 거부권 무효화 이후 또 다른 충돌을 피했다고 전했다.",
+                "url": "https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/"
+              },
+              {
+                "name": "NBC뉴스",
+                "date": "2026-12-24",
+                "headline": "Trump will sign sweeping export controls bill despite reservations",
+                "point": "NBC뉴스(12월 24일) 보도는 트럼프 대통령이 “문제를 많이 일으킬 수 있는 법안이지만 서명하겠다”며 “거부권을 행사하지 않겠다”고 말했고, “중국과는 잘 지내고 있고 시진핑 주석과의 관계도 좋다. 필요하다고 생각하지 않지만 거부권을 쓰지 않겠다. 우리는 이 법안과 함께 살 수 있다”고 했다고 전했다. 보도는 그가 11월 중간선거 이후 1월 민주당이 양원 다수당을 차지하는 상황에서 이길 수 없는 싸움을 피한 것이라며, 중국이 희토류 수출 제한 등 보복 수단을 갖고 있다고 짚었다.",
+                "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+              },
+              {
+                "name": "가디언",
+                "date": "2026-12-24",
+                "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+                "point": "가디언(12월 24일) 보도에 따르면 트럼프 대통령은 젠슨 황 엔비디아 CEO 스캔들로 촉발된 대중국 첨단 AI 칩·장비 수출 제한을 승인하겠다고 밝혔다. 보도는 법안이 의회에 첨단 칩 수출 권한을 부여하고, 기업에 칩 추적 규정을 부과하며, 동맹국에 칩 제조장비 판매 제한을 요구한다고 전했고, 같은 인터뷰에서 트럼프 대통령이 쿠바에 대한 군사행동 여부를 “향후 몇 주 안에” 결정하겠다고 말한 내용도 함께 보도했다.",
+                "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+              }
+            ]
+          },
+          "right": {
+            "label": "보수·컨서버티브 측 보도",
+            "outlets": [
+              {
+                "name": "폭스비즈니스",
+                "date": "2026-12-25",
+                "headline": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures",
+                "point": "폭스비즈니스(12월 25일) 보도는 중국이 “단호한 반제조치”로 맞서겠다고 위협하는 데 초점을 맞췄다. 보도는 중국이 희토류 수출 제한을 검토 중이라고 전하며, 트럼프 대통령이 “우리는 좋은 처지에 갈 것 같다. 중국과 나는 좋은 관계”라고 중국의 위협을 일축했다고 전했고, 고위 행정부 당국자는 로이터에 칩 법안이 무역휴전 연장의 요인이 아니었고 휴전은 수출통제를 다루지 않는다고 말했다고 덧붙였다. 또 엔비디아와 젠슨 황 CEO에 대한 조사, 메가스피드 관련 의혹을 소개했다.",
+                "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
+              },
+              {
+                "name": "뉴욕포스트",
+                "date": "2026-12-24",
+                "headline": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears",
+                "point": "뉴욕포스트(12월 24일)는 트럼프 대통령이 무역전쟁 우려에도 의회에 굴복해 대중국 칩 단속 법안에 서명하겠다고 약속했다고 제목을 달았다. 보도는 트럼프 대통령이 월스트리트저널에 “대규모 무역전쟁과 그 이상을 유발할 수 있다”고 했던 발언과 “우리는 블랙웰과 미래의 최첨단 칩만 막아야 한다. 나머지는 다 팔라. 중국에 강하되 존중하라”는 말을 인용했고, 이후 “중국과 매우 좋은 관계를 갖고 있다. 중국은 무슨 일이 벌어지는지 이해한다고 생각한다”고 말했다고 전했다.",
+                "url": "https://nypost.com/2026/12/24/us-news/trump-caves-to-congress-vows-to-sign-china-chip-crackdown-despite-trade-war-fears/"
+              },
+              {
+                "name": "폭스비즈니스",
+                "date": "2026-12-24",
+                "headline": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+                "point": "폭스비즈니스(12월 24일) 보도에 따르면 재무부와 USTR은 부산 합의를 2027년 7월 10일까지 6개월 연장한다고 발표했고, 베센트·그리어는 공동 성명에서 미중 관계를 “사상 최고 수준”이라며 “상호 호혜성 증대가 미국의 번영을 촉진한다”고 밝혔다. 트럼프 대통령은 “가장 첨단 칩인 엔비디아 블랙웰 등은 우리가 챙기고, 다른 매우 좋은 칩은 전 세계에 수출하겠다”고 말했고, 보도는 중국이 법안 서명 시 희토류 수출 전면 금지까지 검토 중이라고 전했다.",
+                "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+              }
+            ],
+            "note": "보수 매체 보도는 무역휴전 연장과 중국의 희토류 보복 위험, 트럼프 대통령의 대중 협상력에 초점을 맞추면서, 법안 서명은 ‘의회에 굴복’ 또는 ‘중국의 반발 속 강행’으로 프레이밍하는 경향이었다."
+          },
+          "reactions": {
+            "left": {
+              "label": "진보 성향·민주당 측 반응",
+              "items": [
+                {
+                  "who": "스하스 수브라마냠 연방하원의원(민주·버지니아)",
+                  "source": "뉴스네이션 ‘온 밸런스’ (12월 24일 기사)",
+                  "date": "2026-12-24",
+                  "text": "“이것은 정말 중요한 법안입니다… 동맹국에 대한 제한이 없으면 실효성이 없습니다… 이 대통령은 무역전쟁의 왕, 관세의 왕입니다. 전 세계에 무역전쟁을 차례로 일으켰죠. 무역 불안을 줄이려면 전 세계의 불필요한 관세부터 없애면 됩니다.” — 칩 수출통제 법안을 옹호하고 트럼프 대통령의 관세 정책을 비판.",
+                  "url": "https://www.newsnationnow.com/business/tech/ai/democrat-trump-ai-chip-bill-tariff/"
+                },
+                {
+                  "who": "@FurkanGozukara",
+                  "source": "X",
+                  "date": "2026-12-25",
+                  "text": "“워싱턴은 미중 무역휴전을 2027년 7월까지 연장했다. 하루 뒤 트럼프는 ‘많은 문제를 일으킬 수 있다’고 인정한 칩 수출 법안에 서명하겠다고 말했다. 크리스마스 이브에 자기 자신의 합의를 불태워버리는 꼴이다.” — 트럼프 대통령의 칩 법안 서명 방침과 무역휴전의 모순을 비판.",
+                  "url": "https://x.com/FurkanGozukara/status/2136409486680019306"
+                },
+                {
+                  "who": "@Michael68698236",
+                  "source": "X",
+                  "date": "2026-12-25",
+                  "text": "“트럼프는 이미 엔비디아 칩을 중국에 팔도록 도와줬다.” — 가디언의 칩 단속 보도를 공유하며 비판.",
+                  "url": "https://x.com/Michael68698236/status/2136443834099757337"
+                },
+                {
+                  "who": "민주당 지도부(차기 의회)",
+                  "source": "Fortune",
+                  "date": "2026-12-24",
+                  "text": "“거부권을 행사하면 1월 새 의회에서 칩 법안을 신속히 다시 추진하겠다고 밝혔다” — 포춘 보도.",
+                  "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/"
+                }
+              ],
+              "note": "확인된 진보 성향 공개 게시물·발언은 칩 법안의 필요성을 옹호하면서 트럼프 대통령의 관세·무역 정책을 비판하는 내용이 중심이다. 톰 코튼 상원의원과 함께 S.6088을 공동 발의한 엘리자베스 워런 상원의원(민주) 등 법안 추진을 지지한 민주당 의원들의 발언은 확인되나(Chip Dispatch, 12월 24일), 12월 25일 오전(미 동부시간)까지 개별 민주당 의원의 서명 환영 논평은 확인되지 않음 — 미확인."
+            },
+            "right": {
+              "label": "보수 성향·공화당 측 반응",
+              "items": [
+                {
+                  "who": "도널드 트럼프 대통령",
+                  "source": "NBC뉴스 전화 인터뷰",
+                  "date": "2026-12-24",
+                  "text": "“문제를 많이 일으킬 수 있는 법안이지만 서명하겠다. 거부권을 행사하지 않겠다… 중국과는 매우 잘 지내고 있고 시진핑 주석과의 관계도 좋다. 필요하다고 생각하지 않지만 거부권을 쓰지 않겠다. 우리는 이 법안과 함께 살 수 있다.”",
+                  "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+                },
+                {
+                  "who": "스콧 베센트 재무장관·제이미슨 그리어 무역대표부 대표",
+                  "source": "공동 성명 (폭스비즈니스 보도)",
+                  "date": "2026-12-24",
+                  "text": "“미중 관계는 사상 최고 수준(the strongest it has ever been)… 관계에서의 상호 호혜성 증대는 미국의 번영을 촉진한다… 부산 합의를 2027년 7월 10일까지 6개월 연장한다. 이는 불필요한 경제 혼란을 피하면서 핵심 산업을 복원하는 노력을 강화하게 해준다.”",
+                  "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+                },
+                {
+                  "who": "@TheEricTPodcast",
+                  "source": "X",
+                  "date": "2026-12-25",
+                  "text": "“메리 크리스마스, 시진핑. 트럼프는 방금 중국과의 무역휴전을 2027년 7월 10일까지 연장하고 관세를 동결했다. 해석: 베이징이 말을 잘 들으면 망치가 다시 나온다. 협상 테이블 건너편의 남자가 눈을 깜빡이지 않으면 중국이 갑자기 합리적으로 변하는 게 재밌다. 현명한 딜인가, 아니면 우물쭈물 넘기는 건가?” — 트럼프의 무역휴전 연장을 긍정적으로 평가한 게시물.",
+                  "url": "https://x.com/TheEricTPodcast/status/2136303425839305205"
+                },
+                {
+                  "who": "@Rmanning4",
+                  "source": "X",
+                  "date": "2026-12-23",
+                  "text": "“중국 매파들, 너무 성급하다. 판세가 복잡해지고 있다. 트럼프가 이번 주 의회가 만장일치로 통과시킨 첨단 반도체·장비 대중 수출 제한 법안에 의문을 표명했다(WSJ).” — 트럼프의 거부권 가능성에 주목하며 법안 추진을 견제한 게시물.",
+                  "url": "https://x.com/Rmanning4/status/2135758440178094110"
+                }
+              ],
+              "note": "확인된 보수 성향 반응은 트럼프 대통령의 칩 법안 서명 결정 자체보다 무역휴전 연장과 대중 협상력, 중국의 희토류 보복 위험에 초점을 맞추고 있다. S.6088은 톰 코튼 상원의원(공화·아칸소)이 12월 20일 초당파 의원들과 발의한 것으로 확인됐다(Chip Dispatch, 12월 24일)."
+            }
+          },
+          "also": [
+            {
+              "title": "트럼프 “쿠바 군사행동 여부, 2주 안에 결정”…쿠바는 ‘실패한 국가’·이란엔 “행동 조심하라”",
+              "detail": "NBC뉴스·폭스뉴스·알자지라(12월 24~25일) 보도에 따르면 트럼프 대통령은 12월 24일 크리스마스 이브 NORAD 산타 추적 통화와 기자 문답에서 쿠바에 대한 군사행동 여부를 “향후 몇 주 안에 결정하겠다”고 말했고, 쿠바를 “실패한 국가”로 규정하며 루비오 국무장관이 쿠바와 “많이 대화하고 있다”고 밝혔다. 그는 이란에 대해서도 “행동을 조심해야 할 것”이라며 “그들은 오래 버티지 못할 것”이라고 경고했고, 우크라이나·러시아 휴전과 관련해 양국 정상과 통화했다고 말했다. 르몽드(AFP, 12월 24일)는 쿠바 대통령실이 X에 군복 차림으로 안보 브리핑을 받는 사진을 공개했고 유엔 사무총장이 전날 고조된 수사에 “깊은 우려”를 표명했다고 전했으며, 가디언(12월 24일)은 중국 외교부 대변인이 미국에 쿠바에 대한 무력 위협 중단을 촉구했다고 보도했다.",
+              "source": "NBC뉴스·폭스뉴스·알자지라·르몽드·가디언 (12월 24~25일)"
+            },
+            {
+              "title": "트럼프, 해외 아웃소싱 억제 지시…연방 계약업체의 ‘화이트칼라 일자리 해외 이전’ 검토",
+              "detail": "로이터(12월 24일) 보도에 따르면 트럼프 대통령은 연방 계약업체·하청업체의 화이트칼라 일자리 해외 이전을 억제하거나 금지할 수 있는 대통령 권한을 파악하도록 행정부에 지시하는 메모에 서명했다. 메모는 45일 안에 경제 평가를, 90일 안에 권고안을 제출하도록 했고, 백악관은 크로거와 마이크로소프트를 사례로 들었다.",
+              "source": "로이터 (12월 24일)"
+            },
+            {
+              "title": "트럼프, 무연탄 수입에 100% 관세 부과 서명",
+              "detail": "트럼프 대통령은 12월 25일 트루스소셜에 “무연탄(앤트러사이트) 수입에 100% 관세를 부과하는 문서에 방금 서명했다. 우리 탄광이 번성하고 국가 안보도 강화될 것”이라는 글을 올렸다(아나돌루 12월 25일, trump.fm 기록). 이번 조치는 12월 24일 칩 수출통제 법안 서명 방침과 별개로 발표됐다.",
+              "source": "트루스소셜·아나돌루 (12월 25일)"
+            },
+            {
+              "title": "플로리다 연방법원, 트럼프 마이애미 대통령도서관 건립 저지 소송 기각",
+              "detail": "NBC뉴스(로이터, 12월 24일) 보도에 따르면 플로리다 연방지방법원의 로돌포 루이스 판사는 12월 23일 마이애미 시내 트럼프 대통령도서관 건립을 막아달라는 소송을 기각했다. 판사는 원고들이 실제적·임박한 피해를 입증하지 못했다며 “단지 싫다는 이유만으로 무언가를 막기 위해 소송할 수는 없다”고 밝혔다.",
+              "source": "NBC뉴스(로이터) (12월 24일)"
+            },
+            {
+              "title": "트럼프, 농업법안 서명…SNAP 삭감 집행은 연기",
+              "detail": "가디언(12월 24일)·AP(12월 23일) 보도에 따르면 트럼프 대통령은 12월 23일 마러라고에서 5년짜리 농업법안(farm bill)에 서명했고, 영양보조프로그램(SNAP) 삭감 집행은 연기됐다.",
+              "source": "가디언·AP (12월 23~24일)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "The Washington Post",
+              "title": "Trump will sign chip export bill, but may seek to limit its reach",
+              "url": "https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/"
+            },
+            {
+              "outlet": "NBC News",
+              "title": "Trump will sign sweeping export controls bill despite reservations",
+              "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+            },
+            {
+              "outlet": "The Guardian",
+              "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+            },
+            {
+              "outlet": "AP",
+              "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+              "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+            },
+            {
+              "outlet": "AP",
+              "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law",
+              "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061"
+            },
+            {
+              "outlet": "Reuters",
+              "title": "Trump to sign bill restricting China's access to AI chips",
+              "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+            },
+            {
+              "outlet": "CBS News",
+              "title": "Trump says he will sign export controls bill into law",
+              "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Donald Trump says he will sign chip export bill despite warnings of trade war risks",
+              "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"
+            },
+            {
+              "outlet": "Politico",
+              "title": "Trump tells NBC he will sign chip export control legislation",
+              "url": "https://www.politico.com/news/2026/12/24/trump-tells-nbc-he-will-sign-chip-export-control-legislation-01227849"
+            },
+            {
+              "outlet": "Fox Business",
+              "title": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures",
+              "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
+            },
+            {
+              "outlet": "Fox Business",
+              "title": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+              "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears",
+              "url": "https://nypost.com/2026/12/24/us-news/trump-caves-to-congress-vows-to-sign-china-chip-crackdown-despite-trade-war-fears/"
+            },
+            {
+              "outlet": "Washington Examiner",
+              "title": "Trump signals veto on chip export controls as he warns of 'large-scale trade war'",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4843423/trump-chip-export-controls-trade-war/"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "China could turn US chip crackdown against America's own military by cutting off rare earths",
+              "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths"
+            },
+            {
+              "outlet": "Fortune",
+              "title": "Trump, Xi extend U.S.-China trade truce, even as Congress passes sweeping chip controls",
+              "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/"
+            },
+            {
+              "outlet": "CNBC",
+              "title": "Trump's U.S.-China trade truce extended by six months, Bessent says",
+              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
+              "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+              "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+            }
+          ]
+        },
+        "en": {
+          "headline": "Trump says he will sign sweeping China AI-chip export controls bill as U.S.–China trade truce is extended six months to July 10, 2027",
+          "summary": "President Donald Trump told NBC News in a phone interview on Dec. 24 that he will sign the Export Controls Modernization Act, which Congress passed unanimously, saying, “I think it’s a bill that can cause lots of problems but I’m going to sign it. I’m not going to do a veto.” The same week, the Treasury Department and the Office of the U.S. Trade Representative announced on Dec. 23 a six-month extension of the U.S.–China “Busan Agreement” trade truce through July 10, 2027, which China’s Commerce Ministry confirmed on Dec. 24; China’s Foreign Ministry warned that the chip bill departs from the two leaders’ common understanding and that Beijing will respond with “resolute countermeasures” (AP, Fox Business, Dec. 24–25). Trump had told The Wall Street Journal earlier in the week that the bill could “likely cause a large-scale trade war, and worse,” then returned to a commitment to sign; the House passed the bill 331–0 on Dec. 21 and the Senate approved it by unanimous consent on Dec. 20 (The Washington Post, CNN, Dec. 21–24).",
+          "keyPoints": [
+            "The bill: Export Controls Modernization Act (S.6088) — House 331–0 on Dec. 21, Senate unanimous consent Dec. 20 / creates a “restricted” tier (incl. Nvidia Blackwell) barred from licenses to companies in China and a “covered” tier (incl. H200) allowed with 15 days’ notice to Congress / requires allies to align chipmaking-equipment controls within 150 days, plus location-verification and remote cloud-access rules (ABC News, Fortune, Dec. 24)",
+            "Trade truce: the Busan Agreement extended six months — from a Jan. 10, 2027 expiry to July 10, 2027 / Treasury Secretary Scott Bessent and USTR Jamieson Greer called the U.S.–China relationship “the strongest it has ever been” (Fox Business, CNBC, Dec. 23–24)",
+            "China’s response: Foreign Ministry spokesperson Guo Jiakun said the bill is “a serious departure from the common understanding between the two Presidents” and that China “will respond with resolute countermeasures” / Beijing is reportedly weighing rare-earth export curbs, including a possible ban (NBC News, Reuters, Fox Business, Dec. 24–25)"
+          ],
+          "left": {
+            "label": "Left / progressive coverage",
+            "outlets": [
+              {
+                "name": "The Washington Post",
+                "date": "2026-12-24",
+                "headline": "Trump will sign chip export bill, but may seek to limit its reach",
+                "point": "The Washington Post reported on Dec. 24 that Trump said he would sign the bill restricting advanced computer-chip exports but suggested he could soften its implementation (“a lot of the details are up to the president”). The report noted the bill passed 331–0 as lawmakers pushed back on Commerce Secretary Howard Lutnick’s reluctance to tighten export controls, and that Trump backed away from another confrontation after his first veto override the previous week.",
+                "url": "https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/"
+              },
+              {
+                "name": "NBC News",
+                "date": "2026-12-24",
+                "headline": "Trump will sign sweeping export controls bill despite reservations",
+                "point": "NBC News reported on Dec. 24 that Trump said, “I think it’s a bill that can cause lots of problems but I’m going to sign it. I’m not going to do a veto,” and that he added, “We’re doing very well with China… our relationship with President Xi is great. And I don’t think it’s necessary but I won’t veto it. We can live with it.” The report said his decision not to pick a losing fight with Congress reflects the shifting power dynamics as Democrats prepare to reclaim majorities in January, and noted Beijing’s leverage including rare-earth exports.",
+                "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+              },
+              {
+                "name": "The Guardian",
+                "date": "2026-12-24",
+                "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+                "point": "The Guardian reported on Dec. 24 that Trump said he would approve new restrictions on AI-chip and chipmaking-equipment exports to China, prompted by the scandal involving Nvidia CEO Jensen Huang. It said the legislation gives Congress power over advanced chip exports, imposes chip-tracking rules on companies and requires allies to restrict equipment sales, and it also covered Trump saying he would decide in the “next couple of weeks” on military action against Cuba.",
+                "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+              }
+            ]
+          },
+          "right": {
+            "label": "Right / conservative coverage",
+            "outlets": [
+              {
+                "name": "Fox Business",
+                "date": "2026-12-25",
+                "headline": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures",
+                "point": "Fox Business reported on Dec. 25 with a focus on Beijing’s threat of “resolute countermeasures.” It said China is weighing rare-earth export restrictions, quoted Trump brushing off the threat (“I think we’re going to be in good shape. China and I have a good relationship”), and noted a senior administration official told Reuters the chip bill was not a factor in the truce extension, which does not cover export controls. It also covered the Nvidia/Jensen Huang investigation and the Megaspeed allegations.",
+                "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
+              },
+              {
+                "name": "New York Post",
+                "date": "2026-12-24",
+                "headline": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears",
+                "point": "The New York Post framed the decision on Dec. 24 as Trump caving to Congress, saying he vowed to sign the China chip crackdown despite fears of a trade war. It quoted his earlier warning to The Wall Street Journal that the bill could “likely cause a large-scale trade war, and worse,” and his line, “We should only be shielding the [Nvidia] Blackwell, and future elite chips. Sell them everything else. Be strong, but respectful of China,” followed later by “We have a very good relationship with China. I think they understand what’s happening.”",
+                "url": "https://nypost.com/2026/12/24/us-news/trump-caves-to-congress-vows-to-sign-china-chip-crackdown-despite-trade-war-fears/"
+              },
+              {
+                "name": "Fox Business",
+                "date": "2026-12-24",
+                "headline": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+                "point": "Fox Business reported on Dec. 24 that the Treasury and USTR announced a six-month extension of the Busan Agreement through July 10, 2027, with Bessent and Greer saying in a joint statement that the U.S.–China relationship is “the strongest it has ever been” and that “the increased reciprocity in the relationship advances American prosperity.” It quoted Trump saying the U.S. would keep the most advanced chips like Nvidia’s Blackwell for itself while exporting other very good chips worldwide, and reported that Beijing was weighing rare-earth export restrictions, including a possible outright ban.",
+                "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+              }
+            ],
+            "note": "Right-leaning coverage focused on the truce extension, China’s rare-earth retaliation risk and Trump’s leverage with Beijing, while framing the signing as either a capitulation to Congress or a firm stand against Beijing."
+          },
+          "reactions": {
+            "left": {
+              "label": "Progressive-leaning and Democratic reactions",
+              "items": [
+                {
+                  "who": "Rep. Suhas Subramanyam (D-Va.)",
+                  "source": "NewsNation “On Balance” (article dated Dec. 24)",
+                  "date": "2026-12-24",
+                  "text": "“This is a really important bill… It has no teeth unless you have these restrictions in place for our allies, too… this president, he’s the king of trade wars. He’s the tariff king, right? He started trade war after trade war all across the world. So if he wants to lessen the trade anxiety, he can start by removing some of these unnecessary tariffs all around the world.” — defended the chip export-control bill and criticized Trump’s tariff policy.",
+                  "url": "https://www.newsnationnow.com/business/tech/ai/democrat-trump-ai-chip-bill-tariff/"
+                },
+                {
+                  "who": "@FurkanGozukara",
+                  "source": "X",
+                  "date": "2026-12-25",
+                  "text": "“Washington just extended the US-China trade truce to July 2027. A day later, Trump says he’ll sign a chip export bill he admits ‘can cause lots of problems.’ Torching your own deal on Christmas Eve is wild.” — criticized the contradiction between the truce extension and the chip-bill signing plan.",
+                  "url": "https://x.com/FurkanGozukara/status/2136409486680019306"
+                },
+                {
+                  "who": "@Michael68698236",
+                  "source": "X",
+                  "date": "2026-12-25",
+                  "text": "“Trump already helped sell nVidia chips to China.” — shared The Guardian’s chip-crackdown story with criticism.",
+                  "url": "https://x.com/Michael68698236/status/2136443834099757337"
+                },
+                {
+                  "who": "Democratic leadership (incoming Congress)",
+                  "source": "Fortune",
+                  "date": "2026-12-24",
+                  "text": "“Democrats, who take control of Congress in January, have said they’d quickly reintroduce the chip bill if he vetoes it.” — as reported by Fortune.",
+                  "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/"
+                }
+              ],
+              "note": "Verified progressive-leaning posts and statements centered on defending the bill’s necessity while criticizing Trump’s tariff and trade record. Statements from Democratic lawmakers who backed the bill, such as Sen. Elizabeth Warren (D-Mass.), a cosponsor of S.6088 alongside Republican Sen. Tom Cotton, were confirmed (Chip Dispatch, Dec. 24), but no individual Democratic lawmaker’s statement welcoming the signing was identified as of the morning of Dec. 25 (ET) — unverified."
+            },
+            "right": {
+              "label": "Conservative and Republican reactions",
+              "items": [
+                {
+                  "who": "President Donald Trump",
+                  "source": "NBC News phone interview",
+                  "date": "2026-12-24",
+                  "text": "“I think it’s a bill that can cause lots of problems but I’m going to sign it. I’m not going to do a veto… We’re doing very well with China… our relationship with President Xi is great. And I don’t think it’s necessary but I won’t veto it. We can live with it.”",
+                  "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+                },
+                {
+                  "who": "Treasury Secretary Scott Bessent and USTR Jamieson Greer",
+                  "source": "Joint statement (via Fox Business)",
+                  "date": "2026-12-24",
+                  "text": "“The U.S.-China relationship is the strongest it has ever been… The increased reciprocity in the relationship advances American prosperity… today, the U.S. and China have agreed to a six-month extension of the Busan Agreement to July 10, 2027. This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries.”",
+                  "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+                },
+                {
+                  "who": "@TheEricTPodcast",
+                  "source": "X",
+                  "date": "2026-12-25",
+                  "text": "“Merry Christmas, Xi. Trump just extended the China trade truce to July 10, tariffs frozen. Translation: Beijing behaves or the hammer comes back out. Funny how China gets real reasonable when the guy across the table doesn’t blink. Smart deal or kicking the can?” — a post praising Trump’s truce extension.",
+                  "url": "https://x.com/TheEricTPodcast/status/2136303425839305205"
+                },
+                {
+                  "who": "@Rmanning4",
+                  "source": "X",
+                  "date": "2026-12-23",
+                  "text": "“Not so fast China Hawks. The plot thickens. Trump expressed skepticism about legislation that Congress passed unanimously this week that would restrict the export of advanced microchips and manufacturing equipment to U.S. adversaries like China (WSJ).” — a post highlighting Trump’s veto threat and pushing back on the bill.",
+                  "url": "https://x.com/Rmanning4/status/2135758440178094110"
+                }
+              ],
+              "note": "Verified conservative-leaning reactions focused less on the signing decision itself than on the truce extension, Trump’s leverage with Beijing and the risk of Chinese rare-earth retaliation. S.6088 was confirmed as introduced on Dec. 20 by Sen. Tom Cotton (R-Ark.) with bipartisan cosponsors (Chip Dispatch, Dec. 24)."
+            }
+          },
+          "also": [
+            {
+              "title": "Trump says he will decide on Cuba military action “in the next couple of weeks” — calls Cuba a “failed nation,” warns Iran to “behave”",
+              "detail": "NBC News, Fox News and Al Jazeera (Dec. 24–25) reported that in Christmas Eve NORAD Santa-tracking calls and remarks to reporters, Trump said he would decide “over the next couple of weeks” whether military action against Cuba is needed, called Cuba a “failed nation,” and said Secretary of State Marco Rubio “has been speaking to Cuba a lot.” He also warned Iran that “they better behave” and “won’t be around very long,” and said he had spoken with the Ukrainian and Russian presidents about a holiday ceasefire. Le Monde (with AFP, Dec. 24) reported that the Cuban presidency posted photos on X of its president in military fatigues receiving a security briefing, and that the U.N. secretary-general voiced “deep concern over heightened rhetoric” the day before; The Guardian (Dec. 24) reported that China’s Foreign Ministry spokesman urged Washington to cease all threats of force against Cuba.",
+              "source": "NBC News, Fox News, Al Jazeera, Le Monde, The Guardian (Dec. 24–25)"
+            },
+            {
+              "title": "Trump signs memo directing review of offshoring of white-collar jobs by federal contractors",
+              "detail": "Reuters (Dec. 24) reported that Trump signed a memorandum directing his administration to identify presidential authorities that could be used to discourage or prohibit the offshoring of white-collar jobs by federal contractors and subcontractors. The memo asks for an economic assessment within 45 days and recommendations within 90 days, and the White House cited Kroger and Microsoft as examples.",
+              "source": "Reuters (Dec. 24)"
+            },
+            {
+              "title": "Trump signs order imposing a 100% tariff on anthracite coal imports",
+              "detail": "On Dec. 25, Trump posted on Truth Social that he had “just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security” (Anadolu, Dec. 25; trump.fm record). The move was announced separately from his plan to sign the chip export-control bill on Dec. 24.",
+              "source": "Truth Social, Anadolu Agency (Dec. 25)"
+            },
+            {
+              "title": "Federal judge in Florida dismisses lawsuit seeking to block Trump’s Miami presidential library",
+              "detail": "NBC News (Reuters, Dec. 24) reported that U.S. District Judge Rodolfo Ruiz dismissed on Dec. 23 a lawsuit seeking to block Trump’s planned presidential library in downtown Miami, finding the challengers had not shown “actual and imminent harm” and writing, “Just because you dislike something doesn’t mean you can sue to stop it from happening.”",
+              "source": "NBC News (Reuters) (Dec. 24)"
+            },
+            {
+              "title": "Trump signs sweeping farm bill into law as SNAP cuts delayed",
+              "detail": "The Guardian (Dec. 24) and AP (Dec. 23) reported that Trump signed a five-year farm bill at Mar-a-Lago on Dec. 23, with the implementation of SNAP cuts delayed.",
+              "source": "The Guardian, AP (Dec. 23–24)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "The Washington Post",
+              "title": "Trump will sign chip export bill, but may seek to limit its reach",
+              "url": "https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/"
+            },
+            {
+              "outlet": "NBC News",
+              "title": "Trump will sign sweeping export controls bill despite reservations",
+              "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+            },
+            {
+              "outlet": "The Guardian",
+              "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+            },
+            {
+              "outlet": "AP",
+              "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+              "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+            },
+            {
+              "outlet": "AP",
+              "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law",
+              "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061"
+            },
+            {
+              "outlet": "Reuters",
+              "title": "Trump to sign bill restricting China's access to AI chips",
+              "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+            },
+            {
+              "outlet": "CBS News",
+              "title": "Trump says he will sign export controls bill into law",
+              "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Donald Trump says he will sign chip export bill despite warnings of trade war risks",
+              "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"
+            },
+            {
+              "outlet": "Politico",
+              "title": "Trump tells NBC he will sign chip export control legislation",
+              "url": "https://www.politico.com/news/2026/12/24/trump-tells-nbc-he-will-sign-chip-export-control-legislation-01227849"
+            },
+            {
+              "outlet": "Fox Business",
+              "title": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures",
+              "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
+            },
+            {
+              "outlet": "Fox Business",
+              "title": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+              "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears",
+              "url": "https://nypost.com/2026/12/24/us-news/trump-caves-to-congress-vows-to-sign-china-chip-crackdown-despite-trade-war-fears/"
+            },
+            {
+              "outlet": "Washington Examiner",
+              "title": "Trump signals veto on chip export controls as he warns of 'large-scale trade war'",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4843423/trump-chip-export-controls-trade-war/"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "China could turn US chip crackdown against America's own military by cutting off rare earths",
+              "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths"
+            },
+            {
+              "outlet": "Fortune",
+              "title": "Trump, Xi extend U.S.-China trade truce, even as Congress passes sweeping chip controls",
+              "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/"
+            },
+            {
+              "outlet": "CNBC",
+              "title": "Trump's U.S.-China trade truce extended by six months, Bessent says",
+              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
+              "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+              "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
             }
           ]
         }
