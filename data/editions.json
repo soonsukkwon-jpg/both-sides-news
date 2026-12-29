@@ -1,5 +1,5 @@
 {
-  "defaultDate": "2026-12-28",
+  "defaultDate": "2026-12-29",
   "editions": {
     "2026-12-22": {
       "date": "2026-12-22",
@@ -5394,6 +5394,489 @@
               "outlet": "Axios",
               "title": "Republicans divided over Trump's Cuba strikes and war powers",
               "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
+            }
+          ]
+        }
+      }
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "kr": {
+        "updatedAt": "2026-12-29 07:36 ET",
+        "headline": "이재명 대통령 “장애물 많아 ‘돌멩이’ 도움 필요” 호소…공공기관 이전 강행·가짜뉴스 대응 지시",
+        "summary": "한겨레·중앙일보·동아일보의 2026년 12월 29일 보도에 따르면, 이재명 대통령은 이날 오전 X(옛 트위터)에 “국민과의 약속을 지키는 데 방해와 장애물이 너무 많다”며 “대통령의 친구들, 돌멩이의 도움이 필요한 때”라고 적어 지지층 결집을 호소했다. 이어 청와대에서 주재한 올해 마지막 국무회의에서는 한국은행 세종 이전 등 2차 공공기관 지방 이전에 대해 “과도한 조직 이기주의와 억지 주장에는 한 치의 흔들림도 있어서는 안 된다”며 추진 의지를 재확인하고, 한준호 행정안전부 장관에게 가짜뉴스 종합대책 마련을 지시했다.",
+        "keyPoints": [
+          "12월 29일 X 메시지: “대통령의 친구들, 돌멩이의 도움이 필요한 때” + 김대중·노무현 전 대통령 발언 해시태그",
+          "12월 29일 국무회의: 2차 공공기관 지방 이전 흔들림 없는 추진 강조 · 한준호 행안부 장관에게 가짜뉴스 범정부 대책 지시",
+          "경찰청장 보고: 가짜뉴스 대응 전담팀 기존 4개 → 전국 18개 시·도경찰청으로 확대"
+        ],
+        "left": {
+          "label": "진보·좌파 측 보도",
+          "outlets": [
+            {
+              "name": "한겨레",
+              "date": "2026-12-29",
+              "headline": "이 대통령 “친구들, 돌멩이 도움 필요”…지지층 결집 호소",
+              "point": "2차 공공기관 이전과 조희대 대법원장 탄핵소추 반발로 지지율이 하락한 상황에서 이 대통령이 ‘돌멩이’를 호명해 지지층 결집을 요청하고, 한준호 장관에게 업무 지시를 하며 힘을 실어 줬다고 보도했다.",
+              "url": "https://www.hani.co.kr/arti/politics/politics_general/1294239.html"
+            },
+            {
+              "name": "경향신문",
+              "date": "2026-12-29",
+              "headline": "이 대통령, 올해 마지막 국무회의서 “균형발전은 국민이 맡긴 책무”…한준호 장관 콕 집어 업무지시도",
+              "point": "국토 균형발전·민생경제에 집중하겠다고 강조하면서 한은 이전 관련 허위 의혹을 가짜뉴스 사례로 들고 한준호 장관에게 컨트롤타워 역할을 맡겼다고 전했다. 대법원장 탄핵·대학가 시위는 언급하지 않았다고 짚었다.",
+              "url": "https://www.khan.co.kr/article/202612291555011"
+            },
+            {
+              "name": "오마이뉴스",
+              "date": "2026-12-29",
+              "headline": "\"돌멩이 도움 필요\"... SNS로, 국무회의로 '지지층 결집' 나선 대통령",
+              "point": "제2차 공공기관 이전을 전선으로 삼아 한은·국민의힘과 대립각을 세우며 정국 반전을 도모하고 있으나, 야권이 이를 민심 공격 명령이라며 강하게 반발하고 있다고 분석했다.",
+              "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298297"
+            }
+          ]
+        },
+        "right": {
+          "label": "보수·우파 측 보도",
+          "outlets": [
+            {
+              "name": "중앙일보",
+              "date": "2026-12-29",
+              "headline": "“장애물 너무 많다, 돌맹이 도움 필요”…李, 지지층 결집 호소",
+              "point": "지지율 하락 국면에서 이 대통령이 지난해 9월에 이어 두 번째로 핵심 지지층을 호명했다고 전하며, 국민의힘의 ‘갈라치기·홍위병 동원령’ 반발과 한준호 장관에 대한 야권의 ‘가짜 인생’ 비판을 함께 실었다.",
+              "url": "https://www.joongang.co.kr/article/25491709"
+            },
+            {
+              "name": "조선비즈",
+              "date": "2026-12-29",
+              "headline": "李대통령 ‘돌멩이 도움’ 호소에 야권 “손가혁 떠올라” “국민 공격 명령”",
+              "point": "이 대통령의 ‘돌멩이 도움’ 발언에 대해 이종배 국민의힘 의원이 ‘손가락혁명군(손가혁)’을, 한동훈 무소속 의원이 ‘민심 공격 명령’을 언급하며 일제히 반발했다고 전했다.",
+              "url": "https://biz.chosun.com/policy/politics/assembly/2026/12/29/ACYVL3ME6JHGHI3IQNDMLCR7HY/"
+            },
+            {
+              "name": "동아일보",
+              "date": "2026-12-29",
+              "headline": "李 “조직 이기주의에 흔들려선 안돼” 공공기관 이전 강행 의지",
+              "point": "한국은행 본점 세종 이전 등 공공기관 2차 이전 확정 이후 한은·농협·수협·새마을금고 노조의 반발이 거세지만 이 대통령이 강행 의지를 재확인했고, 조희대 탄핵 반발에는 침묵했다고 보도했다.",
+              "url": "https://www.donga.com/news/Politics/article/all/20261229/135282138/2"
+            }
+          ]
+        },
+        "reactions": {
+          "left": {
+            "label": "진보 성향 지지층·공개 게시물",
+            "items": [
+              {
+                "who": "@enae0321",
+                "source": "X",
+                "date": "2026-12-29",
+                "text": "“국민의 사랑을 듬뿍 받는 우리 이재명 대통령입니다”라며 지지 의사를 밝혔다.",
+                "url": "https://x.com/enae0321/status/2137889534012780935"
+              },
+              {
+                "who": "@H0oE0Q5drggbIkh",
+                "source": "X",
+                "date": "2026-12-29",
+                "text": "“극우들에 전면전 선포한 대통령”이라는 영상 링크와 함께 단호한 대응을 지지하는 글을 올렸다.",
+                "url": "https://x.com/H0oE0Q5drggbIkh/status/2137889165182369978"
+              },
+              {
+                "who": "한병도 더불어민주당 원내대표 (오마이뉴스 인용)",
+                "source": "원내대책회의",
+                "date": "2026-12-29",
+                "text": "한은도 과거 수도권 집중의 폐해를 경고하고 공공기관 이전 필요성을 강조해 왔다며, 이전 대상에 포함되자 독립성 훼손을 우려하는 것은 어리둥절하다고 비판했다.",
+                "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298297"
+              }
+            ]
+          },
+          "right": {
+            "label": "보수 성향 지지층·공개 게시물",
+            "items": [
+              {
+                "who": "@goodx589",
+                "source": "X",
+                "date": "2026-12-29",
+                "text": "국회 정책세미나 발언을 인용하며 재정·규제 정책에 대한 비판적 시각을 공유했다.",
+                "url": "https://x.com/goodx589/status/2137889077383008755"
+              },
+              {
+                "who": "한동훈 무소속 의원 (조선비즈·중앙일보 인용)",
+                "source": "언론 보도",
+                "date": "2026-12-29",
+                "text": "이 대통령의 ‘장애물’은 오직 민심뿐이라며, “‘대통령의 친구들’이 민심을 공격하라고 명령한 것”이라고 비판했다.",
+                "url": "https://biz.chosun.com/policy/politics/assembly/2026/12/29/ACYVL3ME6JHGHI3IQNDMLCR7HY/"
+              },
+              {
+                "who": "장동혁 국민의힘 대표 (중앙일보 인용)",
+                "source": "언론 보도",
+                "date": "2026-12-29",
+                "text": "지지율이 하락하자 ‘갈라치기’ 레퍼토리가 다시 등장했다고 비판했다.",
+                "url": "https://www.joongang.co.kr/article/25491709"
+              }
+            ]
+          }
+        },
+        "also": [
+          {
+            "title": "12·29 무안공항 제주항공 참사 2주기",
+            "detail": "이 대통령은 국무회의에서 희생자 179명의 명복을 빌며 철저한 사고 조사와 책임 규명을 지시했다.",
+            "source": "동아일보 (2026-12-29)"
+          },
+          {
+            "title": "가짜뉴스 수익 탈세 점검 지시",
+            "detail": "이 대통령은 허위사실 유포로 수익을 얻는 행위에 대한 국세청의 대응을 점검했고, 안덕수 국세청장은 유튜버 기획 세무조사를 진행 중이라고 보고했다.",
+            "source": "한겨레 (2026-12-29)"
+          },
+          {
+            "title": "여권 내 당원권 정지 징계 후폭풍",
+            "detail": "민주당 윤리심판원이 김민석 대표 징계 청원을 기각하자 정청래 전 대표가 “납득 불가”라며 이틀째 항의했다.",
+            "source": "중앙일보 (2026-12-29)"
+          }
+        ],
+        "links": [
+          {
+            "outlet": "한겨레",
+            "title": "이 대통령 “친구들, 돌멩이 도움 필요”…지지층 결집 호소",
+            "url": "https://www.hani.co.kr/arti/politics/politics_general/1294239.html"
+          },
+          {
+            "outlet": "한겨레",
+            "title": "이 대통령 “가짜뉴스, 체계적 대응해야”…한준호 장관에 대책 마련 지시",
+            "url": "https://www.hani.co.kr/arti/politics/bluehouse/1294125.html"
+          },
+          {
+            "outlet": "경향신문",
+            "title": "이 대통령, 올해 마지막 국무회의서 “균형발전은 국민이 맡긴 책무”",
+            "url": "https://www.khan.co.kr/article/202612291555011"
+          },
+          {
+            "outlet": "오마이뉴스",
+            "title": "\"돌멩이 도움 필요\"... SNS로, 국무회의로 '지지층 결집' 나선 대통령",
+            "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298297"
+          },
+          {
+            "outlet": "중앙일보",
+            "title": "“장애물 너무 많다, 돌맹이 도움 필요”…李, 지지층 결집 호소",
+            "url": "https://www.joongang.co.kr/article/25491709"
+          },
+          {
+            "outlet": "조선비즈",
+            "title": "李대통령 ‘돌멩이 도움’ 호소에 야권 “손가혁 떠올라” “국민 공격 명령”",
+            "url": "https://biz.chosun.com/policy/politics/assembly/2026/12/29/ACYVL3ME6JHGHI3IQNDMLCR7HY/"
+          },
+          {
+            "outlet": "동아일보",
+            "title": "李 “조직 이기주의에 흔들려선 안돼” 공공기관 이전 강행 의지",
+            "url": "https://www.donga.com/news/Politics/article/all/20261229/135282138/2"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "[전국 주요 신문 사설](29일 조간)",
+            "url": "https://www.yna.co.kr/view/AKR20261229016300011"
+          }
+        ]
+      },
+      "us": {
+        "updatedAt": "2026-12-29 07:36 ET",
+        "ko": {
+          "updatedAt": "2026-12-29 07:36 ET",
+          "headline": "트럼프 대통령, 쿠바 하바나 공습 뒤 “아직 끝난 게 아니다”…유엔 안보리 긴급회의 소집",
+          "summary": "The Washington Post와 AP News, Fox News의 2026년 12월 28~29일 보도에 따르면, 미군은 28일 새벽 F-35 스텔스 전투기로 쿠바 하바나 항 해군 조선소 및 군사 시설에 정밀유도폭탄 32발을 투하했다. 트럼프 대통령은 이 작전을 “1단계(phase 1)”라며 “아직 끝난 게 아니다”라고 추가 확전 가능성을 경고했고, 쿠바는 미국과 외교 관계를 단절했다. 29일에는 유엔 안전보장이사회 긴급회의가 열리고 의회에서는 헌법상 전쟁 권한 논란이 불거졌다.",
+          "keyPoints": [
+            "12월 28일 새벽: 미군 F-35 전투기, 하바나 항 창고 4곳에 정밀유도폭탄 32발 투하",
+            "12월 28일: 쿠바, 대미 외교관계 단절 선언 · 보복 시 강력 대응 경고",
+            "12월 29일: 유엔 안전보장이사회 긴급회의 소집 · 미국 의회 내 전쟁 권한 논쟁 확산"
+          ],
+          "left": {
+            "label": "진보·리버럴 측 보도",
+            "outlets": [
+              {
+                "name": "The Washington Post",
+                "date": "2026-12-28",
+                "headline": "Trump warns Cuba he's 'not finished,' warns against retaliation",
+                "point": "하바나 해군 조선소 공습을 “끝이 아니다”라고 표현하며 추가 확전 신호를 보냈다고 전하며, 쿠바의 외교관계 단절 및 강경 대응 선언과 협상 조건 미공개를 짚었다.",
+                "url": "https://www.washingtonpost.com/politics/2026/12/28/trump-tells-cuba-hes-not-finished-havana-warns-against-war/"
+              },
+              {
+                "name": "AP News",
+                "date": "2026-12-29",
+                "headline": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+                "point": "연초 베네수엘라 마두로 축출에 이어 연말 쿠바 공습까지 트럼프식 ‘돈로 독트린(Donroe Doctrine)’으로 서반구 패권 행사를 강화하고 있다고 분석했다.",
+                "url": "https://apnews.com/article/trump-cuba-western-hemisphere-donroe-doctrine-decd95d5fc1fbd1d67454fe20456cf6b"
+              },
+              {
+                "name": "AP News",
+                "date": "2026-12-28",
+                "headline": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
+                "point": "중간선거 패배 이후 정치적 입지가 약화된 상황에서 공화당 일부 의원의 경고에도 불구하고 군사 행동을 감행했고, 민주당 다수 의회가 즉시 합법성에 의문을 제기했다고 전했다.",
+                "url": "https://apnews.com/article/cuba-trump-republicans-congress-84b9079075968d978877bae7b96d0d6c"
+              }
+            ]
+          },
+          "right": {
+            "label": "보수·컨서버티브 측 보도",
+            "outlets": [
+              {
+                "name": "Fox News",
+                "date": "2026-12-29",
+                "headline": "Cuba vows to maintain self defense as UN Security Council convenes",
+                "point": "유엔 안보리 긴급회의 소식과 함께 피트 헤그세스 국방장관(War Secretary)의 “어떠한 보복도 압도적 무력으로 맞설 것”이라는 경고 및 트럼프 대통령의 ‘1단계’ 발언을 비중 있게 전했다.",
+                "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29"
+              },
+              {
+                "name": "Fox News",
+                "date": "2026-12-29",
+                "headline": "Trump's Cuba strikes spark constitutional debate over Article II war powers",
+                "point": "헤리티지재단 등 보수 법학자들의 “대통령은 헌법 제2조에 따라 임박한 위협에 제한적 무력 사용 권한이 있다”는 논리와 의회 승인 요구 측 입장을 함께 다뤘다.",
+                "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown"
+              },
+              {
+                "name": "New York Post",
+                "date": "2026-12-28",
+                "headline": "US strikes in Havana, Cuba: live updates",
+                "point": "인근 하바나 체육관 CCTV에 포착된 새벽 2시 55분 공습 장면과 32발 투하 발표를 전하며, “어선 수리 및 스토브 제조 시설”이라는 쿠바 측 주장도 함께 보도했다.",
+                "url": "https://nypost.com/2026/12/28/us-news/us-strikes-in-havana-cuba-live-updates/"
+              }
+            ]
+          },
+          "reactions": {
+            "left": {
+              "label": "진보 성향 지지층·공개 게시물",
+              "items": [
+                {
+                  "who": "Betty McCollum 하원의원 (X 인용)",
+                  "source": "언론/X 인용",
+                  "date": "2026-12-29",
+                  "text": "쿠바는 임박한 위협이 되지 않았다며 이번 공습을 “불법적 전쟁 행위(illegal act of war)”라고 비판했다.",
+                  "url": "https://x.com/peacelonge_onX/status/2137887642955952322"
+                },
+                {
+                  "who": "@ActivistBowen2",
+                  "source": "X",
+                  "date": "2026-12-29",
+                  "text": "쿠바의 미국 공습 정당화 거부 기사를 공유하며 트럼프 대통령의 군사 행동에 강한 반대 해시태그를 달았다.",
+                  "url": "https://x.com/ActivistBowen2/status/2137889586739314861"
+                }
+              ]
+            },
+            "right": {
+              "label": "보수 성향 지지층·공개 게시물",
+              "items": [
+                {
+                  "who": "@GuntherEagleman",
+                  "source": "X",
+                  "date": "2026-12-29",
+                  "text": "미국 LNG 수출의 94%가 쿠바 인근을 지난다며, 쿠바가 해상 운송로를 위협하지 못하도록 한 선제 조치를 지지(“Not in our BACKYARD!”)했다.",
+                  "url": "https://x.com/GuntherEagleman/status/2137888073543246302"
+                },
+                {
+                  "who": "@MarioNawfal",
+                  "source": "X",
+                  "date": "2026-12-29",
+                  "text": "이란 주재 쿠바 대사의 강경 발언과 쿠바 대통령의 공격 무기 부인 발언 사이의 모순을 지적했다.",
+                  "url": "https://x.com/MarioNawfal/status/2137888868732895598"
+                }
+              ]
+            }
+          },
+          "also": [
+            {
+              "title": "대만, 트럼프 대통령의 ‘중국 일부’ 시사 발언 반박",
+              "detail": "트럼프 대통령이 소셜미디어에서 “거의 모든 칩은 중국(대만!)에서 만든다”고 언급하자 대만 측이 “잘못된 발언”이라고 반박했다.",
+              "source": "AP News (2026-12-29)"
+            },
+            {
+              "title": "백악관 연회장 공사 추진 방식 조사 보도",
+              "detail": "The Washington Post는 트럼프 팀이 연회장 공사 비용과 진행 상황을 둘러싸고 의회·법원·대중에 투명하게 알리지 않았다는 탐사 보도를 냈다.",
+              "source": "The Washington Post (2026-12-29)"
+            },
+            {
+              "title": "하바나 공습 위성사진 공개",
+              "detail": "Planet Labs 위성사진에 공습 직후 하바나 해군 시설에서 연기가 피어오르는 모습이 포착됐다.",
+              "source": "Fox News (2026-12-29)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "The Washington Post",
+              "title": "Trump warns Cuba he's 'not finished,' warns against retaliation",
+              "url": "https://www.washingtonpost.com/politics/2026/12/28/trump-tells-cuba-hes-not-finished-havana-warns-against-war/"
+            },
+            {
+              "outlet": "AP News",
+              "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+              "url": "https://apnews.com/article/trump-cuba-western-hemisphere-donroe-doctrine-decd95d5fc1fbd1d67454fe20456cf6b"
+            },
+            {
+              "outlet": "AP News",
+              "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
+              "url": "https://apnews.com/article/cuba-trump-republicans-congress-84b9079075968d978877bae7b96d0d6c"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Cuba vows to maintain self defense as UN Security Council convenes",
+              "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Trump's Cuba strikes spark constitutional debate over Article II war powers",
+              "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "US strikes in Havana, Cuba: live updates",
+              "url": "https://nypost.com/2026/12/28/us-news/us-strikes-in-havana-cuba-live-updates/"
+            }
+          ]
+        },
+        "en": {
+          "updatedAt": "2026-12-29 07:36 ET",
+          "headline": "Trump warns Cuba he is 'not finished' after Havana airstrikes as UN Security Council convenes",
+          "summary": "According to Dec. 28–29 reporting from The Washington Post, AP News, and Fox News, U.S. F-35 fighter jets dropped 32 precision-guided bombs on a naval shipyard and military facility in Havana early Monday. President Donald Trump called the strike 'phase 1' and warned he is 'not finished,' prompting Cuba to sever diplomatic relations with the United States. The U.N. Security Council is meeting in emergency session Tuesday while U.S. lawmakers debate presidential war powers.",
+          "keyPoints": [
+            "Early Dec. 28: U.S. F-35 jets dropped 32 precision-guided bombs on four Havana port warehouses",
+            "Dec. 28: Cuba severed diplomatic ties with Washington and vowed to respond forcefully to further aggression",
+            "Dec. 29: U.N. Security Council holds emergency session amid growing Article II war powers debate in Congress"
+          ],
+          "left": {
+            "label": "Left / progressive coverage",
+            "outlets": [
+              {
+                "name": "The Washington Post",
+                "date": "2026-12-28",
+                "headline": "Trump warns Cuba he's 'not finished,' warns against retaliation",
+                "point": "Highlighted Trump's signal of potential escalation after the Havana shipyard strike, Havana's decision to sever diplomatic ties, and the lack of clarity on negotiation terms.",
+                "url": "https://www.washingtonpost.com/politics/2026/12/28/trump-tells-cuba-hes-not-finished-havana-warns-against-war/"
+              },
+              {
+                "name": "AP News",
+                "date": "2026-12-29",
+                "headline": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+                "point": "Framed the Havana strike alongside the January Venezuela operation as part of Trump's aggressive 'Donroe Doctrine' across the Western Hemisphere.",
+                "url": "https://apnews.com/article/trump-cuba-western-hemisphere-donroe-doctrine-decd95d5fc1fbd1d67454fe20456cf6b"
+              },
+              {
+                "name": "AP News",
+                "date": "2026-12-28",
+                "headline": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
+                "point": "Noted that Trump ordered the strike despite warnings from some Republicans and faces imminent legal scrutiny from a Democratic-controlled Congress.",
+                "url": "https://apnews.com/article/cuba-trump-republicans-congress-84b9079075968d978877bae7b96d0d6c"
+              }
+            ]
+          },
+          "right": {
+            "label": "Right / conservative coverage",
+            "outlets": [
+              {
+                "name": "Fox News",
+                "date": "2026-12-29",
+                "headline": "Cuba vows to maintain self defense as UN Security Council convenes",
+                "point": "Led with the U.N. emergency meeting and administration warnings that 'any retaliation will be met with overwhelming force.'",
+                "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29"
+              },
+              {
+                "name": "Fox News",
+                "date": "2026-12-29",
+                "headline": "Trump's Cuba strikes spark constitutional debate over Article II war powers",
+                "point": "Presented conservative legal arguments citing broad Article II authority for limited strikes alongside congressional pushback demanding prior authorization.",
+                "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown"
+              },
+              {
+                "name": "New York Post",
+                "date": "2026-12-28",
+                "headline": "US strikes in Havana, Cuba: live updates",
+                "point": "Reported Reuters-verified Havana gym security footage of the 2:55 a.m. strike and noted both Trump's drone-target claims and the shipyard director's assertion that it refitted fishing boats.",
+                "url": "https://nypost.com/2026/12/28/us-news/us-strikes-in-havana-cuba-live-updates/"
+              }
+            ]
+          },
+          "reactions": {
+            "left": {
+              "label": "Left-leaning public reactions",
+              "items": [
+                {
+                  "who": "Rep. Betty McCollum (cited on X)",
+                  "source": "X / Press citation",
+                  "date": "2026-12-29",
+                  "text": "Called the strike 'an illegal act of war,' arguing Cuba posed no imminent threat to the United States.",
+                  "url": "https://x.com/peacelonge_onX/status/2137887642955952322"
+                },
+                {
+                  "who": "@ActivistBowen2",
+                  "source": "X",
+                  "date": "2026-12-29",
+                  "text": "Shared reporting on Cuba rejecting U.S. strike justifications while criticizing President Trump's military escalation.",
+                  "url": "https://x.com/ActivistBowen2/status/2137889586739314861"
+                }
+              ]
+            },
+            "right": {
+              "label": "Right-leaning public reactions",
+              "items": [
+                {
+                  "who": "@GuntherEagleman",
+                  "source": "X",
+                  "date": "2026-12-29",
+                  "text": "Highlighted U.S. LNG shipping lanes near Cuba and backed the strike to prevent drone threats: 'Not in our BACKYARD!'",
+                  "url": "https://x.com/GuntherEagleman/status/2137888073543246302"
+                },
+                {
+                  "who": "@MarioNawfal",
+                  "source": "X",
+                  "date": "2026-12-29",
+                  "text": "Pointed out the contradiction between Cuba's ambassador in Tehran threatening retaliation and Havana denying it holds offensive weapons.",
+                  "url": "https://x.com/MarioNawfal/status/2137888868732895598"
+                }
+              ]
+            }
+          },
+          "also": [
+            {
+              "title": "Taiwan pushes back on Trump's chip remarks",
+              "detail": "Taiwan rejected Trump's social media phrasing that 'almost all Chips are made in China (Taiwan!)' as 'wrongful remarks.'",
+              "source": "AP News (2026-12-29)"
+            },
+            {
+              "title": "WaPo investigation into Trump ballroom project",
+              "detail": "The Washington Post reported on speed and secrecy surrounding White House ballroom construction costs and disclosures.",
+              "source": "The Washington Post (2026-12-29)"
+            },
+            {
+              "title": "Satellite imagery shows Havana port damage",
+              "detail": "Planet Labs imagery showed smoke rising from naval structures in Havana hours after the airstrikes.",
+              "source": "Fox News (2026-12-29)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "The Washington Post",
+              "title": "Trump warns Cuba he's 'not finished,' warns against retaliation",
+              "url": "https://www.washingtonpost.com/politics/2026/12/28/trump-tells-cuba-hes-not-finished-havana-warns-against-war/"
+            },
+            {
+              "outlet": "AP News",
+              "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+              "url": "https://apnews.com/article/trump-cuba-western-hemisphere-donroe-doctrine-decd95d5fc1fbd1d67454fe20456cf6b"
+            },
+            {
+              "outlet": "AP News",
+              "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
+              "url": "https://apnews.com/article/cuba-trump-republicans-congress-84b9079075968d978877bae7b96d0d6c"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Cuba vows to maintain self defense as UN Security Council convenes",
+              "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Trump's Cuba strikes spark constitutional debate over Article II war powers",
+              "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "US strikes in Havana, Cuba: live updates",
+              "url": "https://nypost.com/2026/12/28/us-news/us-strikes-in-havana-cuba-live-updates/"
             }
           ]
         }
