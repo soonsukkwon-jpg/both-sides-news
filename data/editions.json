@@ -1,5 +1,5 @@
 {
-  "defaultDate": "2026-12-29",
+  "defaultDate": "2026-12-30",
   "editions": {
     "2026-12-22": {
       "date": "2026-12-22",
@@ -5877,6 +5877,523 @@
               "outlet": "New York Post",
               "title": "US strikes in Havana, Cuba: live updates",
               "url": "https://nypost.com/2026/12/28/us-news/us-strikes-in-havana-cuba-live-updates/"
+            }
+          ]
+        }
+      }
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "kr": {
+        "updatedAt": "2026-12-30 07:40 ET",
+        "headline": "이재명 대통령, 검찰총장 후보자 지명·발달장애인 복지관 민생 행보…‘돌멩이·한준호 지시’ 조간·야권 후폭풍 계속",
+        "summary": "연합뉴스·한겨레·동아일보의 2026년 12월 30일 보도에 따르면, 이재명 대통령은 이날 공소청 출범 후 비어 있던 검찰총장 후보자 인선을 매듭짓고, 서울 동작구 서울시립발달장애인 복지관 방문과 청와대 직원 200여 명 도시락 오찬 등 연말 민생·격려 일정을 소화했다. 한편 전날(29일) ‘돌멩이 도움’ 지지층 결집 메시지와 한준호 행안부 장관에 대한 ‘가짜뉴스 대응’ 지시를 두고 30일 조간·사설과 야권의 비판·옹호 공방이 이어졌다.",
+        "keyPoints": [
+          "12월 30일: 검찰총장 후보자 지명(공소청 출범 후 약 3개월·전임 사퇴 후 약 1년 6개월 공석 매듭) · 후보추천위 4인 압축 이틀 만",
+          "12월 30일: 발달장애인 복지관 풍선공예·합창단 공연 관람(올해 마지막 민생 일정) · 청와대 영빈관 직원 200여 명 오찬",
+          "12월 30일 조간: ‘돌멩이’ 지지층 결집령·한준호 장관 ‘가짜뉴스 대응’ 지시 관련 여야 대립 지속"
+        ],
+        "left": {
+          "label": "진보·좌파 측 보도",
+          "outlets": [
+            {
+              "name": "한겨레",
+              "date": "2026-12-30",
+              "headline": "이 대통령, 발달장애인과 환한 미소…올해 마지막 민생 일정",
+              "point": "조희대 대법원장 탄핵 등 예민한 사안과 거리를 두고 발달장애인 복지관 방문과 양극화 완화 강조 등 민생 행보에 주력했다고 전했다. 한성숙 총리의 구급차 사적 이용 차단과 기장군 장기 체납액 징수도 X에서 격려했다고 보도했다.",
+              "url": "https://www.hani.co.kr/arti/politics/politics_general/1294392.html"
+            },
+            {
+              "name": "연합뉴스",
+              "date": "2026-12-30",
+              "headline": "李대통령, 연말정국 '정면돌파' 기조 계속…檢총장 인선도 매듭",
+              "point": "야권 반발이 컸던 한준호 행안부 장관 임명에 이어 추천위 압축 이틀 만에 검찰총장 후보자를 지명하며 빠르게 체제를 정비하는 ‘정면돌파’ 기조를 이어갔다고 분석했다. 공소취소 논란 확산 가능성과 대학가 시국선언 부담도 함께 짚었다.",
+              "url": "https://www.yna.co.kr/view/AKR20261230154400001?section=politics%2Fpresident"
+            },
+            {
+              "name": "한국일보",
+              "date": "2026-12-29",
+              "headline": "\"친구들\" 소환한 이 대통령, 역풍에 정면돌파하나... 지지층에 손 내밀며 '국면 전환' 도모",
+              "point": "집권 3년 차를 앞두고 ‘체감 민생 개선’과 ‘양극화 완화’를 앞세워 국면 전환을 시도하면서도, 각 부처 대변인실을 ‘국민소통실’로 전환하라고 주문하는 등 SNS 직접 소통을 정부 전반으로 확대하고 있다고 전했다.",
+              "url": "https://www.hankookilbo.com/news/article/A2026122916290003940"
+            }
+          ]
+        },
+        "right": {
+          "label": "보수·우파 측 보도",
+          "outlets": [
+            {
+              "name": "동아일보",
+              "date": "2026-12-30",
+              "headline": "지지층 결집 나선 李 “방해-장애물 많아, 친구들 ‘돌맹이’ 도움 필요”",
+              "point": "26일 이후 나흘간 26건의 X 글을 올린 데 대해 지지율 하락에 따른 위기의식과 절박감이 반영된 것이라는 분석을 실었다. 국민의힘이 ‘방해와 장애물은 대학생과 한은 직원, 분노하는 국민이냐’고 반발했다고 전했다.",
+              "url": "https://www.donga.com/news/Politics/article/all/20261230/135287769/2"
+            },
+            {
+              "name": "동아일보",
+              "date": "2026-12-30",
+              "headline": "李, 거짓말 논란 한준호에 ‘허위정보 대응’ 지시",
+              "point": "허위 경력 논란이 있는 한준호 행안부 장관에게 가짜뉴스 대응을 지시했고, 한 장관이 경찰 계급상 없는 ‘경위와 경감 사이 인력’을 언급했다고 지적했다. 장동혁 대표와 정점식 원내대표의 강한 비판 발언도 함께 전했다.",
+              "url": "https://www.donga.com/news/Politics/article/all/20261230/135287761/2"
+            },
+            {
+              "name": "중앙일보",
+              "date": "2026-12-30",
+              "headline": "12/30 가짜뉴스 감별사된 ‘가짜 오명’ 한준호 장관",
+              "point": "‘돌멩이’ 호명과 한준호 장관 가짜뉴스 대응 지시를 연말 조간 핵심 쟁점으로 묶으며, 지지율 하락 국면에서 ‘모두의 대통령’보다 핵심 지지층 결집으로 직진하고 있다고 비판적으로 평가했다.",
+              "url": "https://www.joongang.co.kr/newsletter/newsespresso/22057"
+            }
+          ]
+        },
+        "reactions": {
+          "left": {
+            "label": "진보 성향 지지층·공개 게시물",
+            "items": [
+              {
+                "who": "@zoozooaein",
+                "source": "X",
+                "date": "2026-12-30",
+                "text": "2016년 성남시장 시절 ‘돌멩이’를 회상하며 “2026년 12월 29일 대한민국 대통령이 된 이재명이 다시 돌멩이의 도움을 요청했다. 사실과 원칙에 따라 목소리를 내는 것이 돌멩이의 정신”이라며 지지 결집을 호소했다.",
+                "url": "https://x.com/zoozooaein/status/2138239731154690515"
+              },
+              {
+                "who": "@centernewjam",
+                "source": "X",
+                "date": "2026-12-30",
+                "text": "발달장애인 시설 방문 영상을 공유하며 “현장 민심은 이리도 대통령을 좋아하고 사랑한다. 여론조사보다 현장 민심이 맞다”고 옹호했다.",
+                "url": "https://x.com/centernewjam/status/2138229166067818968"
+              },
+              {
+                "who": "@marrykim6395",
+                "source": "X",
+                "date": "2026-12-30",
+                "text": "“대통령님과 돌멩이 여러분 새해 복 많이 받으세요. 2027년에는 SNS 가짜뉴스와 허위정보가 줄어들고 진실과 신뢰가 더 큰 힘을 발휘하길 바란다”고 적었다.",
+                "url": "https://x.com/marrykim6395/status/2138204777020612881"
+              }
+            ]
+          },
+          "right": {
+            "label": "보수·비판 성향 공개 게시물",
+            "items": [
+              {
+                "who": "@golae540637",
+                "source": "X",
+                "date": "2026-12-30",
+                "text": "“전국 대학생들까지 들고일어난 마당에 돌멩이 부르짖는 이재명, 결국 돌아올 건 민심의 부메랑뿐”이라고 비판했다.",
+                "url": "https://x.com/golae540637/status/2138237918892494981"
+              },
+              {
+                "who": "@wikitree",
+                "source": "X",
+                "date": "2026-12-30",
+                "text": "국민의힘의 반발(“대다수 국민과 싸우라고 선동하는 건가”)을 다룬 기사를 공유했다.",
+                "url": "https://x.com/wikitree/status/2138243299576258777"
+              },
+              {
+                "who": "@dalhoi1",
+                "source": "X",
+                "date": "2026-12-30",
+                "text": "‘돌멩이’ 발언을 두고 대통령을 향한 강한 반감 글을 올렸다.",
+                "url": "https://x.com/dalhoi1/status/2138243296262848760"
+              }
+            ]
+          }
+        },
+        "also": [
+          {
+            "title": "청와대 행정관·요원 200여 명 도시락 오찬",
+            "detail": "이재명 대통령은 30일 “청와대 직원은 흰옷 입은 사람처럼 흙탕물이나 작은 잘못도 크게 보인다”며 최선을 다하자고 당부했다.",
+            "source": "동아일보 (2026-12-30)"
+          },
+          {
+            "title": "12월 30일 조간 주요 사설 흐름",
+            "detail": "조선일보·중앙일보는 한준호 장관의 가짜뉴스 대응 지시와 공공기관 이전 추진 방식을 비판했고, 경향신문은 여당의 탄핵 추진 의원 총선 가점 논란을 지적했다.",
+            "source": "연합뉴스 (2026-12-30)"
+          },
+          {
+            "title": "조간 톱뉴스: 소득세 과표 조정·트럼프 쿠바 공습",
+            "detail": "동아일보·세계일보 등은 4년 만의 직장인 소득세 부담 완화 논의를, 경향신문·중앙일보 등은 트럼프의 쿠바 공습을 1면·사설 주요 의제로 다뤘다.",
+            "source": "연합뉴스 (2026-12-30)"
+          }
+        ],
+        "links": [
+          {
+            "outlet": "한겨레",
+            "title": "이 대통령, 발달장애인과 환한 미소…올해 마지막 민생 일정",
+            "url": "https://www.hani.co.kr/arti/politics/politics_general/1294392.html"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "李대통령, 연말정국 '정면돌파' 기조 계속…檢총장 인선도 매듭",
+            "url": "https://www.yna.co.kr/view/AKR20261230154400001?section=politics%2Fpresident"
+          },
+          {
+            "outlet": "한국일보",
+            "title": "\"친구들\" 소환한 이 대통령, 역풍에 정면돌파하나",
+            "url": "https://www.hankookilbo.com/news/article/A2026122916290003940"
+          },
+          {
+            "outlet": "동아일보",
+            "title": "지지층 결집 나선 李 “방해-장애물 많아, 친구들 ‘돌맹이’ 도움 필요”",
+            "url": "https://www.donga.com/news/Politics/article/all/20261230/135287769/2"
+          },
+          {
+            "outlet": "동아일보",
+            "title": "李, 거짓말 논란 한준호에 ‘허위정보 대응’ 지시",
+            "url": "https://www.donga.com/news/Politics/article/all/20261230/135287761/2"
+          },
+          {
+            "outlet": "중앙일보",
+            "title": "12/30 가짜뉴스 감별사된 ‘가짜 오명’ 한준호 장관",
+            "url": "https://www.joongang.co.kr/newsletter/newsespresso/22057"
+          },
+          {
+            "outlet": "동아일보",
+            "title": "李 “靑직원은 흰옷 입은 사람…흙탕물 튀면 크게 보여”",
+            "url": "https://www.donga.com/news/Politics/article/all/20261230/135291110/1"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "[전국 주요 신문 사설](30일 조간)",
+            "url": "https://www.yna.co.kr/view/AKR20261230017100011"
+          }
+        ]
+      },
+      "us": {
+        "updatedAt": "2026-12-30 07:40 ET",
+        "ko": {
+          "updatedAt": "2026-12-30 07:40 ET",
+          "headline": "트럼프 대통령, 쿠바 공습 후 마러라고 ‘아메리카의 방패’ 정상회의 공동선언…유엔 안보리·동맹국 비판과 교차",
+          "summary": "AP·워싱턴포스트·폭스뉴스의 2026년 12월 29일 보도에 따르면, 도널드 트럼프 대통령은 미군의 쿠바 아바나 조선소 공습 이튿날인 29일 저녁 플로리다 마러라고에서 열린 ‘아메리카의 방패(Shield of the Americas)’ 정상회의에서 아르헨티나·엘살바도르 등 중남미 우군 정상들과 쿠바 위협 인식·자유 염원 공동선언에 서명했다. 같은 날 열린 유엔 안보리 긴급회의는 아무런 결론 없이 끝났고, 안토니우 구테흐스 유엔 사무총장과 영국·프랑스 등은 국제법 위반 우려를 제기했다.",
+          "keyPoints": [
+            "12월 29일 마러라고 ‘아메리카의 방패’ 정상회의: 트럼프·밀레이(아르헨티나)·부켈레(엘살바도르) 등 공동선언 서명",
+            "12월 29일 유엔 안보리 긴급회의: 결의·조치 없이 종료 · 구테흐스 총장 “국제법 위반” 비판, 마이크 왈츠 주유엔 대사 반박",
+            "12월 29일 연방법원 판결: 트루스소셜 월가 유료 선공개(월 $100,000) “위헌 소지 높다” 판단(J. 폴 외트켄 판사)"
+          ],
+          "left": {
+            "label": "진보·리버럴 측 보도",
+            "outlets": [
+              {
+                "name": "AP News",
+                "date": "2026-12-29",
+                "headline": "Trump defends Cuba attack before Latin American group",
+                "point": "트럼프 대통령이 ‘아메리카의 방패’ 회의에서 공습을 정당화하며 우군 정상들의 지지를 얻었지만, 같은 날 유엔 안보리 긴급회의에서는 여러 이사국이 공습을 규탄하며 조치 없이 끝났다고 전했다.",
+                "url": "https://apnews.com/live/cuba-us-strike-attack-trump-protests-12-29-2026"
+              },
+              {
+                "name": "The Washington Post",
+                "date": "2026-12-29",
+                "headline": "Trump says he wants 'a free Cuba.' It's not clear if the country has a leader who agrees with him",
+                "point": "드론·미사일부터 먼로 독트린(‘돈로 독트린’)까지 백악관의 공습 명분이 수차례 바뀌었고, 정작 ‘자유 쿠바’를 이끌 지도부가 누구인지 불명확하다고 짚었다.",
+                "url": "https://www.washingtonpost.com/politics/2026/12/29/cuba-attack-leadership-venezuela-trump-rubio/94a2e99e-03df-11f2-8f0a-79edf4db0f21_story.html"
+              },
+              {
+                "name": "CBS News",
+                "date": "2026-12-29",
+                "headline": "World leaders denounce U.S. airstrikes on Cuba despite Trump claims of 'new and deadly threat'",
+                "point": "영국 총리 앤디 버넘이 “공습을 정당화할 증거를 보지 못했다”고 했고 프랑스 대통령 에마뉘엘 마크롱도 국제법 위반을 지적하는 등 동맹국들의 이례적 반발이 이어졌다고 보도했다.",
+                "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+              }
+            ]
+          },
+          "right": {
+            "label": "보수·컨서버티브 측 보도",
+            "outlets": [
+              {
+                "name": "Fox News",
+                "date": "2026-12-29",
+                "headline": "Trump gathers Shield of the Americas leaders after US strikes on Cuba",
+                "point": "마러라고 회의에 참석한 중남미 정상들이 쿠바의 드론·미사일 개발 우려를 공유하는 공동선언에 서명하며 ‘반(反)카르텔·반외세’ 지역 연대의 외교적 성과를 부각했다.",
+                "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba"
+              },
+              {
+                "name": "Fox News",
+                "date": "2026-12-29",
+                "headline": "UN's Guterres condemns US strikes on Cuba as violation of international law",
+                "point": "구테흐스 유엔 사무총장의 규탄에 맞서 마이크 왈츠 주유엔 대사가 “플로리다에서 90마일 떨어진 위협으로부터 미국 본토를 지킨 정당한 명령”이라고 강하게 반박한 장면을 중점적으로 다뤘다.",
+                "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
+              },
+              {
+                "name": "New York Post",
+                "date": "2026-12-29",
+                "headline": "US Ambassador to UN Mike Waltz tells Security Council ‘four things’ Cuba must do to get decades-old embargo lifted",
+                "point": "왈츠 대사가 쿠바에 대한 미국의 금수 조치는 클린턴 대통령 시절 제정된 연방법이며, 자유선거 등 4가지 조건을 충족하면 해제된다고 유엔 안보리에서 역공한 점을 강조했다.",
+                "url": "https://nypost.com/2026/12/29/us-news/us-ambassador-to-un-mike-waltz-tells-security-council-four-things-cuba-must-do-to-get-decades-old-embargo-lifted/"
+              }
+            ]
+          },
+          "reactions": {
+            "left": {
+              "label": "진보·비판 성향 공개 게시물",
+              "items": [
+                {
+                  "who": "@JeffreyGuterman",
+                  "source": "X",
+                  "date": "2026-12-30",
+                  "text": "공습 직후 “쿠바와 매우 좋은 대화를 하고 있다”는 트럼프 발언 보도를 공유하며 신뢰할 수 없는 주장이라고 강하게 비판했다.",
+                  "url": "https://x.com/JeffreyGuterman/status/2138251185476063261"
+                },
+                {
+                  "who": "@afriktimesint",
+                  "source": "X",
+                  "date": "2026-12-30",
+                  "text": "과거 미-쿠바 비밀 협상에서 국유 자산 민영화 요구가 결렬된 뒤 공습이 이뤄졌다는 USA TODAY 보도를 인용하며 백악관의 공습 동기에 의문을 제기했다.",
+                  "url": "https://x.com/afriktimesint/status/2138250962246554060"
+                },
+                {
+                  "who": "@WhatsOn_UK",
+                  "source": "X",
+                  "date": "2026-12-30",
+                  "text": "아바나·파리·베를린·마드리드에서 공습 항의 시위가 열렸고 마이애미 리틀하바나에서는 수백 명이 환영했다고 전했다.",
+                  "url": "https://x.com/WhatsOn_UK/status/2138251667435090263"
+                }
+              ]
+            },
+            "right": {
+              "label": "보수·지지 성향 공개 게시물",
+              "items": [
+                {
+                  "who": "@MichaelARothman",
+                  "source": "X",
+                  "date": "2026-12-30",
+                  "text": "팀 버쳇 공화당 하원의원 발언을 인용하며 “오바마 정부도 2016년 7개국에 2만 6천여 발을 투하했다. 의회 승인 논란은 이중잣대이며 인명 피해 없는 정밀 타격이었다”고 옹호했다.",
+                  "url": "https://x.com/MichaelARothman/status/2138251952341618824"
+                },
+                {
+                  "who": "@JennaXCryptobup",
+                  "source": "X",
+                  "date": "2026-12-30",
+                  "text": "“트럼프 대통령이 아바나 군사시설 공습을 옹호하며 ‘자유 쿠바’를 다짐했다. 미국 안보와 쿠바 국민의 자유는 연결돼 있다”고 지지했다.",
+                  "url": "https://x.com/JennaXCryptobup/status/2138252661589725682"
+                }
+              ]
+            }
+          },
+          "also": [
+            {
+              "title": "연방법원 “트루스소셜 월가 선공개 위헌 소지”",
+              "detail": "뉴욕 연방법원 J. 폴 외트켄 판사는 29일 월가 금융사들이 월 10만 달러를 내고 트럼프의 시장 민감 게시물을 먼저 받는 구조가 위헌일 가능성이 높다고 판단했다.",
+              "source": "AP News (2026-12-29)"
+            },
+            {
+              "title": "대만, 트럼프의 ‘중국 일부’ 시사 발언 반박",
+              "detail": "대만 정부는 29일 트럼프의 반복된 발언이 반도체 공급망 리더십 유지에 도움이 되지 않는 ‘잘못된 발언’이라며 반박했다.",
+              "source": "The Washington Post / AP (2026-12-29)"
+            },
+            {
+              "title": "뉴욕포스트 사설 “2027년엔 우크라이나 100% 지지해야”",
+              "detail": "뉴욕포스트 편집위원회는 러시아의 크리스마스 휴전 전후 키이우 미사일 공격과 핀란드 영공 침범을 거론하며 대러 강경 전환을 촉구했다.",
+              "source": "New York Post (2026-12-29)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "AP News",
+              "title": "Trump defends Cuba attack before Latin American group",
+              "url": "https://apnews.com/live/cuba-us-strike-attack-trump-protests-12-29-2026"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "Trump says he wants 'a free Cuba.' It's not clear if the country has a leader who agrees with him",
+              "url": "https://www.washingtonpost.com/politics/2026/12/29/cuba-attack-leadership-venezuela-trump-rubio/94a2e99e-03df-11f2-8f0a-79edf4db0f21_story.html"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "Trump, officials give variety of reasons to justify Cuban airstrikes",
+              "url": "https://www.washingtonpost.com/politics/2026/12/29/trump-cuba-airstrikes-justification/c009f41c-037e-11f2-8f0a-79edf4db0f21_story.html"
+            },
+            {
+              "outlet": "CBS News",
+              "title": "World leaders denounce U.S. airstrikes on Cuba despite Trump claims",
+              "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Trump gathers Shield of the Americas leaders after US strikes on Cuba",
+              "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "UN's Guterres condemns US strikes on Cuba as violation of international law",
+              "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "US Ambassador to UN Mike Waltz tells Security Council ‘four things’ Cuba must do",
+              "url": "https://nypost.com/2026/12/29/us-news/us-ambassador-to-un-mike-waltz-tells-security-council-four-things-cuba-must-do-to-get-decades-old-embargo-lifted/"
+            },
+            {
+              "outlet": "AP News",
+              "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+              "url": "https://apnews.com/article/trump-media-lawsuit-truth-social-access-68b02853967c3d9ce7179a49639e3c48"
+            }
+          ]
+        },
+        "en": {
+          "updatedAt": "2026-12-30 07:40 ET",
+          "headline": "Trump rallies Shield of the Americas behind Cuba joint declaration as U.N. and European allies raise international-law concerns",
+          "summary": "According to AP, The Washington Post, and Fox News reports on Dec. 29, 2026, President Donald Trump convened the Shield of the Americas summit at Mar-a-Lago the day after U.S. airstrikes hit a naval shipyard in Havana, signing a joint declaration with aligned Latin American leaders recognizing U.S. security concerns and backing a 'free Cuba.' Earlier the same day, an emergency U.N. Security Council meeting ended with no action after Secretary-General António Guterres and NATO allies Britain and France declined to endorse the strikes.",
+          "keyPoints": [
+            "Dec. 29 Mar-a-Lago summit: Trump and leaders from Argentina, El Salvador, and regional partners signed a joint declaration on Cuba",
+            "Dec. 29 U.N. Security Council: Emergency session ended without action as Guterres called the strike a violation of international law and Amb. Mike Waltz defended it",
+            "Dec. 29 federal court ruling: Judge J. Paul Oetken said charging Wall Street $100,000/month for early access to Trump's Truth Social posts likely violates the Constitution"
+          ],
+          "left": {
+            "label": "Left / progressive coverage",
+            "outlets": [
+              {
+                "name": "AP News",
+                "date": "2026-12-29",
+                "headline": "Trump defends Cuba attack before Latin American group",
+                "point": "Reported that Trump received backing from most invited Shield of the Americas leaders while the U.N. Security Council emergency meeting wrapped up with condemnations from several members and no formal action.",
+                "url": "https://apnews.com/live/cuba-us-strike-attack-trump-protests-12-29-2026"
+              },
+              {
+                "name": "The Washington Post",
+                "date": "2026-12-29",
+                "headline": "Trump says he wants 'a free Cuba.' It's not clear if the country has a leader who agrees with him",
+                "point": "Highlighted shifting administration justifications—from drones and missiles to the Monroe Doctrine—and questioned who inside Cuba could realistically lead the transition Trump is calling for.",
+                "url": "https://www.washingtonpost.com/politics/2026/12/29/cuba-attack-leadership-venezuela-trump-rubio/94a2e99e-03df-11f2-8f0a-79edf4db0f21_story.html"
+              },
+              {
+                "name": "CBS News",
+                "date": "2026-12-29",
+                "headline": "World leaders denounce U.S. airstrikes on Cuba despite Trump claims of 'new and deadly threat'",
+                "point": "Noted rare allied breaks, with U.K. Prime Minister Andy Burnham saying Britain had not seen evidence to justify the strikes and French President Emmanuel Macron calling them a violation of international law.",
+                "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+              }
+            ]
+          },
+          "right": {
+            "label": "Right / conservative coverage",
+            "outlets": [
+              {
+                "name": "Fox News",
+                "date": "2026-12-29",
+                "headline": "Trump gathers Shield of the Americas leaders after US strikes on Cuba",
+                "point": "Framed the Mar-a-Lago joint declaration with Argentina, El Salvador, and others as proof of a growing Western Hemisphere coalition confronting Havana and foreign influence.",
+                "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba"
+              },
+              {
+                "name": "Fox News",
+                "date": "2026-12-29",
+                "headline": "UN's Guterres condemns US strikes on Cuba as violation of international law",
+                "point": "Spotlit U.N. Ambassador Mike Waltz's sharp rebuttal defending the operation as protecting the U.S. homeland from a growing threat 90 miles off Florida.",
+                "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
+              },
+              {
+                "name": "New York Post",
+                "date": "2026-12-29",
+                "headline": "US Ambassador to UN Mike Waltz tells Security Council ‘four things’ Cuba must do to get decades-old embargo lifted",
+                "point": "Emphasized Waltz's argument that the U.S. embargo is federal law signed under President Clinton and requires four democratic reforms in Havana before it can be lifted.",
+                "url": "https://nypost.com/2026/12/29/us-news/us-ambassador-to-un-mike-waltz-tells-security-council-four-things-cuba-must-do-to-get-decades-old-embargo-lifted/"
+              }
+            ]
+          },
+          "reactions": {
+            "left": {
+              "label": "Critical / opposing public posts",
+              "items": [
+                {
+                  "who": "@JeffreyGuterman",
+                  "source": "X",
+                  "date": "2026-12-30",
+                  "text": "Dismissed Trump's claim of having 'extremely good talks' with Cuba following the airstrikes as unbelievable.",
+                  "url": "https://x.com/JeffreyGuterman/status/2138251185476063261"
+                },
+                {
+                  "who": "@afriktimesint",
+                  "source": "X",
+                  "date": "2026-12-30",
+                  "text": "Cited USA TODAY reporting on collapsed secret talks over privatizing Cuban state assets to question the White House's stated motives for the strikes.",
+                  "url": "https://x.com/afriktimesint/status/2138250962246554060"
+                },
+                {
+                  "who": "@WhatsOn_UK",
+                  "source": "X",
+                  "date": "2026-12-30",
+                  "text": "Summarized contrasting scenes: protests across Havana, Paris, Berlin, and Madrid alongside hundreds celebrating in Miami's Little Havana.",
+                  "url": "https://x.com/WhatsOn_UK/status/2138251667435090263"
+                }
+              ]
+            },
+            "right": {
+              "label": "Supportive / conservative public posts",
+              "items": [
+                {
+                  "who": "@MichaelARothman",
+                  "source": "X",
+                  "date": "2026-12-30",
+                  "text": "Quoted Rep. Tim Burchett arguing Obama dropped over 26,000 bombs in 2016 without congressional authorization, calling Democrats' war-powers outrage a double standard.",
+                  "url": "https://x.com/MichaelARothman/status/2138251952341618824"
+                },
+                {
+                  "who": "@JennaXCryptobup",
+                  "source": "X",
+                  "date": "2026-12-30",
+                  "text": "Backed Trump's vow to pursue a 'free Cuba,' arguing American security and the Cuban people's freedom are linked across the Western Hemisphere.",
+                  "url": "https://x.com/JennaXCryptobup/status/2138252661589725682"
+                }
+              ]
+            }
+          },
+          "also": [
+            {
+              "title": "Judge says Trump's early Truth Social feed to Wall Street likely violates Constitution",
+              "detail": "U.S. District Judge J. Paul Oetken ruled Tuesday that charging Wall Street firms $100,000 a month for faster access to market-moving posts likely breaches constitutional principles.",
+              "source": "AP News (2026-12-29)"
+            },
+            {
+              "title": "Taiwan pushes back on Trump's remarks",
+              "detail": "Taipei called Trump's repeated suggestions that Taiwan is part of China 'wrongful remarks' that undermine semiconductor supply-chain stability.",
+              "source": "The Washington Post / AP (2026-12-29)"
+            },
+            {
+              "title": "New York Post editorial urges full 2027 backing for Ukraine",
+              "detail": "The Post's editorial board cited Russia's holiday missile barrages on Kyiv and a reported cruise-missile incursion over Finland.",
+              "source": "New York Post (2026-12-29)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "AP News",
+              "title": "Trump defends Cuba attack before Latin American group",
+              "url": "https://apnews.com/live/cuba-us-strike-attack-trump-protests-12-29-2026"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "Trump says he wants 'a free Cuba.' It's not clear if the country has a leader who agrees with him",
+              "url": "https://www.washingtonpost.com/politics/2026/12/29/cuba-attack-leadership-venezuela-trump-rubio/94a2e99e-03df-11f2-8f0a-79edf4db0f21_story.html"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "Trump, officials give variety of reasons to justify Cuban airstrikes",
+              "url": "https://www.washingtonpost.com/politics/2026/12/29/trump-cuba-airstrikes-justification/c009f41c-037e-11f2-8f0a-79edf4db0f21_story.html"
+            },
+            {
+              "outlet": "CBS News",
+              "title": "World leaders denounce U.S. airstrikes on Cuba despite Trump claims",
+              "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Trump gathers Shield of the Americas leaders after US strikes on Cuba",
+              "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "UN's Guterres condemns US strikes on Cuba as violation of international law",
+              "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "US Ambassador to UN Mike Waltz tells Security Council ‘four things’ Cuba must do",
+              "url": "https://nypost.com/2026/12/29/us-news/us-ambassador-to-un-mike-waltz-tells-security-council-four-things-cuba-must-do-to-get-decades-old-embargo-lifted/"
+            },
+            {
+              "outlet": "AP News",
+              "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+              "url": "https://apnews.com/article/trump-media-lawsuit-truth-social-access-68b02853967c3d9ce7179a49639e3c48"
             }
           ]
         }
