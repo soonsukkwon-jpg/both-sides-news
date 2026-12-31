@@ -1,5 +1,5 @@
 {
-  "defaultDate": "2026-12-30",
+  "defaultDate": "2026-12-31",
   "editions": {
     "2026-12-22": {
       "date": "2026-12-22",
@@ -6394,6 +6394,695 @@
               "outlet": "AP News",
               "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
               "url": "https://apnews.com/article/trump-media-lawsuit-truth-social-access-68b02853967c3d9ce7179a49639e3c48"
+            }
+          ]
+        }
+      }
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "kr": {
+        "updatedAt": "2026-12-31 07:45 ET",
+        "headline": "이재명 대통령, 연말 수석보좌관회의서 일몰법 처리 촉구…새해 최우선 과제 '양극화 완화'·재정 100조 원 증액",
+        "summary": "청와대 브리핑과 연합뉴스·중앙일보·동아일보의 2026년 12월 31일 보도에 따르면, 이재명 대통령은 이날 청와대 수석보좌관회의(청와대 브리핑 기준 제58차)에서 국민의힘 필리버스터로 일몰법안 처리가 지연되는 것을 두고 \"아무리 부부싸움을 심하게 해도 살림을 때려 부수거나 아이들을 때리면 안 된다\"며 연내 처리를 촉구했다. 같은 자리에서 새해 최우선 과제로 양극화 완화를 제시하며 2027년 정부 재정지출이 올해보다 약 100조 원 늘어나고 기본사회 논의를 본격화하겠다고 밝혔다. 이날 저녁 여야는 국민의힘 필리버스터를 오후 8시에 중단하고 지방세기본법·지방세법 개정안을 처리하기로 합의해 일몰법 8건 중 5건이 국무회의 의결·공포를 거쳤고, 나머지 3건은 내년 1월로 넘어갔다.",
+        "keyPoints": [
+          "12월 31일 수석보좌관회의: 야당 필리버스터로 일몰법안 처리 지연을 지적, \"다툼이 있더라도 해서는 안 될 한계가 있다\"며 연내 처리 촉구",
+          "2027년 정부 재정지출 올해보다 약 100조 원 증액 · '양극화 완화' 최우선 · 기본소득·기본금융·기본의료·기본교육 등 '기본사회' 논의 제안",
+          "12월 31일 저녁: 여야 합의로 사흘간(약 52시간)의 필리버스터 중단 · 지방세기본법·지방세법 처리로 일몰법 8건 중 5건 공포, 3건은 1월 처리"
+        ],
+        "left": {
+          "label": "진보·좌파 측 보도",
+          "outlets": [
+            {
+              "name": "한겨레",
+              "date": "2026-12-31",
+              "headline": "이 대통령 국힘에 “국민 삶·국가 미래 망쳐서야 되겠나”…일몰법 처리 촉구",
+              "point": "대통령의 수석보좌관회의 발언을 사실 중심으로 전하며, 일몰법이 처리되지 못할 경우 소방·주거복지·지방재정·AI 교육에 차질이 생긴다고 경고한 대목과 함께 '아랫목' 비유, 100조 원 재정 증액, 기본사회 언급을 보도했다.",
+              "url": "https://www.hani.co.kr/arti/politics/politics_general/1294509.html"
+            },
+            {
+              "name": "프레시안",
+              "date": "2026-12-31",
+              "headline": "李대통령 \"국힘 필리버스터, 정쟁으로 국민 삶 망치는 것\"",
+              "point": "수석보좌관회의 모두발언에서 국민의힘을 겨냥한 대통령의 비판과 함께 신년 정책기조를 '양극화 해소 총력'으로 제시한 점을 전하고, 기본사회 정책 강조를 부각했다.",
+              "url": "https://www.pressian.com/pages/articles/2026123115103191013"
+            },
+            {
+              "name": "오마이뉴스",
+              "date": "2026-12-31",
+              "headline": "새해 화두는 역시 민생... 이 대통령 \"양극화 완화에 모든 역량 집중\"",
+              "point": "기본소득 등 기본사회 정책 논의 제안, '사회안전망'을 '사회안전매트'로 바꾸겠다는 발언, 100조 원 재정 증액을 상세히 전하며 새해 국정 기조가 민생·양극화 완화에 맞춰졌다고 보도했다.",
+              "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299067"
+            }
+          ]
+        },
+        "right": {
+          "label": "보수·우파 측 보도",
+          "outlets": [
+            {
+              "name": "조선일보",
+              "date": "2026-12-31",
+              "headline": "여야, 일몰법 처리 합의… 필리버스터 해제하기로",
+              "point": "여야가 사흘간의 필리버스터를 해제하고 지방세기본법·지방세법 등 일몰법을 처리하기로 합의한 결과를 사실 중심으로 전하며, 52시간여 만의 해제라고 보도했다.",
+              "url": "https://www.chosun.com/politics/assembly/2026/12/31/K3IG5W3LZBGCVEHVJKGJR74LCQ/"
+            },
+            {
+              "name": "중앙일보",
+              "date": "2026-12-31",
+              "headline": "李 “기본사회 본격 논의할 때…양극화 완화에 모든 역량 집중”",
+              "point": "대통령이 '기본사회' 정책 논의를 본격화하겠다고 밝힌 대목과 재정 100조 원 증액 발언을 전하고, 별도 기사로 여야의 막판 합의와 3건 처리 불발 소식을 함께 보도했다.",
+              "url": "https://www.joongang.co.kr/article/25492461"
+            },
+            {
+              "name": "동아일보",
+              "date": "2026-12-31",
+              "headline": "‘치킨게임’ 여야, 일몰 4시간 남기고 법안 2건 추가 처리",
+              "point": "여야가 민생법안을 볼모로 막판까지 대치하다 '반쪽 합의'를 했다는 비판을 실었고, 지방자치단체 기금관리기본법·세종시법·지방교육재정교부금법 3건이 계류되면서 지방주거복지기금·세종시 재정·AI 교육 재원에 차질 우려가 남았다고 지적했다.",
+              "url": "https://www.donga.com/news/Politics/article/all/20261231/135300336/1"
+            }
+          ]
+        },
+        "reactions": {
+          "left": {
+            "label": "진보 성향 지지층·공개 게시물",
+            "items": [
+              {
+                "who": "@zoozooaein",
+                "source": "X",
+                "date": "2026-12-31",
+                "text": "일몰법 8건(청년고용촉진특별법, 예금자보호법, 지방세특례제한법, 지방세기본법·지방세법, 지방자치단체 기금관리기본법, 세종시법, 지방교육재정교부금법)의 내용과 피해 규모를 항목별로 설명하며 \"국민의 삶에는 정쟁을 기다려 줄 여유가 없습니다\"라고 적어 처리를 촉구했다.",
+                "url": "https://x.com/zoozooaein/status/2138507992270053579"
+              },
+              {
+                "who": "@hoongihoongi (이훈기 더불어민주당 의원)",
+                "source": "X",
+                "date": "2026-12-31",
+                "text": "\"더불어민주당은 사흘간 이어진 국힘의 필리버스터 속에서도 민생법안의 연내 처리를 위해 마지막까지 노력했습니다… 총 5건의 일몰 민생법안이 처리됐습니다\"라고 적고, 남은 3건도 1월 중 처리하겠다고 밝혔다.",
+                "url": "https://x.com/hoongihoongi/status/2138604871561437547"
+              },
+              {
+                "who": "@han601124",
+                "source": "X",
+                "date": "2026-12-31",
+                "text": "\"24시간 필리버스터 때문에 잠 못 주무시는 한준호 장관님… 우리 돌멩이들이 대통령님과 한준호 장관님을 끝까지 지킬 겁니다\"라고 적었다.",
+                "url": "https://x.com/han601124/status/2138612252832043239"
+              },
+              {
+                "who": "@PiaoPyz2004",
+                "source": "X",
+                "date": "2026-12-31",
+                "text": "여야 합의 소식을 공유하며 \"국민의힘, 새해에는 정신 좀 차릴려나? … 그냥 이재명을 지지하고 민주당과 손 잡고 일부터 잘하자\"라고 적었다.",
+                "url": "https://x.com/PiaoPyz2004/status/2138594741801607268"
+              }
+            ]
+          },
+          "right": {
+            "label": "보수·비판 성향 공개 게시물",
+            "items": [
+              {
+                "who": "@1004haha1004haha",
+                "source": "X",
+                "date": "2026-12-31",
+                "text": "리얼미터 조사에서 \"국민 63.8% ‘조희대 탄핵 안돼’… 20대는 79.4%가 반대\"라는 기사 제목을 공유하며 여권의 탄핵 추진에 반대 여론이 크다는 점을 부각했다.",
+                "url": "https://x.com/1004haha1004haha/status/2138612562480840955"
+              },
+              {
+                "who": "@yuyutraveler",
+                "source": "X",
+                "date": "2026-12-31",
+                "text": "뉴데일리 보도 \"‘조희대 탄핵안 철회해야’ 57.4% … ‘탄핵 기각시 찬성 의원들 사퇴 필요’ 57%\" 제목을 공유했다.",
+                "url": "https://x.com/yuyutraveler/status/2138612237669630287"
+              },
+              {
+                "who": "@MPKQ5ss3xxVwpVc",
+                "source": "X",
+                "date": "2026-12-31",
+                "text": "\"새해에 받을 복은 조희대 탄핵 김민새 제명\"이라고 적어 여권의 탄핵 추진과 당내 징계를 비판했다.",
+                "url": "https://x.com/MPKQ5ss3xxVwpVc/status/2138610645176324354"
+              },
+              {
+                "who": "@gugguro",
+                "source": "X",
+                "date": "2026-12-31",
+                "text": "국민의힘 보도자료를 공유해, 정점식 원내대표가 이날 '청소년 교복집회' 관련 교육청·경찰의 학생 사찰 의혹 진상규명 TF 출범을 밝히며 이재명 정권을 비판한 내용을 전했다. (의혹 제기 내용으로, 별도 확인 필요 — 미확인)",
+                "url": "https://x.com/gugguro/status/2138542470103531605"
+              }
+            ],
+            "note": "필리버스터 중단·일몰법 합의 자체를 직접 평가한 보수 성향 게시물은 이번 확인 범위에서 드물어, 필리버스터 명분이었던 대법원장 탄핵 반대 및 여권 비판 게시물 중심으로 정리했다. 보수 지지층의 합의 평가는 미확인."
+          }
+        },
+        "also": [
+          {
+            "title": "여야, 일몰법 5건 처리…3건은 내년 1월로",
+            "detail": "국민의힘은 31일 오후 8시부로 사흘간의 필리버스터를 중단했고, 지방세기본법·지방세법 개정안이 본회의를 통과해 29일 통과된 3건과 함께 오후 9시 국무회의를 거쳐 공포됐다. 지방자치단체 기금관리기본법·세종시법·지방교육재정교부금법은 1월 처리에 합의했다.",
+            "source": "동아일보·중앙일보 (2026-12-31)"
+          },
+          {
+            "title": "리얼미터: 이 대통령 지지율 28.9%·'조희대 탄핵 반대' 63.8%",
+            "detail": "리얼미터가 뉴스핌 의뢰로 12월 28~29일 전국 만 18세 이상 1,009명을 조사한 결과, 국정 수행 긍정 28.9%·부정 68.9%, 대법원장 탄핵 반대 63.8%·찬성 34.3%, 정당 지지도는 국민의힘 48.0%·더불어민주당 29.6%였다.",
+            "source": "연합뉴스 (2026-12-31)"
+          },
+          {
+            "title": "이 대통령 \"대구 차별은 오해\"…추경호 \"대통령이 가짜뉴스\"",
+            "detail": "이 대통령은 철도 지하화 사업에서 대구가 빠진 것은 대구시가 신청하지 않아 벌어진 일이라는 취지의 글을 X에 공유하며 \"오해를 거둬주길 바란다\"고 적었고, 추경호 대구시장은 반박했다.",
+            "source": "조선일보·연합뉴스 (2026-12-31)"
+          },
+          {
+            "title": "청와대 “양극화 대책에 국민 의견 듣는 방안도 검토”",
+            "detail": "비공개 회의에서는 양극화 대응 추진 방안 등 2027년 국정운영 기조가 보고됐고, 이 대통령은 소상공인·돌봄·지역상권 활성화 등 정책 아이디어를 정리해 대책을 마련하고 국민 의견을 들어보는 방법도 검토하라고 당부했다.",
+            "source": "청와대 브리핑 (2026-12-31)"
+          }
+        ],
+        "links": [
+          {
+            "outlet": "한겨레",
+            "title": "이 대통령 국힘에 “국민 삶·국가 미래 망쳐서야 되겠나”…일몰법 처리 촉구",
+            "url": "https://www.hani.co.kr/arti/politics/politics_general/1294509.html"
+          },
+          {
+            "outlet": "한겨레",
+            "title": "청년고용법안 등 일몰법안 8건, 처리 무산 위기 처했다",
+            "url": "https://www.hani.co.kr/arti/politics/politics_general/1294567.html"
+          },
+          {
+            "outlet": "프레시안",
+            "title": "李대통령 \"국힘 필리버스터, 정쟁으로 국민 삶 망치는 것\"",
+            "url": "https://www.pressian.com/pages/articles/2026123115103191013"
+          },
+          {
+            "outlet": "오마이뉴스",
+            "title": "새해 화두는 역시 민생... 이 대통령 \"양극화 완화에 모든 역량 집중\"",
+            "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299067"
+          },
+          {
+            "outlet": "조선일보",
+            "title": "여야, 일몰법 처리 합의… 필리버스터 해제하기로",
+            "url": "https://www.chosun.com/politics/assembly/2026/12/31/K3IG5W3LZBGCVEHVJKGJR74LCQ/"
+          },
+          {
+            "outlet": "중앙일보",
+            "title": "李 “기본사회 본격 논의할 때…양극화 완화에 모든 역량 집중”",
+            "url": "https://www.joongang.co.kr/article/25492461"
+          },
+          {
+            "outlet": "중앙일보",
+            "title": "여야, 일몰법 5건 중 2건 처리 합의…일몰 5시간 앞 벼랑끝 타결",
+            "url": "https://www.joongang.co.kr/article/25492525"
+          },
+          {
+            "outlet": "동아일보",
+            "title": "‘치킨게임’ 여야, 일몰 4시간 남기고 법안 2건 추가 처리",
+            "url": "https://www.donga.com/news/Politics/article/all/20261231/135300336/1"
+          },
+          {
+            "outlet": "TV조선",
+            "title": "李 \"부부싸움 해도 살림 부숴선 안돼\"…필리버스터 나선 국힘 저격",
+            "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190176.html"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "李대통령 \"사회안전망에 구멍…기본사회 정책들 본격 논의해야\"",
+            "url": "https://www.yna.co.kr/view/AKR20261231109200001"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "국민 63% \"헌재, 曺탄핵 기각해야\"…33%는 \"파면해야\"[리얼미터]",
+            "url": "https://www.yna.co.kr/view/AKR20261231036600001"
+          },
+          {
+            "outlet": "청와대 브리핑",
+            "title": "이재명 대통령 주재 제58차 수석보좌관회의 관련 김성완 대변인 서면 브리핑",
+            "url": "https://www.korea.kr/briefing/presidentView.do?newsId=148979154"
+          }
+        ]
+      },
+      "us": {
+        "updatedAt": "2026-12-31 07:45 ET",
+        "ko": {
+          "updatedAt": "2026-12-31 07:45 ET",
+          "headline": "트럼프 대통령, 쿠바 공습 의회 통보·거부권 3건 행사…새 의회 출범 앞 '전쟁 권한' 충돌",
+          "summary": "AP·NBC뉴스·폭스뉴스의 2026년 12월 30~31일 보도에 따르면, 도널드 트럼프 대통령은 28일 하바나 군항 공습에 대해 29일 자 통보서를 의회에 보내 헌법상 대통령 권한으로 행사했다고 밝혔고, 30일에는 양당 합의로 통과된 허가개혁 수정안과 콜로라도 상수도 사업 등 법안 3건에 거부권을 행사했다. 1월 3일 상·하원 장악을 앞둔 민주당은 1월 5일 쿠바 전쟁권한 공동결의안 표결을 예고했으며, 쿠바의 미겔 디아스카넬 대통령은 항복하지 않겠다고 밝혔고 쿠바 측은 협상이 진행되고 있다는 보도를 부인했다. 트럼프 대통령은 30일 마러라고 안보회의에서 이란 재공격도 검토한 것으로 보도됐다.",
+          "keyPoints": [
+            "12월 29일 자 통보서(30일 공개): 쿠바 라아바나 군항 공습은 '제한적·측정된' 타격, 헌법상 사령관 권한 행사라고 밝혀 · 전쟁권한법 48시간 통보 시한 내",
+            "12월 30일 거부권 3건: 허가개혁법(BAAJA) 관리자 수정안, 콜로라도 아칸소밸리 도수로법, 페창가 밴드 신탁토지법",
+            "1월 3일 민주당 의회 장악 · 1월 5일 쿠바 전쟁권한 공동결의안 표결 예고 · 12월 30일 마러라고 안보회의에서 이란 재공격도 검토"
+          ],
+          "left": {
+            "label": "진보·리버럴 측 보도",
+            "outlets": [
+              {
+                "name": "NBC News",
+                "date": "2026-12-30",
+                "headline": "Trump sends formal war powers notification on Cuba to Congress",
+                "point": "통보서가 구체적 의회 승인이 아니라 헌법상 권한을 근거로 들었고, 강화된 군사 태세의 지속 기간은 명시하지 않았다고 전했다. 미 국방부가 쿠바의 보복과 정권 붕괴 시나리오에 대비한 단기·장기 비상계획을 다듬으라고 지시했다는 소식도 보도했다.",
+                "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+              },
+              {
+                "name": "NPR",
+                "date": "2026-12-30",
+                "headline": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+                "point": "미 정보기관의 3월 위협평가에는 드론 언급이 없었고, 드론 전문가들은 공개된 사진의 드론이 상용 부품을 쓰고 사거리가 제한적일 가능성을 제기했다며 '임박한 위협' 주장에 의문을 제기했다. 유엔 안보리 긴급회의에서 콜롬비아만이 공습을 전폭 지지했다고 전했다.",
+                "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+              },
+              {
+                "name": "AP News",
+                "date": "2026-12-30",
+                "headline": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+                "point": "트럼프 대통령이 공습을 \"제한적이고 측정된\" 공격으로 규정하고 관타나모 미 해군기지와 대사관 방어 태세를 언급했다고 전하며, 의회 통보가 민주당의 거센 반발 속에 이뤄졌다고 보도했다.",
+                "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
+              }
+            ]
+          },
+          "right": {
+            "label": "보수·컨서버티브 측 보도",
+            "outlets": [
+              {
+                "name": "Fox News",
+                "date": "2026-12-31",
+                "headline": "Cuban president refuses to surrender, says Havana is not a threat to US",
+                "point": "디아스카넬 쿠바 대통령이 국영방송에서 미국에 \"무릎 꿇지\" 않겠다고 맞섰다고 전하며, 릭 스콧 상원의원의 \"나가라, 아니면 미국 감옥에서 형을 받게 될 것\" 발언과 이란이 쿠바에 대미 경험을 공유하겠다고 밝힌 소식, 루비오 장관의 카스트로 가문 비밀 창구 유지 보도를 실었다.",
+                "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31"
+              },
+              {
+                "name": "Fox News",
+                "date": "2026-12-30",
+                "headline": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
+                "point": "팀 케인 상원의원이 1월 4일부터 쿠바·이란·베네수엘라·카리브해 보트 타격에 대한 전쟁권한 결의, 고위 관료 청문회, 예산권을 활용하겠다고 예고한 내용을 다루며, 쿠바에 32발의 정밀유도탄이 떨어졌다는 점과 민주당의 '전쟁 권한 제한' 구상을 전했다.",
+                "url": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars"
+              },
+              {
+                "name": "Washington Examiner",
+                "date": "2026-12-29",
+                "headline": "Democrats tee up Jan. 5 House war powers vote on Cuba strikes",
+                "point": "민주당이 1월 3일 새 의회 출범 첫날 규칙 패키지에 쿠바 전쟁권한 결의안을 포함하고 1월 5일 본회의 표결에 부쳐 트럼프의 '단독 적대행위'를 견제하겠다는 계획을 보도했다.",
+                "url": "https://www.washingtonexaminer.com/news/house/4847068/democrats-jan-5-house-war-powers-vote-cuba/"
+              }
+            ]
+          },
+          "reactions": {
+            "left": {
+              "label": "진보·비판 성향 공개 게시물",
+              "items": [
+                {
+                  "who": "@LarryBoorstein",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "미국의 쿠바 공습이 로마규정상 침략범죄이며 유엔헌장 위반이라고 주장하며, 임박한 위협이 없었으므로 의회가 전쟁권한 결의안을 통과시키고 관련 부대의 예산을 끊어야 한다고 썼다.",
+                  "url": "https://x.com/LarryBoorstein/status/2138611583685206325"
+                },
+                {
+                  "who": "@KyleYounkin2",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "\"1973년 전쟁권한법을 지켰느냐\"는 반박에 대해 구체적 법적 권한도 없었고 의회에 적법하게 통보되지도 않았다며, 쿠바 드론이 쿠바 영해 밖까지 위협할 수 있다는 주장을 일축했다.",
+                  "url": "https://x.com/KyleYounkin2/status/2138616288528552299"
+                },
+                {
+                  "who": "@rubenblades (루벤 블레이드)",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "쿠바에 대한 공격은 국제법 규범을 위반한다며(원문은 12월 30일 자) 쿠바의 독재를 옹호하는 것은 아니지만 일방적 군사행동을 정당화할 수는 없다고 썼다. 미국이 그러한다면 중국이 대만을 공격하지 못할 이유가 무엇인지 묻는 등 우려를 제기했다.",
+                  "url": "https://x.com/rubenblades/status/2138615853922844739"
+                },
+                {
+                  "who": "@PatBradyvi",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "가디언 오피니언을 인용해 \"트럼프의 무모한 전쟁 수행(2026년 8개국 공격)은 재앙이며, 2027년의 최선의 희망은 새 민주당 의회가 전쟁권한 결의를 집행하는 것\"이라고 적었다.",
+                  "url": "https://x.com/PatBradyvi/status/2138600241960264055"
+                }
+              ]
+            },
+            "right": {
+              "label": "보수·지지 성향 공개 게시물",
+              "items": [
+                {
+                  "who": "@PhantomleaksQ",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "루비오 국무장관이 \"어떤 법도 대통령의 사전 승인을 요구하지 않는다. 법은 적대행위 개시 48시간 뒤 통보하라고 한다\"라며 \"어떤 행정부도 전쟁권한법을 헌법으로 인정하지 않았다\"고 말한 영상(원문 표기상 3월 2일 이란전 관련 발언)을 공유했다.",
+                  "url": "https://x.com/PhantomleaksQ/status/2138615796050117082"
+                },
+                {
+                  "who": "@DennisFrisbee1",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "\"쿠바의 공산주의자들을 없애고 이란의 IRGC를 무너뜨려 평화를 사랑하는 사람들이 집권하기를 바란다\"며 트럼프의 대외정책을 지지했다.",
+                  "url": "https://x.com/DennisFrisbee1/status/2138616749180289384"
+                },
+                {
+                  "who": "@LindaB31413409",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "\"루비오는 바보가 아니다, 그는 쿠바 국민을 사랑한다. 러시아·중국·이란과 손잡은 독재자를 반대할 뿐\"이라며 \"자유주의자들이 독재자 편에 서는 게 놀랍다\"고 비판했다.",
+                  "url": "https://x.com/LindaB31413409/status/2138616373890736209"
+                },
+                {
+                  "who": "@iac5854",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "'아메리카의 방패' 회의에서 밀레이 아르헨티나 대통령이 쿠바 정권을 \"살인 독재\"라 부르며 트럼프의 최근 조치에 \"가장 강력한 지지\"를 표했고, 루비오는 쿠바 국민이 68년째 지도자를 선택하지 못하고 있다고 말했다고 전했다.",
+                  "url": "https://x.com/iac5854/status/2138615848310841599"
+                }
+              ]
+            }
+          },
+          "also": [
+            {
+              "title": "트럼프, 중국산 자동차 2042년까지 금지 법안 서명",
+              "detail": "트럼프 대통령은 30일 중국산 자동차·부품의 수입·제조·판매를 최소 2042년까지 금지하는 '커넥티드 비히클 보안법'에 서명했다. 중국 외교부 대변인 마오닝은 31일 이를 '보호무역'이라며 강하게 반발했다.",
+              "source": "BBC·로이터/CNBC (2026-12-31)"
+            },
+            {
+              "title": "정제 구리 수입에 15% 관세…새해 1월 1일 발효",
+              "detail": "트럼프 대통령은 30일 무역확장법 232조 포고령으로 정제 구리 제품에 15% 관세를 부과하고 2028년 1월 1일부터 30%로 올린다고 밝혔다.",
+              "source": "백악관·로이터 (2026-12-30)"
+            },
+            {
+              "title": "이란 재공격 검토…마러라고 안보회의",
+              "detail": "트럼프 대통령은 30일 저녁 마러라고에서 밴스 부통령·루비오 장관·헤그세스 장관 등과 이란 재공격 여부를 논의했다. 결정은 나오지 않았고, 이란 외무장관 아라그치는 31일 \"우리는 어떤 때보다 전쟁에 준비돼 있다\"고 경고했다.",
+              "source": "Axios·USA TODAY·로이터 (2026-12-30~31)"
+            },
+            {
+              "title": "워싱턴 NCPC, 새해 전날 특별회의…D.C.는 제동 소송",
+              "detail": "미 국립수도계획위원회(NCPC)가 31일 오전 10시(ET) 줌으로 특별회의를 열어 이스트 포토맥 골프장 정비, 아이젠하워 행정청 미화, 링컨기념관~포토맥 강변 산책로, 타이달베이슨 개발계획을 논의·표결할 예정이다. D.C. 정부는 새 의회 출범 전 서둘러 표결한다며 소송을 냈다.",
+              "source": "NPR·가디언·워싱턴포스트 (2026-12-30~31)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "NBC News",
+              "title": "Trump sends formal war powers notification on Cuba to Congress",
+              "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+            },
+            {
+              "outlet": "NPR",
+              "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+              "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+            },
+            {
+              "outlet": "AP News",
+              "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+              "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Cuban president refuses to surrender, says Havana is not a threat to US",
+              "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
+              "url": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars"
+            },
+            {
+              "outlet": "Washington Examiner",
+              "title": "Democrats tee up Jan. 5 House war powers vote on Cuba strikes",
+              "url": "https://www.washingtonexaminer.com/news/house/4847068/democrats-jan-5-house-war-powers-vote-cuba/"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
+              "url": "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "House Democrats ready new push to restrict Trump war powers over Cuba attack",
+              "url": "https://nypost.com/2026/12/29/us-news/most-democrats-avoid-trump-impeachment-talk-over-cuba-eye-push-to-restrict-war-powers/"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Live updates: Donald Trump vetoes 3 bills, touts talks with Cuba after strikes",
+              "url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Trump vetoes three bills including Colorado water project, BAAJA tweaks",
+              "url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/"
+            },
+            {
+              "outlet": "BBC",
+              "title": "Trump signs legislation to ban Chinese cars from US market",
+              "url": "https://www.bbc.com/news/articles/cr622xg3x9z9o"
+            },
+            {
+              "outlet": "CNBC / Reuters",
+              "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+              "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+            },
+            {
+              "outlet": "The White House",
+              "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+            },
+            {
+              "outlet": "Axios",
+              "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+              "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+            },
+            {
+              "outlet": "NPR",
+              "title": "D.C. sues to stop NCPC from New Year's Eve vote on Trump's projects",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction"
+            },
+            {
+              "outlet": "The Guardian",
+              "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting"
+            }
+          ]
+        },
+        "en": {
+          "updatedAt": "2026-12-31 07:45 ET",
+          "headline": "Trump notifies Congress of Cuba strikes, issues three vetoes as a 'war powers' clash looms with the new Congress",
+          "summary": "According to AP, NBC News, and Fox News reports on Dec. 30–31, 2026, President Donald Trump formally notified Congress of the Dec. 28 airstrikes on a Havana naval shipyard in a letter dated Tuesday, saying he acted under his constitutional authority as commander in chief, and on Wednesday vetoed three bills, including bipartisan permitting-law fixes and a Colorado water project. Democrats, who take control of both chambers on Jan. 3, plan a Jan. 5 vote on a joint Cuba war powers resolution; Cuban President Miguel Díaz-Canel said his country will not surrender, and Cuba denied reports that negotiations are underway. Trump also met his national security team at Mar-a-Lago on Wednesday to weigh fresh strikes on Iran, according to Axios and USA TODAY.",
+          "keyPoints": [
+            "War powers letter dated Dec. 29 (made public Dec. 30): strikes on La Habana Naval Shipyard called 'limited, measured, planned'; Trump cites constitutional authority, not congressional authorization; sent within the War Powers Resolution's 48-hour window",
+            "Dec. 30 vetoes (3): BAAJA manager's amendment, the Finish the Arkansas Valley Conduit Act (Colorado), and a bill to place California land in trust for the Pechanga Band of Indians",
+            "Democrats take Congress Jan. 3; House targets a Jan. 5 vote on a joint Cuba war powers resolution; Trump weighed new Iran strikes at a Mar-a-Lago meeting on Dec. 30"
+          ],
+          "left": {
+            "label": "Left / progressive coverage",
+            "outlets": [
+              {
+                "name": "NBC News",
+                "date": "2026-12-30",
+                "headline": "Trump sends formal war powers notification on Cuba to Congress",
+                "point": "Noted the letter cites Trump's constitutional authority rather than any specific congressional authorization and does not say how long the heightened military posture will last. Also reported that the Pentagon directed the military to refine short- and long-term contingency plans for a Cuban retaliation or regime collapse.",
+                "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+              },
+              {
+                "name": "NPR",
+                "date": "2026-12-30",
+                "headline": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+                "point": "Reported that the U.S. intelligence community's March threat assessment did not mention drones, that drone experts say the pictured devices appear to use commercial parts with limited range, and that Colombia was the only other Security Council member to fully back the strikes.",
+                "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+              },
+              {
+                "name": "AP News",
+                "date": "2026-12-30",
+                "headline": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+                "point": "Reported that Trump described the strikes as 'limited, measured, planned' and said U.S. forces remain postured to defend Guantanamo Bay and the embassy, framing the notification as arriving amid mounting Democratic opposition.",
+                "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
+              }
+            ]
+          },
+          "right": {
+            "label": "Right / conservative coverage",
+            "outlets": [
+              {
+                "name": "Fox News",
+                "date": "2026-12-31",
+                "headline": "Cuban president refuses to surrender, says Havana is not a threat to US",
+                "point": "Led with Díaz-Canel's defiant remarks to state media and Sen. Rick Scott's warning that Castro and Díaz-Canel should 'get the hell out' or face U.S. prison, and also featured Iran's pledge to share its experience countering Washington with Cuba and reporting on Rubio's backchannel to the Castro family.",
+                "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31"
+              },
+              {
+                "name": "Fox News",
+                "date": "2026-12-30",
+                "headline": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
+                "point": "Framed Democrats' plans as an attempt to 'handcuff' presidential war powers and use government funding as leverage, citing Sen. Tim Kaine's pledge to move on war powers resolutions covering Cuba, Iran, Venezuela and Caribbean boat strikes starting Jan. 4.",
+                "url": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars"
+              },
+              {
+                "name": "Washington Examiner",
+                "date": "2026-12-29",
+                "headline": "Democrats tee up Jan. 5 House war powers vote on Cuba strikes",
+                "point": "Reported that Democrats will fold a Cuba war powers resolution into the House rules package on their first day in the majority and hold a Jan. 5 floor vote to rebuke what it called Trump's 'unilateral hostilities.'",
+                "url": "https://www.washingtonexaminer.com/news/house/4847068/democrats-jan-5-house-war-powers-vote-cuba/"
+              }
+            ]
+          },
+          "reactions": {
+            "left": {
+              "label": "Critical / opposing public posts",
+              "items": [
+                {
+                  "who": "@LarryBoorstein",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "Argued the U.S. strikes on Cuba amount to the crime of aggression under the Rome Statute and violate the U.N. Charter, and urged Congress to pass war powers resolutions and cut funding for the units involved.",
+                  "url": "https://x.com/LarryBoorstein/status/2138611583685206325"
+                },
+                {
+                  "who": "@KyleYounkin2",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "Responding to claims the administration complied with law, wrote that there was no specific statutory authority and Congress was not notified in accordance with the 1973 War Powers Resolution, dismissing claims that Cuban drones could threaten beyond Cuban waters.",
+                  "url": "https://x.com/KyleYounkin2/status/2138616288528552299"
+                },
+                {
+                  "who": "@rubenblades (Rubén Blades)",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "Wrote (in a statement dated Dec. 30) that the attack on Cuba violates international law, saying he does not defend the Cuban dictatorship but will never defend unilateral intervention, and asking what would stop China from attacking Taiwan if the U.S. claims that right in Cuba.",
+                  "url": "https://x.com/rubenblades/status/2138615853922844739"
+                },
+                {
+                  "who": "@PatBradyvi",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "Quoting a Guardian opinion piece: \"Trump's reckless war-making (8 countries attacked in '26) is an unmitigated disaster. The best hope for 2027 is that the new Democratic Congress enforces war powers resolutions.\"",
+                  "url": "https://x.com/PatBradyvi/status/2138600241960264055"
+                }
+              ]
+            },
+            "right": {
+              "label": "Supportive / conservative public posts",
+              "items": [
+                {
+                  "who": "@PhantomleaksQ",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "Shared a clip (marked as from March 2, after the start of the Iran war) of Secretary of State Marco Rubio saying: \"There's no law that requires us to do that. The law says we have to notify them 48 hours AFTER beginning hostilities… No presidential administration has ever accepted the War Powers Act as constitutional.\"",
+                  "url": "https://x.com/PhantomleaksQ/status/2138615796050117082"
+                },
+                {
+                  "who": "@DennisFrisbee1",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "Wrote: \"That he takes out the commies in Cuba. That he upends the IRGC in Iran and peace loving people take over…\" expressing hope that Trump's foreign policy succeeds.",
+                  "url": "https://x.com/DennisFrisbee1/status/2138616749180289384"
+                },
+                {
+                  "who": "@LindaB31413409",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "\"Rubio is no fool. He sees you for the monster you are, he loves the people of Cuba. Not the dictator that works with Russia, China, and Iran. It's amazing that liberals stand with all dictators.\"",
+                  "url": "https://x.com/LindaB31413409/status/2138616373890736209"
+                },
+                {
+                  "who": "@iac5854",
+                  "source": "X",
+                  "date": "2026-12-31",
+                  "text": "Recounted that at the Shield of the Americas meeting Argentina's President Milei called the Cuban regime an 'assassinating dictatorship' and gave his 'firmest support' to Trump's measures, while Rubio noted Cubans have not chosen their leaders for 68 years.",
+                  "url": "https://x.com/iac5854/status/2138615848310841599"
+                }
+              ]
+            }
+          },
+          "also": [
+            {
+              "title": "Trump signs law banning Chinese cars through at least 2042",
+              "detail": "Trump signed the Connected Vehicle Security Act on Wednesday, barring the import, manufacture and sale of Chinese-linked vehicles and technology for at least 15 years, with Commerce able to extend it indefinitely. Chinese Foreign Ministry spokesperson Mao Ning called it protectionist and said Beijing 'strongly opposes' it.",
+              "source": "BBC / Reuters-CNBC (Dec. 31, 2026)"
+            },
+            {
+              "title": "15% tariff on refined copper to take effect Jan. 1",
+              "detail": "A Section 232 proclamation signed Dec. 30 imposes a 15% duty on refined copper imports from Jan. 1, 2027, rising to 30% on Jan. 1, 2028.",
+              "source": "The White House / Reuters (Dec. 30, 2026)"
+            },
+            {
+              "title": "Trump weighs fresh strikes on Iran at Mar-a-Lago meeting",
+              "detail": "Trump met Vice President Vance, Secretary of State Rubio, Defense Secretary Hegseth and others Wednesday evening to discuss whether to resume major combat operations against Iran. No decision was announced; Iran's foreign minister Araghchi warned Thursday that Tehran is 'ready for war.'",
+              "source": "Axios / USA TODAY / Reuters (Dec. 30–31, 2026)"
+            },
+            {
+              "title": "D.C. planning commission holds New Year's Eve special meeting on Trump projects",
+              "detail": "The National Capital Planning Commission meets by Zoom at 10 a.m. ET Thursday to consider the East Potomac Park golf course overhaul, Eisenhower Executive Office Building repainting, a Lincoln Memorial-to-Potomac promenade, and the Tidal Basin master plan. D.C. officials have sued to block final votes before Democrats take Congress.",
+              "source": "NPR / The Guardian / The Washington Post (Dec. 30–31, 2026)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "NBC News",
+              "title": "Trump sends formal war powers notification on Cuba to Congress",
+              "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+            },
+            {
+              "outlet": "NPR",
+              "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+              "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+            },
+            {
+              "outlet": "AP News",
+              "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+              "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Cuban president refuses to surrender, says Havana is not a threat to US",
+              "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
+              "url": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars"
+            },
+            {
+              "outlet": "Washington Examiner",
+              "title": "Democrats tee up Jan. 5 House war powers vote on Cuba strikes",
+              "url": "https://www.washingtonexaminer.com/news/house/4847068/democrats-jan-5-house-war-powers-vote-cuba/"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
+              "url": "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "House Democrats ready new push to restrict Trump war powers over Cuba attack",
+              "url": "https://nypost.com/2026/12/29/us-news/most-democrats-avoid-trump-impeachment-talk-over-cuba-eye-push-to-restrict-war-powers/"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Live updates: Donald Trump vetoes 3 bills, touts talks with Cuba after strikes",
+              "url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Trump vetoes three bills including Colorado water project, BAAJA tweaks",
+              "url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/"
+            },
+            {
+              "outlet": "BBC",
+              "title": "Trump signs legislation to ban Chinese cars from US market",
+              "url": "https://www.bbc.com/news/articles/cr622xg3x9z9o"
+            },
+            {
+              "outlet": "CNBC / Reuters",
+              "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+              "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+            },
+            {
+              "outlet": "The White House",
+              "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+            },
+            {
+              "outlet": "Axios",
+              "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+              "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+            },
+            {
+              "outlet": "NPR",
+              "title": "D.C. sues to stop NCPC from New Year's Eve vote on Trump's projects",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction"
+            },
+            {
+              "outlet": "The Guardian",
+              "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting"
             }
           ]
         }
