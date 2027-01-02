@@ -1,5 +1,5 @@
 {
-  "defaultDate": "2027-01-01",
+  "defaultDate": "2027-01-02",
   "editions": {
     "2026-12-22": {
       "date": "2026-12-22",
@@ -7780,6 +7780,735 @@
               "outlet": "NPR",
               "title": "NCPC planning commission approves Trump golf course",
               "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+            }
+          ]
+        }
+      }
+    },
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "kr": {
+        "updatedAt": "2027-01-02 07:50 ET",
+        "headline": "조희대 대법원장 탄핵심판 공방 가열…측 ‘직무정지 효력정지 가처분’ 검토에 소추단 “노골적 시간 끌기”, 새해 첫 주말 도심 찬반 집회",
+        "summary": "한겨레·경향신문·연합뉴스·동아일보·중앙일보가 2027년 1월 2일 보도한 바에 따르면, 국회 조희대 대법원장 탄핵소추위원단(노종면 더불어민주당 의원)은 이날 국회 브리핑에서 조 대법원장 측이 추진 중인 ‘직무정지 효력정지 가처분’ 신청에 대해 “노골적으로 시간을 끌겠다는 계산”이라며 “가처분 신청을 하겠다면 하시라. 그만큼 파면의 가능성은 더 커질 것”이라고 비판했다. 조 대법원장 측은 지난달 29일 첫 변론준비기일 이후 가처분 신청서 초안을 마련한 것으로 전해졌고, 국민의힘 박성훈 수석대변인은 “정당한 방어권 행사에 대한 노골적 압박”이라고 반발했으며 장동혁 대표는 이날 충북 보은 규탄대회에서 “대법원장 탄핵 즉각 기각해야 한다”고 말했다. 같은 날 영하권 한파 속 서울 도심에서는 촛불행동(경찰 비공식 추산 약 600명)과 자유통일당(약 1,500명)·새미래민주당 등이 조 대법원장 탄핵 찬반 집회를 열었고, 헌법재판소는 오는 12일 2차 변론준비기일을 연다.",
+        "keyPoints": [
+          "헌재 1차 변론준비기일 2026년 12월 29일 → 2차 변론준비기일 2027년 1월 12일 오후 3시 · 조 대법원장 정년 6월 5일",
+          "1월 2일 탄핵소추단 “가처분은 시간 끌기…파면 가능성만 커질 것” · 국민의힘 박성훈 수석대변인 “정당한 방어권 행사에 대한 노골적 압박”",
+          "새해 첫 주말 집회: 촛불행동 안국역 일대 경찰 비공식 추산 약 600명(신고 5,000명) · 자유통일당 광화문 일대 약 1,500명(신고 5만 명) · 국민의힘 오후 6시 송현공원 신고 1만 명"
+        ],
+        "left": {
+          "label": "진보·좌파 측 보도",
+          "outlets": [
+            {
+              "name": "한겨레",
+              "date": "2027-01-02",
+              "headline": "탄핵소추단, 조희대 쪽 ‘직무정지 가처분’ 검토에 “노골적 시간 끌기”",
+              "point": "노종면 더불어민주당 의원은 헌법 제65조 3항을 인용하며 “조 대법원장에게 헌법 수호 의지가 전혀 없다는 사실을 재확인해 준다”고 비판하고, 정년(6월 5일) 이후로 결정이 늦어지면 각하를 노리고 가처분을 신청하려는 것 아니냐는 주장을 전했다. 조 대법원장 측은 정년이 5개월가량 남은 상황에서 심판이 길어지면 사실상 탄핵당한 것과 같은 효과가 난다며 직무정지 효력을 중지할 필요가 있다고 맞선다고 보도했다.",
+              "url": "https://www.hani.co.kr/arti/politics/assembly/1294742.html"
+            },
+            {
+              "name": "경향신문",
+              "date": "2027-01-02",
+              "headline": "탄핵소추단, 조희대 측 가처분 검토에 “노골적 시간 끌기…파면 가능성만 커질 것”",
+              "point": "노종면 의원이 “피청구인과 그의 대리인단이 가처분 신청 카드를 만지작거리는 이유는 소송 지연”이라며 “가처분 신청을 하겠다면 하시라. 그만큼 파면의 가능성은 더 커질 것”이라고 말했다고 전했다. 노 의원은 가처분이 들어오더라도 12일 2차 변론준비기일 전에는 결론이 나야 한다고 말했고, 조 대법원장 측은 12일 이전에 신청 여부와 시기를 정할 것으로 보인다고 보도했다.",
+              "url": "https://www.khan.co.kr/article/202701021519001"
+            },
+            {
+              "name": "프레시안",
+              "date": "2027-01-02",
+              "headline": "박지원 “우선 조희대 탄핵 매진…당내 갈등으로 국회와 정권 넘겨주면 안돼”",
+              "point": "박지원 더불어민주당 의원이 1일 밤 페이스북에서 “우선 조희대 탄핵 인용에 매진해야 한다”며 “지금은 어떤 경우에도 이재명 정부 성공, 정권재창출이 최대의 개혁”이라고 밝혔다고 전했다. 격려금 등 부당한 예산 집행 규모가 이미 알려진 약 6억 원에서 2억 원 늘어 8억 원이 됐다는 주장도 실었다.",
+              "url": "https://www.pressian.com/pages/articles/2027010209083749363"
+            }
+          ]
+        },
+        "right": {
+          "label": "보수·우파 측 보도",
+          "outlets": [
+            {
+              "name": "동아일보",
+              "date": "2027-01-02",
+              "headline": "曺측 ‘직무정지 가처분’ 신청 준비… 헌재서 받아들일지 관심",
+              "point": "조 대법원장 측이 이번 탄핵소추를 “재판을 대상으로 하는 위헌적 탄핵소추”이자 소추권 남용이라고 주장하며 직무정지 효력정지 가처분 신청서 초안을 만들었다고 전했다. 헌재가 탄핵심판에서 가처분을 인용한 전례가 없어 받아들일지 관심이 쏠린다며, 이창수·최재해 사건 당시 가처분이 기각됐고 “자의적 기일 지정”을 탄핵 사유로 삼는 것은 법관 독립의 핵심 영역 침해라는 재판관 출신 의견도 소개했다.",
+              "url": "https://www.donga.com/news/Society/article/all/20270101/135304515/2"
+            },
+            {
+              "name": "중앙일보",
+              "date": "2027-01-02",
+              "headline": "탄핵소추단, 曺측 ‘직무정지 가처분 검토’에 “노골적 시간 끌기”",
+              "point": "노종면 의원이 “피청구인과 그의 대리인단이 가처분 신청 카드를 만지작거리는 이유는 소송 지연”이라며 “가처분 신청을 한다면 그만큼 파면의 가능성은 커질 것”이라고 말했다고 보도했다. 국회 측의 집중심리 요구에 조 측이 반대 입장을 낸 것과 같은 맥락이라는 설명도 전했다.",
+              "url": "https://www.joongang.co.kr/article/25492836"
+            },
+            {
+              "name": "TV조선",
+              "date": "2027-01-02",
+              "headline": "탄핵소추단, 조희대 측 가처분 검토에 “노골적 시간 끌겠다는 계산”",
+              "point": "노종면 의원이 “가처분 신청을 하겠다면 하십시오. 그만큼 파면의 가능성은 더 커질 것”이라며 조 대법원장 측의 가처분 검토를 “헌법을 가처분으로 흔들려는 시도”라고 비판했다고 전했다. 조 대법원장 측은 아직 가처분 신청을 하지 않은 상태라고 보도했다.",
+              "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290067.html"
+            }
+          ]
+        },
+        "reactions": {
+          "left": {
+            "label": "진보 성향 지지층·공개 게시물",
+            "items": [
+              {
+                "who": "김은진 촛불행동 공동대표",
+                "source": "집회 기조발언·MBN",
+                "date": "2027-01-02",
+                "text": "“국회는 국민 요구에 따라 헌정사상 최초로 사법부의 수장 조희대를 탄핵했다”며 “국민 기본권을 지켜야 할 사법부가 국민을 학살하려 한 내란 세력을 비호했기 때문”이라고 주장했다. “조희대는 철저하게 내란에 면죄부를 주고 내란을 지우기 위해 사법권을 써먹은 것”이라고 비판했다.",
+                "url": "https://www.mbn.co.kr/news/society/5239524"
+              },
+              {
+                "who": "노종면 더불어민주당 의원(국회 탄핵소추단 대변인)",
+                "source": "국회 브리핑·연합뉴스",
+                "date": "2027-01-02",
+                "text": "“헌법은 ‘탄핵소추의 의결을 받은 자는 탄핵심판이 있을 때까지 그 권한행사가 정지된다’고 분명히 하고 있다”며 “가처분 신청을 하겠다면 하십시오. 그만큼 파면의 가능성은 더 커질 것”이라고 말했다.",
+                "url": "https://www.yna.co.kr/view/AKR20270102049700001"
+              },
+              {
+                "who": "@Sunsgim",
+                "source": "X",
+                "date": "2027-01-02",
+                "text": "“조희대 파면과 철저한 수사를 촉구합니다”라며 이날 안국역 1번 출구 촛불집회 유튜브 생중계 영상을 공유했다.",
+                "url": "https://x.com/Sunsgim/status/2139314421944156463"
+              },
+              {
+                "who": "@hopesniper",
+                "source": "X",
+                "date": "2027-01-02",
+                "text": "“신성한 헌법에까지 장난질 치는 조희대 변호인단 .. 법비들의 법꾸라지 행태가 가소롭다”라며 탄핵소추단의 가처분 비판 기사를 공유했다.",
+                "url": "https://x.com/hopesniper/status/2139308803464282352"
+              }
+            ],
+            "note": "촛불행동 집회 참가 인원은 경찰 비공식 추산 약 600명(신고 5,000명)."
+          },
+          "right": {
+            "label": "보수 성향 지지층·공개 게시물",
+            "items": [
+              {
+                "who": "장동혁 국민의힘 대표",
+                "source": "충북 보은 규탄대회·MBN",
+                "date": "2027-01-02",
+                "text": "“우리가 해야 할 일은 이 정권을 빨리 끝내는 것입니다. 재판 재개해야 합니다. 대법원장 탄핵 즉각 기각해야 합니다”라고 말했다. “교복집회에 나선 학생들의 뒷조사를 하고 겁박하려 드는 정부를 더 이상 두고 봐선 안 된다”고도 주장했다.",
+                "url": "https://mbn.co.kr/news/politics/5239521"
+              },
+              {
+                "who": "박성훈 국민의힘 수석대변인",
+                "source": "연합뉴스TV",
+                "date": "2027-01-02",
+                "text": "조 대법원장 측 가처분 움직임에 대한 민주당의 비판을 두고 “정당한 방어권 행사에 대한 노골적 압박”이라며 “민주당이 헌법 수호를 외치면서도 보장된 방어권을 입막음하겠다는 것은 매우 모순”이라고 비판했다.",
+                "url": "https://www.yna.co.kr/view/MYH20270102013600038"
+              },
+              {
+                "who": "주진우 국민의힘 의원",
+                "source": "페이스북·문화일보",
+                "date": "2027-01-02",
+                "text": "“20대가 이 대통령의 삼권분립 침해와 불공정을 질타하고 있는데 그 의견은 싸그리 무시하고, 영상만 편집하면 다인가?”라며 “지금이라도 대법원장 탄핵을 철회하고 국정 운영 방향을 전면 바꿔야 한다”고 촉구했다.",
+                "url": "https://www.munhwa.com/article/11642779"
+              },
+              {
+                "who": "@nislove01",
+                "source": "X",
+                "date": "2027-01-02",
+                "text": "“조희대 대법원장에게 헌재에 탄핵효력정지 가처분을 제기하지 말라고 억지를 부리는 민주당..... 자기네가 떳떳하면 남이사 가처분을 내던 말던 뭔 간섭이냐고”라며 탄핵소추단 입장문을 공유했다.",
+                "url": "https://x.com/nislove01/status/2139314559605416049"
+              }
+            ],
+            "note": "보수층의 탄핵 반대 여론은 KBS·엠브레인퍼블릭 조사(2026-12-29~31)에서 보수층 85%가 탄핵에 반대한 것으로 확인됨. 집회 인원은 경찰 비공식 추산."
+          }
+        },
+        "also": [
+          {
+            "title": "KBS 신년 여론조사…이 대통령 국정 긍정 35%·부정 59%, 조희대 탄핵 ‘반대’ 59%",
+            "detail": "KBS 보도에 따르면 엠브레인퍼블릭이 2026년 12월 29~31일 전국 만 18세 이상 1,000명을 조사한 결과 이 대통령 국정운영은 ‘잘하고 있다’ 35%, ‘잘못하고 있다’ 59%였고, 조희대 대법원장 탄핵은 찬성 33%·반대 59%, 한준호 행정안전부 장관 임명은 ‘부적절’ 70%·‘적절’ 16%로 집계됐다. 정당 지지율은 더불어민주당 32%, 국민의힘 31%였다.",
+            "source": "KBS·한겨레 (2027-01-01)"
+          },
+          {
+            "title": "이 대통령 ‘떡국 영상’서 ‘20대 85.4% 부정평가’ 자막 삭제 후 재게시 논란",
+            "detail": "문화일보·TV조선 보도에 따르면 주진우 국민의힘 의원은 2일 페이스북에서 새해 첫날 이 대통령 공식 유튜브에 올라온 ‘새해 첫날 떡만둣국’ 영상에 나오는 뒤편 TV의 ‘20대 85.4% 국정수행 잘못’ 자막 장면이 화면 확대 편집으로 사라졌다고 주장했다. 해당 수치는 리얼미터가 뉴스핌 의뢰로 12월 28~29일 조사한 결과로 18~29세 부정평가 85.4%·긍정 13.4%였다.",
+            "source": "문화일보·TV조선 (2027-01-02)"
+          },
+          {
+            "title": "‘말이 아닌 결과로 증명’…집권 3년차 과제는 여론 반등·국정 동력 회복",
+            "detail": "YTN 보도에 따르면 이 대통령은 신년사에서 남은 임기 3년 5개월 동안 “말이 아닌 결과로 증명하겠다”고 밝혔지만, 국정 지지율이 20%대 후반~30%대 중반에 머물고 대학가의 조희대 대법원장 탄핵 반대 움직임과 한준호 장관 임명 논란이 이어져 국정 동력 회복이 과제로 꼽힌다.",
+            "source": "YTN (2027-01-02)"
+          },
+          {
+            "title": "국민의힘, 새해 첫 주말 장외 투쟁…장동혁 “지금 하는 일이 딱 패륜”",
+            "detail": "TV조선·MBN 보도에 따르면 장동혁 국민의힘 대표는 2일 탄핵 규탄대회에서 이 대통령을 향해 “더 좋은 세상에서 살게 해달라고 그렇게 대통령 자리를 맡겨줬더니 지금 하는 일이 딱 패륜”이라고 말했고, 국민의힘은 헌재의 탄핵심판 결론이 나올 때까지 주말 장외 집회를 이어가겠다고 밝혔다.",
+            "source": "TV조선·MBN (2027-01-02)"
+          },
+          {
+            "title": "김민석 민주당 대표 ‘K-보너스’ 국민배당 재부각…대학가 1월 8일 2차 총궐기 예고",
+            "detail": "한겨레 보도에 따르면 김민석 대표는 1일 신년 인사회에서 반도체 호황으로 늘어난 세수의 일부를 국민에게 돌려주는 ‘국민배당·K-보너스’ 구상을 다시 꺼냈고, 전국 30여 개 대학 총학생회가 모인 공동행동은 조 대법원장 탄핵소추 철회를 요구하며 1월 8일 총궐기를 예고했다.",
+            "source": "한겨레 (2027-01-01)"
+          }
+        ],
+        "links": [
+          {
+            "outlet": "한겨레",
+            "title": "탄핵소추단, 조희대 쪽 ‘직무정지 가처분’ 검토에 “노골적 시간 끌기”",
+            "url": "https://www.hani.co.kr/arti/politics/assembly/1294742.html"
+          },
+          {
+            "outlet": "한겨레",
+            "title": "한준호 임명 “부적절” 70%…조희대 탄핵 “반대” 59% [KBS·엠브레인]",
+            "url": "https://www.hani.co.kr/arti/politics/politics_general/1294672.html"
+          },
+          {
+            "outlet": "한겨레",
+            "title": "이 대통령 신년사에 ‘양극화’ 9번…집권 3년 차, 국정 동력 회복할까",
+            "url": "https://www.hani.co.kr/arti/politics/politics_general/1294712.html"
+          },
+          {
+            "outlet": "경향신문",
+            "title": "탄핵소추단, 조희대 측 가처분 검토에 “노골적 시간 끌기…파면 가능성만 커질 것”",
+            "url": "https://www.khan.co.kr/article/202701021519001"
+          },
+          {
+            "outlet": "프레시안",
+            "title": "박지원 “우선 조희대 탄핵 매진…당내 갈등으로 국회와 정권 넘겨주면 안돼”",
+            "url": "https://www.pressian.com/pages/articles/2027010209083749363"
+          },
+          {
+            "outlet": "오마이뉴스",
+            "title": "이재명 대통령 신년사, 한 번만 언급한 단어는...",
+            "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299204"
+          },
+          {
+            "outlet": "동아일보",
+            "title": "曺측 ‘직무정지 가처분’ 신청 준비… 헌재서 받아들일지 관심",
+            "url": "https://www.donga.com/news/Society/article/all/20270101/135304515/2"
+          },
+          {
+            "outlet": "중앙일보",
+            "title": "탄핵소추단, 曺측 ‘직무정지 가처분 검토’에 “노골적 시간 끌기”",
+            "url": "https://www.joongang.co.kr/article/25492836"
+          },
+          {
+            "outlet": "중앙일보",
+            "title": "내년 총선 “여당 지지” 39% “야당” 50%…李 긍정 35% 부정 61% [중앙일보 신년 여론조사]",
+            "url": "https://www.joongang.co.kr/article/25492614"
+          },
+          {
+            "outlet": "TV조선",
+            "title": "탄핵소추단, 조희대 측 가처분 검토에 “노골적 시간 끌겠다는 계산”",
+            "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290067.html"
+          },
+          {
+            "outlet": "TV조선",
+            "title": "‘떡국 조찬’ 李 대통령 뒤편 TV에 “국정수행 잘못” 자막…주진우 “영상 편집하면 다냐”",
+            "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290066.html"
+          },
+          {
+            "outlet": "문화일보",
+            "title": "이재명 대통령 떡국 영상 ‘20대 85.4% 부정평가’ 자막 삭제 후 재게시 빈축",
+            "url": "https://www.munhwa.com/article/11642779"
+          },
+          {
+            "outlet": "KBS",
+            "title": "이 대통령 ‘잘한다’ 35%·‘못한다’ 59%…부정평가 이유로 ‘국정운영 방식’ [여론조사]",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754117"
+          },
+          {
+            "outlet": "연합뉴스",
+            "title": "탄핵소추단, 曺측 ‘직무정지 가처분 검토’에 “노골적 시간 끌기”",
+            "url": "https://www.yna.co.kr/view/AKR20270102049700001"
+          },
+          {
+            "outlet": "뉴시스",
+            "title": "曺탄핵소추단 “조희대 측, 증거·증언 막는 ‘입틀막 가처분’ 포기하라”(종합)",
+            "url": "https://www.newsis.com/view/NISX20270102_0003932768"
+          },
+          {
+            "outlet": "이데일리",
+            "title": "새해 첫 주말 도심서 ‘조희대 탄핵’ 찬반 집회…진영간 맞불",
+            "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01502246648593784"
+          }
+        ]
+      },
+      "us": {
+        "updatedAt": "2027-01-02 07:50 ET",
+        "ko": {
+          "updatedAt": "2027-01-02 07:50 ET",
+          "headline": "트럼프 대통령, 이란에 재공습 명령…‘모든 폭탄의 어머니’ MOAB 투하·하메네이 겨냥, 이란은 걸프 전역에서 보복",
+          "summary": "AP·로이터·워싱턴포스트·폭스뉴스가 2027년 1월 1~2일(미 동부시간) 보도한 바에 따르면, 트럼프 대통령은 1일 오후 6시 17분(ET) 트루스소셜에 미국이 이란을 “미사일·공중·드론 공격”으로 타격했다고 밝혔다. 이스라엘은 이번 합동 작전을 ‘트루 얼라이언스’라 명명하고 최고지도자 모즈타바 하메네이와 혁명수비대(IRGC) 사령관 아마드 바히디를 겨냥했다고 밝혔으며, 미 중부사령부는 작전 첫 시간에 이란의 파르시섬에 약 2만2,000파운드급 GBU-43 ‘모든 폭탄의 어머니’(MOAB)를 C-130에서 투하했다고 전했다. 이란은 이스라엘과 걸프 지역 미군 시설 등에 미사일·드론 보복에 나섰고, 3일 출범하는 민주당 의회는 전쟁권한 결의안과 탄핵안 추진을 예고했다.",
+          "keyPoints": [
+            "1월 1일 오후 6시 17분(ET) 트럼프 트루스소셜 발표 · 미·이스라엘 합동 ‘트루 얼라이언스’ · 미 중부사령부 ‘Epic Fury’ 재개",
+            "MOAB(GBU-43, 약 2만2,000파운드) 파르시섬 투하 · 하메네이·바히디 겨냥, 트럼프 “숨졌을 확률 50대 50, 어쩌면 70대 30”",
+            "이란 걸프 전역 보복으로 10개월 전쟁 재격화 · 미 의회 1월 3일 출범 앞두고 전쟁권한 결의안·탄핵안 추진"
+          ],
+          "left": {
+            "label": "진보·리버럴 측 보도",
+            "outlets": [
+              {
+                "name": "AP News",
+                "date": "2027-01-01",
+                "headline": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+                "point": "10개월간 이어진 전쟁이 다시 대규모 작전으로 번졌다고 전하며, 미국과 이스라엘의 합동 공습이 이란 최고지도자를 포함한 고위 인사와 군사·핵 시설을 겨냥했다고 보도했다. 이란의 강력한 보복 공언과 이스라엘 전역에 울린 공습 사이렌, 지역 전역에서 들린 폭발음을 전하며 충돌이 확산할 우려를 짚었다.",
+                "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+              },
+              {
+                "name": "The Washington Post",
+                "date": "2027-01-02",
+                "headline": "US and Israel target Iran’s leaders, escalating unpopular war as Tehran retaliates across the region",
+                "point": "미국 대중에게 인기가 낮은 전쟁을 확대하는 것이라며, 첫 타격 대상에 하메네이를 포함한 이란 지도부가 있었고 당국이 의원들에게 수일간 작전이 이어질 수 있다고 설명했다고 전했다. 민주당이 의회 장악을 이틀 앞둔 시점이라고 강조했다.",
+                "url": "https://www.washingtonpost.com/world/2027/01/02/iran-us-israel-trump-khamenei/2cfdca1e-066b-11f2-8f0a-79edf4db0f21_story.html"
+              },
+              {
+                "name": "NPR",
+                "date": "2027-01-02",
+                "headline": "U.S. and Israel launch new strikes against Iran",
+                "point": "이스라엘이 마슈하드에서 하메네이를 겨냥했다고 밝혔고 이란 적신월사는 27개 주 이상이 타격을 받았다고 밝혔으며 이란 국영매체는 13명 사망·20명 부상이라고 보도했다고 전했다. 트럼프 대통령과 랫클리프 CIA 국장이 이란의 화학무기 개발을 주장하면서도 근거를 제시하지 않았다는 점을 함께 짚었다.",
+                "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+              }
+            ]
+          },
+          "right": {
+            "label": "보수·컨서버티브 측 보도",
+            "outlets": [
+              {
+                "name": "Fox News",
+                "date": "2027-01-01",
+                "headline": "‘Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+                "point": "미군이 작전 첫 시간에 이란 파르시섬에 MOAB를 투하했다고 중부사령부가 밝혔으며, 트럼프 대통령이 “오래 걸릴 것” “무엇이든 필요한 만큼 할 것”이라며 픽액스 마운틴 타격 가능성도 언급했다고 전했다. 이번 작전을 “화력 면에서 Epic Fury의 두 배”라고 표현한 발언도 소개했다.",
+                "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over"
+              },
+              {
+                "name": "Washington Examiner",
+                "date": "2027-01-01",
+                "headline": "Trump renews strikes on Iran, cites ‘vast lethal plotting, assassination campaign’",
+                "point": "트럼프 대통령이 이란의 “광범위한 암살 모의”와 화학무기 개발을 근거로 재공습을 발표했고 헤그세스 전쟁장관이 “47년간 이란은 미국인을 죽이고 불구로 만들었다”며 지지 성명을 냈다고 전했다. 전쟁이 시작된 2월 28일 이후 미군 25명이 숨지고 880여 명이 다쳤으며, 새 의회 출범을 이틀 앞둔 시점이라고 보도했다.",
+                "url": "https://www.washingtonexaminer.com/policy/defense/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/"
+              },
+              {
+                "name": "National Review",
+                "date": "2027-01-01",
+                "headline": "War with Iran Resumes",
+                "point": "엘리엇 에이브럼스는 이란의 미사일 공세와 해상 운송 공격이 그동안 트럼프 대통령이 내세운 ‘Epic Fury’의 성과와 실제 사이의 간극을 드러냈다고 논평했다. 이번 공습이 걸프 동맹국을 더 깊이 끌어들이지 않으면서 이란의 양보를 이끌어낼 수 있을지, 전쟁권한 공방이 작전 지속 여부와 밴스 부통령의 입장을 시험할 것이라고 짚었다.",
+                "url": "https://www.nationalreview.com/article/war-with-iran-resumes"
+              }
+            ]
+          },
+          "reactions": {
+            "left": {
+              "label": "비판·반대 성향 공개 발언·게시물",
+              "items": [
+                {
+                  "who": "척 슈머 상원 민주당 원내대표",
+                  "source": "성명·X (The Hill)",
+                  "date": "2027-01-01",
+                  "text": "“그는 전략도, 엔드게임도 없이 국정을 오만의 전쟁으로 몰아넣었고 미군과 납세자를 무모하게 무시했다. 10개월이 지난 지금도 그는 스스로 만든 재앙에서 폭격으로 빠져나올 수 있다고 생각한다”고 비판했다. “새 상원 민주당 다수당은 그를 억제하기 위해 헌법이 허용하는 모든 수단을 사용할 것”이라고 말했다.",
+                  "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/"
+                },
+                {
+                  "who": "하킴 제프리스 하원 민주당 원내대표",
+                  "source": "X·성명 (The Hill)",
+                  "date": "2027-01-01",
+                  "text": "하원 민주당이 “무모하고 값비싼 선택의 전쟁”을 끝내는 구속력 있는 법안을 “다음 주 초” 처리하겠다며 “매일 미국인의 부담을 키우는 이 끝없는 전쟁을 멈추기 위해 가용한 모든 수단을 동원할 것”이라고 밝혔다.",
+                  "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/"
+                },
+                {
+                  "who": "록 캐나 하원의원(캘리포니아·민주)",
+                  "source": "X·NBC News",
+                  "date": "2027-01-01",
+                  "text": "“트럼프가 이란의 불법 전쟁을 다시 시작했다. 쿠바에 이어서다. 선택의 여지가 없다. 1월 3일 탄핵안을 발의할 앤절라 곤잘레스토레스 당선인과 함께 일하고 있다. 새 전쟁을 시작하기 위한 자금도 0으로 만들어야 한다”고 썼다.",
+                  "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428"
+                },
+                {
+                  "who": "앤디 김 상원의원(뉴저지·민주)",
+                  "source": "The Hill",
+                  "date": "2027-01-01",
+                  "text": "“트럼프는 통제 불능이다. 이번 공격은 터무니없고 미국 국민의 뜻에 정면으로 반한다”고 말했다. “이틀 뒤면 트럼프에게는 그의 위험한 행동을 보호해 줄 의회가 없다”고 덧붙였다.",
+                  "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/"
+                }
+              ],
+              "note": "여론조사 등 지지층의 별도 수량화된 반응은 이번 확인 범위에서 미확인."
+            },
+            "right": {
+              "label": "지지·옹호 성향 공개 발언·게시물",
+              "items": [
+                {
+                  "who": "피트 헤그세스 전쟁장관",
+                  "source": "X·VOA",
+                  "date": "2027-01-01",
+                  "text": "“대통령의 명령으로 미군이 이란 혁명수비대(IRGC)에 정밀 미사일·공중·드론 타격을 집행했다. 47년 동안 이란은 미국인을 죽이고 불구로 만들었다. 행동할 용기를 낸 트럼프 대통령의 지도 아래 이란은 우리 국민을 죽이고 조국을 위협하면 어떤 일이 벌어지는지 알게 될 것”이라고 밝혔다.",
+                  "url": "https://www.voanews.com/a/hegseth-cites-iranian-attack-plots-as-us-israel-launch-strikes-on-iran/8242984.html"
+                },
+                {
+                  "who": "존 튠 상원 공화당 원내대표",
+                  "source": "X·The Hill",
+                  "date": "2027-01-01",
+                  "text": "“거의 반세기 동안 이란 정권의 공포 정치가 미국과 지역 동맹국을 노려왔고, 그것은 끝나야 한다. 나는 어디에 있든 적대 세력으로부터 우리 국가를 보호하려는 트럼프 대통령의 의지를 지지한다”고 밝혔다.",
+                  "url": "https://thehill.com/homenews/senate/6312380-cotton-thune-trump-iran-strike-reactions/"
+                },
+                {
+                  "who": "톰 코튼 상원의원(아칸소·공화)",
+                  "source": "X·The Hill",
+                  "date": "2027-01-01",
+                  "text": "“이란의 급진 정권은 수십 년간 미국을 위협해 왔고 최근 몇 달 사이 공격이 더 늘었다. 트럼프 대통령이 이 위협에 맞설 의무가 있다는 말은 옳다. 이란은 핵·생물·화학무기를 개발하도록 허용돼서는 안 된다”고 썼다.",
+                  "url": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/"
+                },
+                {
+                  "who": "짐 조던 하원의원(오하이오·공화)",
+                  "source": "X·The Hill",
+                  "date": "2027-01-01",
+                  "text": "“이란은 수십 년 동안 세계를 위협해 왔다. 방치하면 미국인의 생명을 계속 위협하고 핵무기를 추구할 것이다. 공화당은 국가 방어에 대한 약속을 흔들림 없이 지킬 것”이라고 썼다.",
+                  "url": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/"
+                }
+              ],
+              "note": "공화당 내에서도 전쟁에 비판적이었던 마저리 테일러 그린 전 의원은 X에 “미국인들은 2024년과 2026년 두 번이나 전쟁 종식을 위해 투표했다. 그런데 새해 첫날부터 다시 이란을 폭격하고 있다”고 비판했다(The Hill, 2027-01-01)."
+            }
+          },
+          "also": [
+            {
+              "title": "이란, 걸프 전역 보복…미국 대사관 겨냥 드론 공격·쿠웨이트 3명 사망",
+              "detail": "워싱턴포스트·BBC·AP 보도에 따르면 이란 혁명수비대는 2일 이스라엘과 아랍에미리트(UAE)·카타르·사우디아라비아·쿠웨이트의 미국 군사 기반 시설을 공격하고 있다고 밝혔다. 카타르 도하와 사우디 리야드의 미국 대사관이 드론 공격으로 일부 피해를 입었고, 쿠웨이트 당국은 요격 잔해로 3명이 숨졌다고 전했다. 사우디는 이란발 탄도미사일 5발을 요격했다고 밝혔다.",
+              "source": "워싱턴포스트·BBC·AP (2027-01-02)"
+            },
+            {
+              "title": "하메네이 생사 불명…트럼프 “숨졌을 확률 50대 50, 어쩌면 70대 30”",
+              "detail": "뉴욕타임스·로이터 보도에 따르면 이스라엘은 마슈하드에서 최고지도자 모즈타바 하메네이와 혁명수비대 사령관 아마드 바히디가 함께 있던 것으로 추정되는 회의 장소를 타격했고, 트럼프 대통령은 뉴욕타임스와의 인터뷰에서 두 사람이 숨졌을 확률을 “50대 50, 어쩌면 70대 30”이라며 “24~48시간 안에 알 것”이라고 말했다. 이란은 전 핵협상 대표 사이드 잘릴리와 안보리 부비서실장 알리 바게리 카니의 사망을 확인했고 테헤란은 97명이 숨졌다고 밝혔다.",
+              "source": "뉴욕타임스·로이터 (2027-01-02)"
+            },
+            {
+              "title": "트럼프 “협상 안 한다, 승리가 목표”…2일 오전 9시(ET) 기자회견 예고",
+              "detail": "뉴욕타임스·디힐 보도에 따르면 트럼프 대통령은 “협상을 원하지 않는다. 승리를 원한다” “얼마나 걸리든 시간 제한은 없다”고 말했고, 2일 오전 9시(ET) 펜타곤 지도부·CIA 국장과 함께 기자회견을 열 예정이다.",
+              "source": "뉴욕타임스·디힐 (2027-01-02)"
+            },
+            {
+              "title": "민주당, 1월 3일 의회 출범 후 전쟁권한 결의안·탄핵안 추진…공화당 지도부는 지지",
+              "detail": "AP·디힐·NBC뉴스 보도에 따르면 1월 3일 출범하는 새 의회에서 하원은 첫 100시간 안에 이란 적대행위 중단을 요구하는 전쟁권한 결의안을 표결할 예정이다. 록 캐나 의원은 3일 앤절라 곤잘레스토레스 당선인과 함께 탄핵안을 발의하겠다고 밝혔고, 존 튠 상원 공화당 원내대표와 짐 조던 하원의원 등 공화당 지도부는 트럼프의 결정을 지지했다.",
+              "source": "AP·디힐·NBC뉴스 (2027-01-02)"
+            },
+            {
+              "title": "백악관, ‘이란, 미 관리 암살 계획 확대’ 비밀해제 보고서 공개…근거는 공개 출처 중심",
+              "detail": "CBS뉴스 보도에 따르면 백악관은 1일 밤 국가대테러센터(NCTC)가 12월 1일 작성한 보고서를 공개했지만, 보고서는 특정 미래 계획을 주장하지 않고 “공개 출처 보도”에 주로 기반했으며 화학·생물무기 관련 부분은 대부분 검게 가려져 있었다. 짐 하임스 하원 정보위원장 내정자는 “이번 행동을 정당화할 임박한 위협은 보지 못했다”고 말했다.",
+              "source": "CBS뉴스 (2027-01-02)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "AP News",
+              "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+              "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+            },
+            {
+              "outlet": "AP News",
+              "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+              "url": "https://apnews.com/article/democrats-congress-trump-iran-strikes-ee915efaebf05114470a206e7ac2956d"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "US and Israel target Iran’s leaders, escalating unpopular war as Tehran retaliates across the region",
+              "url": "https://www.washingtonpost.com/world/2027/01/02/iran-us-israel-trump-khamenei/2cfdca1e-066b-11f2-8f0a-79edf4db0f21_story.html"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "Live updates: Iran retaliates after U.S., Israel launch fresh round of strikes",
+              "url": "https://www.washingtonpost.com/national-security/2027/01/02/live-updates-iran-retaliates-after-us-israel-launch-fresh-round-strikes/"
+            },
+            {
+              "outlet": "NPR",
+              "title": "U.S. and Israel launch new strikes against Iran",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+            },
+            {
+              "outlet": "Axios",
+              "title": "U.S. and Israel launch major strikes against Iran",
+              "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+            },
+            {
+              "outlet": "Reuters",
+              "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+              "url": "https://www.reuters.com/3fec1b0a85a0/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "‘Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+              "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Trump resumes military operations against Iran amid chemical weapons fears",
+              "url": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes"
+            },
+            {
+              "outlet": "Washington Examiner",
+              "title": "Trump renews strikes on Iran, cites ‘vast lethal plotting, assassination campaign’",
+              "url": "https://www.washingtonexaminer.com/policy/defense/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/"
+            },
+            {
+              "outlet": "National Review",
+              "title": "War with Iran Resumes",
+              "url": "https://www.nationalreview.com/article/war-with-iran-resumes"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "Trump gets Iran strikes in under the wire as Democrats try to rein in his war powers",
+              "url": "https://nypost.com/2027/01/01/us-news/trump-gets-iran-strikes-in-under-the-wire-as-democrats-try-to-rein-in-his-war-powers/"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Trump’s Iran strikes set up showdown with incoming Democratic Congress",
+              "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Republican lawmakers line up behind Trump’s action against Iran",
+              "url": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/"
+            },
+            {
+              "outlet": "CBS News",
+              "title": "Live updates: U.S. and Israel launch renewed strikes on Iran, including an attack targeting supreme leader Mojtaba Khamenei",
+              "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+            },
+            {
+              "outlet": "NBC News",
+              "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+              "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428"
+            }
+          ]
+        },
+        "en": {
+          "updatedAt": "2027-01-02 07:50 ET",
+          "headline": "Trump orders renewed strikes on Iran: MOAB dropped, Khamenei targeted, and Tehran retaliates across the Gulf",
+          "summary": "According to AP, Reuters, The Washington Post and Fox News on Jan. 1–2, 2027 (ET), President Donald Trump said in a Truth Social post at 6:17 p.m. ET that the United States had struck Iran in a “missile, aerial, and drone attack.” Israel said the joint operation, named “True Alliance,” targeted Supreme Leader Mojtaba Khamenei and IRGC commander Ahmad Vahidi, and U.S. Central Command said that in the first hour of the operation a C-130 dropped the GBU-43 “mother of all bombs” (MOAB) on Iran’s Farsi Island. Iran fired missiles and drones at Israel and U.S. facilities across the Gulf, while Democrats, who take control of Congress on Jan. 3, said they would push war powers resolutions and articles of impeachment.",
+          "keyPoints": [
+            "Trump’s Truth Social post at 6:17 p.m. ET on Jan. 1 · joint U.S.–Israeli operation “True Alliance” · CENTCOM resumes Operation Epic Fury",
+            "GBU-43 MOAB (about 22,000 pounds) dropped on Farsi Island · Khamenei and IRGC chief Vahidi targeted; Trump puts the odds they were killed at “50-50, maybe 70-30”",
+            "Iran retaliates across the Gulf as the 10-month war escalates · Democrats to push war powers resolutions and impeachment articles after taking Congress on Jan. 3"
+          ],
+          "left": {
+            "label": "Left / progressive coverage",
+            "outlets": [
+              {
+                "name": "AP News",
+                "date": "2027-01-01",
+                "headline": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+                "point": "Framed the strikes as a return to major operations after a months-long lull in the 10-month war that has upended the global economy, reporting that targets included senior Iranian officials, among them the supreme leader, as well as military and nuclear facilities. Noted air raid sirens across Israel, Iran’s vow of harsh retaliation and explosions heard across the region, raising fears the conflict had spilled over.",
+                "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+              },
+              {
+                "name": "The Washington Post",
+                "date": "2027-01-02",
+                "headline": "US and Israel target Iran’s leaders, escalating unpopular war as Tehran retaliates across the region",
+                "point": "Described Trump as renewing a 10-month-old war that has proved deeply unpopular with the American public, noting the initial targets included Khamenei and that administration officials told lawmakers the strikes could last several days given the number of targets identified. Stressed the timing two days before Democrats take control of Congress with plans to rein in Trump’s military ventures.",
+                "url": "https://www.washingtonpost.com/world/2027/01/02/iran-us-israel-trump-khamenei/2cfdca1e-066b-11f2-8f0a-79edf4db0f21_story.html"
+              },
+              {
+                "name": "NPR",
+                "date": "2027-01-02",
+                "headline": "U.S. and Israel launch new strikes against Iran",
+                "point": "Reported that Israel said it targeted Khamenei in Mashhad, that Iran’s Red Crescent said more than 27 provinces were struck and that Iranian state media reported 13 killed and 20 wounded. Also noted that Trump and CIA Director John Ratcliffe have maintained Iran is accelerating toward chemical weapons but “have yet to provide evidence for the claim,” and that the IAEA said it was told there was no increase in off-site radiation levels.",
+                "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+              }
+            ]
+          },
+          "right": {
+            "label": "Right / conservative coverage",
+            "outlets": [
+              {
+                "name": "Fox News",
+                "date": "2027-01-01",
+                "headline": "‘Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+                "point": "Reported that CENTCOM said the MOAB was dropped in the first hour of the operation on an IRGC-used island, with U.S. officials saying a C-130 delivered it to Farsi Island. Quoted Trump telling Fox News’ Trey Yingst the campaign is “not finished by a long shot,” “It’s going to go on a long time, whatever it takes,” and that it is “highly likely we will hit Pickaxe Mountain before it’s over.”",
+                "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over"
+              },
+              {
+                "name": "Washington Examiner",
+                "date": "2027-01-01",
+                "headline": "Trump renews strikes on Iran, cites ‘vast lethal plotting, assassination campaign’",
+                "point": "Laid out Trump’s stated rationale — an alleged assassination campaign, chemical weapons development and attacks on shipping — and quoted Secretary of War Pete Hegseth saying that “for 47 years, Iran has killed and maimed Americans.” Noted that 25 U.S. service members have been killed and more than 880 injured in the war since it began Feb. 28, and that the strikes came two days before the Democratic majority is sworn in.",
+                "url": "https://www.washingtonexaminer.com/policy/defense/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/"
+              },
+              {
+                "name": "National Review",
+                "date": "2027-01-01",
+                "headline": "War with Iran Resumes",
+                "point": "Elliott Abrams wrote that Iran’s missile salvos and attacks on shipping expose the gap between Trump’s claims for Epic Fury and its results, and that the renewed strikes reflect changing political realities at home. He framed the test as whether the campaign can wring concessions from Tehran without drawing Gulf allies deeper into the war, and said the war powers fight will test Trump’s freedom to sustain it and force Vice President Vance to take a side.",
+                "url": "https://www.nationalreview.com/article/war-with-iran-resumes"
+              }
+            ]
+          },
+          "reactions": {
+            "left": {
+              "label": "Critical / opposing public statements and posts",
+              "items": [
+                {
+                  "who": "Sen. Chuck Schumer (D-N.Y.), incoming Senate majority leader",
+                  "source": "Statement·X (The Hill)",
+                  "date": "2027-01-01",
+                  "text": "“He plunged America into this war of hubris — without a strategy, without an endgame and with reckless disregard for American servicemembers and taxpayers. Ten months later, he still thinks he can bomb his way out of a disaster of his own making,” Schumer said. “The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” he added.",
+                  "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/"
+                },
+                {
+                  "who": "Rep. Hakeem Jeffries (D-N.Y.), incoming House speaker",
+                  "source": "X·statement (The Hill)",
+                  "date": "2027-01-01",
+                  "text": "Jeffries said House Democrats would “advance binding legislation to end the reckless and costly war of choice. Early. Next. Week,” adding: “We will deploy every tool available to stop this endless war that has skyrocketed costs on everyday Americans.”",
+                  "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/"
+                },
+                {
+                  "who": "Rep. Ro Khanna (D-Calif.)",
+                  "source": "X·NBC News",
+                  "date": "2027-01-01",
+                  "text": "“Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. I’m working with Rep. Angela Gonzales-Torres who will introduce articles of impeachment on Jan 3. We must also zero out funding for starting any new wars,” Khanna wrote.",
+                  "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428"
+                },
+                {
+                  "who": "Sen. Andy Kim (D-N.J.)",
+                  "source": "The Hill",
+                  "date": "2027-01-01",
+                  "text": "“Trump is out of control. These new strikes are outrageous and directly against the will of the American people,” Kim said, adding that “in two days, Trump will no longer have a Congress that will protect his dangerous actions that are raising costs for Americans.”",
+                  "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/"
+                }
+              ],
+              "note": "Quantified polling of the administration’s opponents on this strike was not confirmed in this check."
+            },
+            "right": {
+              "label": "Supportive public statements and posts",
+              "items": [
+                {
+                  "who": "Pete Hegseth, Secretary of War",
+                  "source": "X·VOA",
+                  "date": "2027-01-01",
+                  "text": "“This evening, on the President’s orders, U.S. military forces executed precision missile, aerial, and drone strikes against Iran’s Islamic Revolutionary Guard Corps (IRGC). For 47 years, Iran has killed and maimed Americans. Under the leadership of President Trump—who had the courage to act—Iran is finding out what happens when you kill our people and threaten our Homeland,” Hegseth said.",
+                  "url": "https://www.voanews.com/a/hegseth-cites-iranian-attack-plots-as-us-israel-launch-strikes-on-iran/8242984.html"
+                },
+                {
+                  "who": "Sen. John Thune (R-S.D.), Senate Republican leader",
+                  "source": "X·The Hill",
+                  "date": "2027-01-01",
+                  "text": "“For nearly half of a century, the Iranian regime’s reign of terror has targeted the United States and our allies within the region. As I’ve repeatedly said, it must end. I support President Trump’s commitment to protecting our country and defending against hostile actors, no matter where they operate,” Thune wrote.",
+                  "url": "https://thehill.com/homenews/senate/6312380-cotton-thune-trump-iran-strike-reactions/"
+                },
+                {
+                  "who": "Sen. Tom Cotton (R-Ark.), Senate Intelligence Committee chair",
+                  "source": "X·The Hill",
+                  "date": "2027-01-01",
+                  "text": "“Iran’s radical regime has terrorized the United States for decades and their attacks have only increased in recent months. President Trump is right that he has a duty to confront this threat. Iran can never be allowed to develop nuclear, biological, or chemical weapons,” Cotton wrote.",
+                  "url": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/"
+                },
+                {
+                  "who": "Rep. Jim Jordan (R-Ohio), incoming House minority leader",
+                  "source": "X·The Hill",
+                  "date": "2027-01-01",
+                  "text": "“Iran has been terrorizing the world for decades. Left unchecked, it will continue to threaten American lives and pursue nuclear weapons. Republicans will not waiver in our commitment to defending our nation,” Jordan wrote.",
+                  "url": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/"
+                }
+              ],
+              "note": "One Republican voice against the strike: former Rep. Marjorie Taylor Greene (R-Ga.) wrote on X, “Twice now, in 24 and 26, Americans voted to end war. And literally the first day of the new year, we are bombing Iran again. I’m afraid this is going to really escalate” (The Hill, Jan. 1, 2027)."
+            }
+          },
+          "also": [
+            {
+              "title": "Iran retaliates across the Gulf; U.S. embassies targeted by drones, three killed in Kuwait",
+              "detail": "According to The Washington Post, BBC and AP, the IRGC said on Jan. 2 it was attacking American military infrastructure in Israel, the United Arab Emirates, Qatar, Saudi Arabia and Kuwait. The U.S. embassies in Doha and Riyadh were hit by drones with limited damage, Kuwait said three people were killed by debris from intercepted weapons, and Saudi Arabia said it intercepted five Iranian ballistic missiles.",
+              "source": "The Washington Post·BBC·AP (2027-01-02)"
+            },
+            {
+              "title": "Khamenei’s fate unknown: Trump puts odds at “50-50, maybe 70-30” both he and IRGC chief were killed",
+              "detail": "The New York Times and Reuters reported that Israel struck what was believed to be a meeting in Mashhad involving Supreme Leader Mojtaba Khamenei and IRGC chief Ahmad Vahidi. Trump told the Times there was a “50-50, maybe 70-30” chance both were killed and that “we’ll know maybe within 24 or 48 hours.” Iran confirmed the deaths of former nuclear negotiator Saeed Jalili and security council deputy Ali Bagheri Kani, and Tehran said 97 people had been killed.",
+              "source": "The New York Times·Reuters (2027-01-02)"
+            },
+            {
+              "title": "Trump says he wants “victory,” not a deal, and will brief reporters at 9 a.m. ET Saturday",
+              "detail": "The New York Times and The Hill reported that Trump said, “I’m not really looking for negotiations. We’re not looking for a deal,” and on the timeline: “As long as it takes. There’s no time limit.” He is scheduled to hold a news conference at 9 a.m. ET Saturday with Pentagon leaders and CIA Director John Ratcliffe.",
+              "source": "The New York Times·The Hill (2027-01-02)"
+            },
+            {
+              "title": "Democrats to push war powers resolution and impeachment articles after Jan. 3 swearing-in; GOP leaders back Trump",
+              "detail": "AP, The Hill and NBC News reported that the new Congress convenes Jan. 3, with the House expected to vote within its first 100 hours on a war powers resolution directing the removal of U.S. forces from hostilities against Iran. Rep. Ro Khanna said he and Rep.-elect Angela Gonzales-Torres will introduce articles of impeachment on Jan. 3, while Senate Republican leader John Thune, House Republican Jim Jordan and others backed Trump’s action.",
+              "source": "AP·The Hill·NBC News (2027-01-02)"
+            },
+            {
+              "title": "White House releases declassified report alleging wider Iranian plotting, based mainly on open-source reporting",
+              "detail": "CBS News reported that the White House released a National Counterterrorism Center assessment dated Dec. 1 that alleges Iran has “increased the scale and scope of its plotting” against U.S. officials; the document alleges no specific future plot and says it is based primarily on open-source reporting, with much of the chemical and biological weapons section redacted. Rep. Jim Himes, the incoming House Intelligence Committee chairman, said he had not seen “anything to suggest an imminent threat to justify this action.”",
+              "source": "CBS News (2027-01-02)"
+            }
+          ],
+          "links": [
+            {
+              "outlet": "AP News",
+              "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+              "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+            },
+            {
+              "outlet": "AP News",
+              "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+              "url": "https://apnews.com/article/democrats-congress-trump-iran-strikes-ee915efaebf05114470a206e7ac2956d"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "US and Israel target Iran’s leaders, escalating unpopular war as Tehran retaliates across the region",
+              "url": "https://www.washingtonpost.com/world/2027/01/02/iran-us-israel-trump-khamenei/2cfdca1e-066b-11f2-8f0a-79edf4db0f21_story.html"
+            },
+            {
+              "outlet": "The Washington Post",
+              "title": "Live updates: Iran retaliates after U.S., Israel launch fresh round of strikes",
+              "url": "https://www.washingtonpost.com/national-security/2027/01/02/live-updates-iran-retaliates-after-us-israel-launch-fresh-round-strikes/"
+            },
+            {
+              "outlet": "NPR",
+              "title": "U.S. and Israel launch new strikes against Iran",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+            },
+            {
+              "outlet": "Axios",
+              "title": "U.S. and Israel launch major strikes against Iran",
+              "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+            },
+            {
+              "outlet": "Reuters",
+              "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+              "url": "https://www.reuters.com/3fec1b0a85a0/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "‘Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+              "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over"
+            },
+            {
+              "outlet": "Fox News",
+              "title": "Trump resumes military operations against Iran amid chemical weapons fears",
+              "url": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes"
+            },
+            {
+              "outlet": "Washington Examiner",
+              "title": "Trump renews strikes on Iran, cites ‘vast lethal plotting, assassination campaign’",
+              "url": "https://www.washingtonexaminer.com/policy/defense/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/"
+            },
+            {
+              "outlet": "National Review",
+              "title": "War with Iran Resumes",
+              "url": "https://www.nationalreview.com/article/war-with-iran-resumes"
+            },
+            {
+              "outlet": "New York Post",
+              "title": "Trump gets Iran strikes in under the wire as Democrats try to rein in his war powers",
+              "url": "https://nypost.com/2027/01/01/us-news/trump-gets-iran-strikes-in-under-the-wire-as-democrats-try-to-rein-in-his-war-powers/"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Trump’s Iran strikes set up showdown with incoming Democratic Congress",
+              "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/"
+            },
+            {
+              "outlet": "The Hill",
+              "title": "Republican lawmakers line up behind Trump’s action against Iran",
+              "url": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/"
+            },
+            {
+              "outlet": "CBS News",
+              "title": "Live updates: U.S. and Israel launch renewed strikes on Iran, including an attack targeting supreme leader Mojtaba Khamenei",
+              "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+            },
+            {
+              "outlet": "NBC News",
+              "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+              "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428"
             }
           ]
         }
